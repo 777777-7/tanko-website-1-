@@ -1032,7 +1032,7 @@ Saiz dan harga: https://www.storagesystem.com.my/rak-gantung/
   - Correction emails sent from Gmail (each showed 邮件已发送): ads@contact.page (listing my59646), csc@dnb.com.my (D&B Malaysia record), support.my@all.biz (request 184816, page 4617, account 18350362).
 - **Rotation next:** 中文 五金 groups (last 30 Oct), then EN hardware/tools.
 
-## 7 Nov 2026 — drafts (Chrome offline; awaiting Wei Ming's OK)
+## 7 Nov 2026 — drafts (approved and published/scheduled 8 Nov)
 
 ### DRAFT — Facebook Page + 中文 五金 groups (五金机械批发/零售, 五金交流区～品牌～发展～批发 Supplier Hardware, 马来西亚建筑五金门业广告群, Hardware Tools Global Sourcing and Supply) — image `docs/feed-img/asset3__TKI-2515-1.jpg`
 ```
@@ -1063,7 +1063,7 @@ Boxes and totes carry parts between stations and into kits. Drawer cabinets stay
 
 What to check on either one: the surface resistance figure (dissipative storage is usually 10^4 to 10^11 ohm), and whether it matches your ANSI/ESD S20.20 or IEC 61340-5-1 control plan.
 
-Tanko TKI-2 "-9" cabinets: 20 to 75 black anti-static drawers listed at 10^4 to 10^6 ohm, from RM325.35.
+Tanko TKI-2 "-9" cabinets: 20 to 75 black anti-static drawers listed at 10^4 to 10^6 ohm, from RM325.35. Free delivery and installation in Selangor and KL; outstation charged.
 
 Guide: https://www.storagesystem.com.my/guides/esd-storage-anti-static-bins-drawers-malaysia/
 ```
@@ -1086,3 +1086,4 @@ Guide to racking types, loads and anchoring: https://www.storagesystem.com.my/gu
 Mould racks for injection moulds and die sets: Tanko MB-2 (2-column) from RM9,471.30 and MB-3 (3-column, up to 1000kg per shelf) from RM13,857.50, with pull-out racks quoted on request. Free delivery and installation in Selangor and KL; outstation charged. WhatsApp Kenny 012-616 3088 or Wei Ming 011-5841 9886.
 ```
 - **7 Nov checks (Chrome back):** all 4 bengkel cross-posts from 5 Nov confirmed (Iklan Bengkel, Jual.beli (admin-approved), Workshop Bengkel kereta, bengkel kereta satu malaysia). LinkedIn: no new replies. No replies yet from contact.page / D&B / all.biz. GSC 28d: 236 clicks / 11.1k impr / pos 20.7. Indexing requested: /workbench/, ESD storage guide, trolley comparison guide.
+- **8 Nov — DONE (Wei Ming approved "Yes, all of it"):** 中文 TKI-2 parts-cabinet post live on the Page with image; cross-posts confirmed in /notifications for all 4 groups (五金机械批发/零售, 五金交流区～品牌～发展～批发 Supplier Hardware, 马来西亚建筑五金门业广告群, Hardware Tools Global Sourcing and Supply). Publer scheduled: A Tue 10 Nov 09:00 LinkedIn personal (offer line added to meet the every-post rule), B Tue 10 Nov 10:00 GBP Learn more → /workbench/, C Thu 12 Nov 09:00 LinkedIn Page, D Thu 12 Nov 10:00 GBP Learn more → /rack/. Each showed "Successfully scheduled".
