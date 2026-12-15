@@ -1930,4 +1930,54 @@
       <image:title>Classic Workstation — Combination (SY — SY-01A)</image:title>
     </image:image>
   </url>
-  </urlset>
+    <url>
+    <loc>https://www.storagesystem.com.my/locker/fc/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.storagesystem.com.my/asset3/FCA-303.webp</image:loc>
+      <image:title>Tanko Steel Shoe Cabinet — Malaysia</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.storagesystem.com.my/locker/fd/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.storagesystem.com.my/asset3/FDA-303.webp</image:loc>
+      <image:title>Tanko Key-Lock Steel Locker — Malaysia</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.storagesystem.com.my/locker/fe/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.storagesystem.com.my/asset3/FEA-420.webp</image:loc>
+      <image:title>Tanko Cell Phone Locker with Drawers — Malaysia</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.storagesystem.com.my/locker/fp/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.storagesystem.com.my/asset3/FP-1104G.webp</image:loc>
+      <image:title>Tanko Steel Changing-Room Bench — Malaysia</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.storagesystem.com.my/workbench/wpk_1/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.storagesystem.com.my/asset3/WPK-14.webp</image:loc>
+      <image:title>Tanko Tabletop Cutter for Packing Stations — Malaysia</image:title>
+    </image:image>
+  </url>
+</urlset>
