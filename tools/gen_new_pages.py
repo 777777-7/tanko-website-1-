@@ -78,7 +78,8 @@ FAMILY = {
                intro="The FE phone locker stores phones and small personal items in 20 or 30 individually key-locked "
                      "drawers. Each drawer has a transparent front window and comes with two keys, and a drawer stop keeps "
                      "it from being pulled out by accident. It can hang on a wall or stand alone, and the M versions run on "
-                     "2-inch PU castors rated for 240 kg so it can follow the team to a briefing room.",
+                     "2-inch PU castors (200 kg load capacity) so it can follow the team to a briefing room. Each ABS drawer "
+                     "is W107 x D194 x H66 mm inside, holds up to 10 kg and takes a coloured label.",
                uses="phone-free production lines, cleanrooms, exam halls, secure R&D areas and meeting rooms"),
     "fp": dict(name="Bench", kind="changing-room bench", h1="Tanko Steel Changing-Room Bench — Malaysia",
                intro="The FP bench is a steel changing-room bench in W1000 or W1500 x D380 x H430 mm, rated for 300 kg. "
@@ -88,8 +89,13 @@ FAMILY = {
     "wpk_1": dict(name="Tabletop Cutter", kind="tabletop cutter", h1="Tanko Tabletop Cutter for Packing Stations — Malaysia",
                   intro="The WPK tabletop cutter mounts on a Tanko packing station so wrapping film and paper roll off and "
                         "cut on the bench. WPK-14 suits W1200 benches with rolls up to 900 mm wide; WPK-15 suits W1500 "
-                        "benches with rolls up to 1200 mm; both take a 6 mm core.",
+                        "benches with rolls up to 1200 mm.",
                   uses="e-commerce packing lines, warehouses and dispatch counters"),
+    "wp-9031": dict(name="Monitor Stand", kind="steel monitor stand", h1="Tanko Steel Monitor Stand for Workbenches — Malaysia",
+                    intro="The WP-9031 monitor stand lifts a screen to a better viewing angle on a workbench or office desk and "
+                          "turns the space underneath into storage, with a document holder, tray and hook built in. It is steel, "
+                          "W600 x D240 x H80 mm, with anti-slip feet, in black or white.",
+                    uses="ESD and assembly workbenches, QC stations, packing desks and production offices"),
 }
 
 FAQ_EXTRA = {
@@ -98,7 +104,7 @@ FAQ_EXTRA = {
     "fd": [("Can one master key open every door?", "Each door ships with its own keys. Ask us when you quote if you need master-keying or spare keys for a whole bank."),
            ("What is the difference between L and S compartments?", "L compartments are full-width doors for helmets, bags and coats; S compartments are one-third width for personal items and shoes. Layouts such as 6 (L*3+S*12) mix both in one unit.")],
     "fe": [("How many phones does the FE locker hold?", "One phone per drawer: 20 drawers on FEA-420 / FEA-420M and 30 drawers on FEA-630 / FEA-630M. Each drawer comes with 2 keys."),
-           ("Can it be moved between rooms?", "Yes. The M versions (FEA-420M, FEA-630M) sit on 2-inch PU castors rated for 240 kg.")],
+           ("Can it be moved between rooms?", "Yes. The M versions (FEA-420M, FEA-630M) sit on 2-inch PU castors with a 200 kg load capacity.")],
     "fp": [("Can benches be joined?", "Yes, FP benches are linkable so a row can run the full length of a locker bank."),
            ("What load does the bench take?", "300 kg on both the 1000 mm and 1500 mm versions.")],
 }
@@ -133,7 +139,7 @@ def variant_copy(p, fam_variants):
             paras.append("With %d compartments it serves %d people when each person gets one door — size the bank to your shift headcount and add a second unit side by side when the team grows." % (total, total))
     elif f == "fe":
         paras = ["The %s phone locker has %s key-locked drawers with transparent windows and two keys per drawer, %s. Overall size %s." % (
-            p["sku"], a.get("Storage unit", ""), "on 2-inch PU castors (240 kg)" if a.get("Type") == "Mobile" else "for wall hanging or a tabletop", dims)]
+            p["sku"], a.get("Storage unit", ""), "on 2-inch PU castors (200 kg load capacity)" if a.get("Type") == "Mobile" else "for wall hanging or a tabletop", dims)]
     elif f == "fp":
         paras = ["The %s is a %s steel bench, %s, rated for 300 kg, linkable and fitted with leveller screws." % (p["sku"], a.get("Width", ""), dims)]
     elif f == "wpk_1":
@@ -149,6 +155,12 @@ def variant_copy(p, fam_variants):
     elif f == "ekc":
         paras = ["The %s is a Tanko tilt-out bin cart: layers A and B carry %s tilt-out bins and layer C takes a %s. Bins tilt out 50° for picking, and the cart runs on 4-inch PU castors rated for 400 kg." % (
             p["sku"], a.get("Layer A, B", ""), (a.get("Layer C") or "").lower())]
+    elif f == "wp-9031":
+        paras = ["The %s is a Tanko steel monitor stand in %s, W600 x D240 x H80 mm, with a document holder, tray, hook and anti-slip design. It raises the monitor to a better viewing angle and keeps paperwork and small tools off the work surface." % (
+            p["sku"], (a.get("Color") or "").lower())]
+    elif f == "haa":
+        paras = ["The %s is a Tanko chest of drawers, %s, with a steel cabinet, rubber wood top and leveller screws. Each drawer is rated for 35 kg and comes with Tanko's patented partitions (15 dividers included)." % (
+            p["sku"], dims)]
     elif f == "kp-47":
         paras = ["The %s is a steel tray that hangs on a Tanko perforated board, W250 x D100 x H60 mm, holding up to 6 kg. Colour: %s." % (
             p["sku"], a.get("Color", ""))]
@@ -189,7 +201,7 @@ def first_variant_dir(cat, fam):
 
 
 LOCKER_TPL = "locker/locker-white/fba-202w/"
-TPL_BY_FAM = {"fc": LOCKER_TPL, "fd": LOCKER_TPL, "fe": LOCKER_TPL, "fp": LOCKER_TPL, "wpk_1": "workbench/wp-9_1/wp-9003/"}
+TPL_BY_FAM = {"fc": LOCKER_TPL, "fd": LOCKER_TPL, "fe": LOCKER_TPL, "fp": LOCKER_TPL, "wpk_1": "workbench/wp-9_1/wp-9003/", "wp-9031": "workbench/wp-9_1/wp-9003/"}
 FAM_TPL = {"locker": "locker/locker-white/", "workbench": "workbench/wp-9_1/"}
 
 
@@ -286,7 +298,9 @@ def make_variant(p, fam_variants):
     h1 = "%s %s" % (sname, sku)
     title = "%s %s | Tanko Malaysia" % (sku, sname)
     if len(title) > 68:
-        title = "%s %s | Primaxs" % (sku, sname)
+        title = "%s %s | Primaxs" % (sku, sname.replace(" Steel ", " "))
+    if len(title) > 70:
+        title = "%s %s" % (sku, sname.replace(" Steel ", " "))
     desc = clip("%s %s by Tanko%s. Supplied in Malaysia by Primaxs, exclusive Tanko distributor since 2006 — request a quote in Ringgit." % (
         sku, sname.lower(), (", " + dims) if dims else ""))
     img = (p.get("image_paths") or [None])[0]

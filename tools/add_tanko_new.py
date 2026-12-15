@@ -33,7 +33,7 @@ for p in products:
 cat_name = {p["category_slug"]: p["category"] for p in products if p.get("category_slug")}
 
 # tanko.com.tw category -> our category slug
-CAT = {"Storage Cabinet": "locker", "Tool Cabinet": "tool-cabinet", "CNC Tool Cabinet": "cnc-tool",
+CAT = {"For Home": "household-items", "Rack": "rack", "Household Items": "household-items", "Parts Cabinet": "parts-cabinet", "Documents Cabinet": "documents-cabinet", "Storage Cabinet": "locker", "Tool Cabinet": "tool-cabinet", "CNC Tool Cabinet": "cnc-tool",
        "Workstation": "workstation", "Workbench": "workbench", "Perforated Board": "perforated-board"}
 
 

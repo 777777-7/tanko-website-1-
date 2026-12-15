@@ -32,7 +32,7 @@ def fix(m):
     url = m.group(2); k = tuple(url[len(SITE) + 1:].strip("/").split("/"))
     return m.group(1) + ("%d models (" % len(fam[k]) if k in fam else m.group(3))
 s = re.sub(r"(\((%s/[a-z-]+/[^/)]+/)\): )(\d+ models \()" % re.escape(SITE), fix, s)
-NAMES = {"fc": "Shoe Cabinet", "fd": "Locker (Key Lock)", "fe": "Cell Phone Locker with Drawers", "fp": "Bench", "wpk_1": "Packing Station: Tabletop Cutter"}
+NAMES = {"fc": "Shoe Cabinet", "fd": "Locker (Key Lock)", "fe": "Cell Phone Locker with Drawers", "fp": "Bench", "wpk_1": "Packing Station: Tabletop Cutter", "wp-9031": "Monitor Stand"}
 for (c, f), v in fam.items():
     if f not in NAMES or "/%s/%s/" % (c, f) in s: continue
     skus = [x["sku"] for x in v]; sizes = sorted({x["dimensions"] for x in v if x.get("dimensions")})

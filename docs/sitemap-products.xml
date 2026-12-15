@@ -17280,4 +17280,34 @@
       <image:title>WPK-15 · Tabletop Cutter</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://www.storagesystem.com.my/workbench/wp-9031/wp-9031-black/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://www.storagesystem.com.my/asset3/WP-9031%20(Black).webp</image:loc>
+      <image:title>WP-9031 (Black) · Monitor Stand</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.storagesystem.com.my/workbench/wp-9031/wp-9031-white/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://www.storagesystem.com.my/asset3/WP-9031%20(White).webp</image:loc>
+      <image:title>WP-9031 (White) · Monitor Stand</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.storagesystem.com.my/household-items/haa/haa-773w/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://www.storagesystem.com.my/asset3/HAA-773W.webp</image:loc>
+      <image:title>HAA-773W · Chest of Drawers</image:title>
+    </image:image>
+  </url>
 </urlset>

@@ -72,7 +72,7 @@
   </url>
   <url>
     <loc>https://www.storagesystem.com.my/guides/</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -374,6 +374,36 @@
     <image:image>
       <image:loc>https://www.storagesystem.com.my/feed-img/asset3__TKI-2515-9.jpg</image:loc>
       <image:title>Tanko TKI-2515-9 parts cabinet with 75 anti-static drawers</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.storagesystem.com.my/guides/steel-shoe-cabinet-malaysia/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.storagesystem.com.my/asset3/FCD-30918.webp</image:loc>
+      <image:title>Steel Shoe Cabinets for Factories, Cleanrooms &amp; Surau in Malaysia</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.storagesystem.com.my/guides/phone-locker-malaysia/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.storagesystem.com.my/asset3/FEA-630M.webp</image:loc>
+      <image:title>Phone Lockers for Factories, Cleanrooms &amp; Exam Halls in Malaysia</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.storagesystem.com.my/guides/kabinet-kasut-besi-loker-telefon-malaysia/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.storagesystem.com.my/asset3/FCC-30312.webp</image:loc>
+      <image:title>Kabinet Kasut Besi &amp; Loker Telefon untuk Kilang, Surau &amp; Sekolah</image:title>
     </image:image>
   </url>
 </urlset>
