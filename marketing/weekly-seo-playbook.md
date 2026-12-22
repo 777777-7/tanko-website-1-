@@ -116,3 +116,12 @@ top 10 is weak. That is the reason for one research-led page a week rather than 
 - HEUER vises (WP-53) now say made in Germany and show jaw specs. Site search now includes every model. All 114 Chinese pages rebuilt.
 - Still price on request: every "+ FCP-2" legs version (FCP-2 is in no price list), EKC shelf / perforated board carts, WP-51 and WP-53 vises.
 - Title prices updated on approval (22 Dec): /locker/ RM615, locker-gray RM1,832, locker-white RM1,350. Wording unchanged; watch these three in GSC for 4 weeks.
+
+## 22 Dec 2026 (evening): SEO + AI-search pass
+- GSC 28 days: 289 clicks / 22.2k impr / 1.3% CTR / pos 22.7 (243 / 11.0k / 21.2 on 5 Nov). Indexed 2,030, not indexed 144.
+- **Average positions are not comparable across 19 Nov.** "heavy duty workbench malaysia" went from 1-3 impr/day at pos 2-9 to a constant ~10/day at pos ~46 overnight, because about 12 of our deeper pages (pos 40-90) are now counted. Best page is still ~5. No rollback, no title change. Judge by clicks and by the best page per query.
+- **Internal links:** 155 of 159 range pages had no link to any guide. `tools/add_range_links.py` added 540 links (sub-category page + 2-4 guides). /tool-cabinet/heavy-duty-tool-cabinet/ (963 impr, pos 27) had only 6 inbound pages.
+- **"storage system(s) malaysia" cluster** (~770 impr, pos 50-68): the phrase was missing from the homepage and the guide. Added a types-and-prices table + 3 FAQs to the industrial storage guide (best page, pos 30), 1 FAQ each on the homepage and the KL/Selangor page. Re-read 19 Jan.
+- Heavy-duty tool cabinet page +2 FAQs. New Chinese pages: /zh/locker/fc, fd, fe, fp.
+- Fixed: today's earlier zh rebuild had dropped the language menu from every zh page. **Always run tools/add_lang_picker.py after build_lang.py.**
+- Off-site: Brave brand query still all.biz #1, contact.page #2 (old KL address), our /about/ now #3 (was #7). No reply to the 5 Nov correction emails. Bing Webmaster is signed out.
