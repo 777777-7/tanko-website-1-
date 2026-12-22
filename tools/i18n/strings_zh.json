@@ -44,7 +44,7 @@
 163
 ],
 [
-"Guide price in Ringgit. Your quotation confirms the final price.",
+"(guide price — final quotation on request)",
 159
 ],
 [
@@ -85,7 +85,7 @@
 ],
 [
 "Workbenches",
-130
+123
 ],
 [
 "Perforated board",
@@ -125,7 +125,7 @@
 ],
 [
 "Standard",
-88
+87
 ],
 [
 "N / F / S / W",
@@ -160,16 +160,16 @@
 70
 ],
 [
+"Tool Cabinet",
+63
+],
+[
 "Qty",
 63
 ],
 [
 "Model&nbsp;No.",
 62
-],
-[
-"Tool Cabinet",
-61
 ],
 [
 "Drawer",
@@ -201,7 +201,7 @@
 ],
 [
 "Accessories",
-56
+55
 ],
 [
 "Hanging Cabinet",
@@ -229,7 +229,7 @@
 ],
 [
 "Modular Workstations",
-47
+46
 ],
 [
 "With leveler screws",
@@ -248,10 +248,6 @@
 45
 ],
 [
-"Perforated Boards",
-43
-],
-[
 "Workbench top materials compared",
 42
 ],
@@ -260,20 +256,16 @@
 42
 ],
 [
+"Perforated Boards",
+41
+],
+[
 "Loading",
 41
 ],
 [
 "Cabinet ▸ Steel",
 41
-],
-[
-"Sizes, prices and advice",
-40
-],
-[
-"About this range",
-40
 ],
 [
 "Primaxs Marketing (M) Sdn Bhd is the exclusive Malaysia distributor for Tanko. Nationwide delivery from our Selangor warehouse, Ringgit pricing and local warranty.",
@@ -320,10 +312,6 @@
 37
 ],
 [
-"Tool Cabinets",
-36
-],
-[
 "Step&nbsp;04",
 36
 ],
@@ -348,7 +336,7 @@
 35
 ],
 [
-"Perforated boards",
+"Tool Cabinets",
 34
 ],
 [
@@ -362,6 +350,10 @@
 [
 "EB",
 34
+],
+[
+"Perforated boards",
+33
 ],
 [
 "TG (H36) / TH (H43)",
@@ -384,11 +376,15 @@
 30
 ],
 [
+"Heavy Duty Workbench",
+29
+],
+[
 "All",
 29
 ],
 [
-"Choose a model",
+"Product Ranges in this Category",
 29
 ],
 [
@@ -404,19 +400,23 @@
 29
 ],
 [
+"Perforated Board",
+29
+],
+[
 "Type",
 29
 ],
 [
-"Heavy Duty Workbench —",
+"Parts Cabinet",
+29
+],
+[
+"Mobile",
 28
 ],
 [
 "Laminate, Rubber, Stainless steel",
-28
-],
-[
-"Perforated Board",
 28
 ],
 [
@@ -430,14 +430,6 @@
 [
 "Gray",
 28
-],
-[
-"Parts Cabinet",
-28
-],
-[
-"Parts Cabinets",
-26
 ],
 [
 "Universal socket",
@@ -476,7 +468,7 @@
 26
 ],
 [
-"Mobile",
+"Professional Workstation",
 25
 ],
 [
@@ -489,7 +481,11 @@
 ],
 [
 "CNC Tool Storage",
-25
+24
+],
+[
+"Parts Cabinets",
+24
 ],
 [
 "8 configurations. Every variant below has its own detail page.",
@@ -509,10 +505,6 @@
 ],
 [
 "EB (T drawer)",
-24
-],
-[
-"Professional Workstation —",
 24
 ],
 [
@@ -580,16 +572,16 @@
 22
 ],
 [
-"White / Black",
-21
-],
-[
 "Hanger Racks",
 21
 ],
 [
 "CNC Tool Cabinet with Door",
-20
+21
+],
+[
+"White / Black",
+21
 ],
 [
 "Workbench Loading",
@@ -612,7 +604,7 @@
 20
 ],
 [
-"Classic Workstation —",
+"Classic Workstation",
 20
 ],
 [
@@ -652,19 +644,15 @@
 18
 ],
 [
-"Documents Cabinets",
-18
-],
-[
 "Heavy Duty",
 18
 ],
 [
-"Steel Top Workbench —",
+"Steel Top Workbench",
 18
 ],
 [
-"Stainless Steel Workbench —",
+"Stainless Steel Workbench",
 18
 ],
 [
@@ -748,6 +736,14 @@
 18
 ],
 [
+"Documents Cabinets",
+17
+],
+[
+"Professional Workbench",
+17
+],
+[
 "1800mm",
 17
 ],
@@ -776,12 +772,12 @@
 17
 ],
 [
-"Industrial storage systems in Malaysia: types and prices",
+"CNC Trolley",
 17
 ],
 [
-"Professional Workbench —",
-16
+"Industrial storage systems in Malaysia: types and prices",
+17
 ],
 [
 "400kg load capacity",
@@ -797,10 +793,6 @@
 ],
 [
 "Storage Cabinet",
-16
-],
-[
-"CNC Trolley",
 16
 ],
 [
@@ -844,11 +836,11 @@
 14
 ],
 [
-"With divider",
+"2000kg",
 14
 ],
 [
-"2000kg",
+"Trolley",
 14
 ],
 [
@@ -870,6 +862,14 @@
 [
 "Stand-alone",
 14
+],
+[
+"Display Stand",
+14
+],
+[
+"Mobile Tool Cabinet",
+13
 ],
 [
 "Professional",
@@ -948,7 +948,7 @@
 12
 ],
 [
-"Mobile Tool Cabinet —",
+"4 variants",
 12
 ],
 [
@@ -992,11 +992,15 @@
 12
 ],
 [
-"Racks",
+"Hanger Rack",
+12
+],
+[
+"Tilt Out Bins Cart",
 11
 ],
 [
-"Which kind do you need?",
+"Packing Station",
 11
 ],
 [
@@ -1017,10 +1021,6 @@
 ],
 [
 "2 configurations. Every variant below has its own detail page.",
-11
-],
-[
-"Trolley",
 11
 ],
 [
@@ -1048,14 +1048,6 @@
 11
 ],
 [
-"Display Stand",
-11
-],
-[
-"Tilt Out Bins Cart",
-10
-],
-[
 "&middot; 28 variants",
 10
 ],
@@ -1064,7 +1056,11 @@
 10
 ],
 [
-"Rubber, laminate, wood, stainless steel and Tanko top.",
+"2 variants",
+10
+],
+[
+"Rubber, laminate, wood, stainless steel and Tanko (Malaysia distributor: Primaxs) top.",
 10
 ],
 [
@@ -1089,10 +1085,6 @@
 ],
 [
 "White",
-10
-],
-[
-"4 variants",
 10
 ],
 [
@@ -1156,6 +1148,10 @@
 10
 ],
 [
+"Racks",
+9
+],
+[
 "Performance",
 9
 ],
@@ -1164,11 +1160,7 @@
 9
 ],
 [
-"Packing Station",
-9
-],
-[
-"Every model",
+"Workbench Accessories",
 9
 ],
 [
@@ -1180,11 +1172,11 @@
 9
 ],
 [
-"Workbench-Top Tanko top : (H)36mm,43mm Others : (H)50mm",
+"Ｗorkbench-Top Tanko (Malaysia distributor: Primaxs) top : (H)36mm,43mm Others : (H)50mm",
 9
 ],
 [
-"Tanko top(T)",
+"Tanko (Malaysia distributor: Primaxs) top(T)",
 9
 ],
 [
@@ -1232,10 +1224,6 @@
 9
 ],
 [
-"Black or white",
-9
-],
-[
 "Hanging Bin Set",
 9
 ],
@@ -1264,7 +1252,11 @@
 9
 ],
 [
-"Performance Workbench —",
+"Pull-out Rack",
+9
+],
+[
+"Performance Workbench",
 8
 ],
 [
@@ -1284,15 +1276,7 @@
 8
 ],
 [
-"2 variants",
-8
-],
-[
-"Workbench Accessories",
-8
-],
-[
-"Hexagonal Workbench —",
+"Hexagonal Workbench",
 8
 ],
 [
@@ -1508,7 +1492,7 @@
 8
 ],
 [
-"Hanger Rack —",
+"Documents Tray",
 8
 ],
 [
@@ -1568,12 +1552,16 @@
 8
 ],
 [
-"Pull-out Rack",
+"Blue",
 8
 ],
 [
-"Blue",
-8
+"Documents cabinet (Floor-standing)",
+7
+],
+[
+"Bench Vise",
+7
 ],
 [
 "45kg",
@@ -1584,11 +1572,23 @@
 7
 ],
 [
+"Ｗith divider",
+7
+],
+[
+"With divider",
+7
+],
+[
 "Materials",
 7
 ],
 [
-"90% extension with 100kg load capacity",
+"Black or white",
+7
+],
+[
+"90% extention with 100kg load capacity",
 7
 ],
 [
@@ -1596,7 +1596,7 @@
 7
 ],
 [
-"100% extension with 200kg load capacity",
+"100% extention with 200kg load capacity",
 7
 ],
 [
@@ -1636,7 +1636,7 @@
 7
 ],
 [
-"3 drawer sizes",
+"Team Case",
 7
 ],
 [
@@ -1652,16 +1652,8 @@
 7
 ],
 [
-"Documents Tray",
-7
-],
-[
 "Steel document cabinets for production offices",
 7
-],
-[
-"Up to 600 kg",
-6
 ],
 [
 "WE",
@@ -1752,7 +1744,11 @@
 6
 ],
 [
-"Castors rated to 400 kg",
+"Standard Tool Cabinet",
+6
+],
+[
+"Heavy-Duty Tool Cabinet",
 6
 ],
 [
@@ -1936,10 +1932,6 @@
 6
 ],
 [
-"Documents cabinet (Floor-standing) —",
-6
-],
-[
 "2 Drawer types",
 6
 ],
@@ -1952,6 +1944,10 @@
 6
 ],
 [
+"Locker",
+6
+],
+[
 "(W900xD515xH1800mm),",
 6
 ],
@@ -1960,11 +1956,15 @@
 6
 ],
 [
-"WAT",
+"Chest of Drawers",
+6
+],
+[
+"Mobile Hanger Rack",
 5
 ],
 [
-"Bench Vise",
+"WAT",
 5
 ],
 [
@@ -2012,18 +2012,6 @@
 5
 ],
 [
-"Fixed or on castors",
-5
-],
-[
-"Standard Tool Cabinet",
-5
-],
-[
-"Heavy-Duty Tool Cabinet",
-5
-],
-[
 "15 variants",
 5
 ],
@@ -2057,6 +2045,10 @@
 ],
 [
 "Hooks",
+5
+],
+[
+"Hangers",
 5
 ],
 [
@@ -2120,11 +2112,23 @@
 5
 ],
 [
+"CNC Tool Cabinet",
+5
+],
+[
 "Tool holders",
 5
 ],
 [
 "BT-30 / BT-40 / BT-50 / HSK-40 / HSK-63",
+5
+],
+[
+"Parts Bin",
+5
+],
+[
+"3 drawer sizes",
 5
 ],
 [
@@ -2152,6 +2156,10 @@
 5
 ],
 [
+"Household Items",
+4
+],
+[
 "1200mm",
 4
 ],
@@ -2164,7 +2172,7 @@
 4
 ],
 [
-"Benchwork —",
+"Benchwork",
 4
 ],
 [
@@ -2268,7 +2276,7 @@
 4
 ],
 [
-"Step.3 Workbench-Top",
+"Step.3 Ｗorkbench-Top",
 4
 ],
 [
@@ -2281,6 +2289,10 @@
 ],
 [
 "Hexagonal workbenches",
+4
+],
+[
+"Tray",
 4
 ],
 [
@@ -2300,11 +2312,7 @@
 4
 ],
 [
-"Trolley —",
-4
-],
-[
-"Packing Cart",
+"48 variants",
 4
 ],
 [
@@ -2412,10 +2420,6 @@
 4
 ],
 [
-"Hangers",
-4
-],
-[
 "Monitor Arm",
 4
 ],
@@ -2456,10 +2460,6 @@
 4
 ],
 [
-"3 sizes",
-4
-],
-[
 "Professional Workstation — Storage Cabinet",
 4
 ],
@@ -2469,6 +2469,10 @@
 ],
 [
 "60 pcs",
+4
+],
+[
+"Team Bin",
 4
 ],
 [
@@ -2505,10 +2509,6 @@
 ],
 [
 "Panel+Light",
-4
-],
-[
-"CNC Tool Cabinet",
 4
 ],
 [
@@ -2600,14 +2600,6 @@
 4
 ],
 [
-"Parts Bin",
-4
-],
-[
-"Team Case",
-4
-],
-[
 "CEA drawer x 30 pcs",
 4
 ],
@@ -2632,10 +2624,6 @@
 4
 ],
 [
-"Mobile Hanger Rack —",
-4
-],
-[
 "Hanger Rack with leveler screws",
 4
 ],
@@ -2656,7 +2644,11 @@
 4
 ],
 [
-"Documents cabinet (Desktop) —",
+"Documents Cabinet",
+4
+],
+[
+"Documents cabinet (Desktop)",
 4
 ],
 [
@@ -2692,11 +2684,11 @@
 4
 ],
 [
-"Locker",
+"Closet rod x1 /unit,",
 4
 ],
 [
-"Closet rod x1 /unit,",
+"Mould Rack",
 4
 ],
 [
@@ -2712,15 +2704,11 @@
 4
 ],
 [
-"Household Items",
-4
+"Browse the range",
+3
 ],
 [
-"Chest of Drawers",
-4
-],
-[
-"Workstations",
+"Multi-Config",
 3
 ],
 [
@@ -2796,7 +2784,7 @@
 3
 ],
 [
-"Workbench-Top (H) 50mm",
+"Ｗorkbench-Top (H) 50mm",
 3
 ],
 [
@@ -2920,10 +2908,6 @@
 3
 ],
 [
-"Tray",
-3
-],
-[
 "loading：20kg",
 3
 ],
@@ -2953,6 +2937,10 @@
 ],
 [
 "17 variants",
+3
+],
+[
+"Packing Cart",
 3
 ],
 [
@@ -3256,10 +3244,6 @@
 3
 ],
 [
-"Hanger Rack",
-3
-],
-[
 "1 set",
 3
 ],
@@ -3300,10 +3284,6 @@
 3
 ],
 [
-"Documents Cabinet",
-3
-],
-[
 "3 variants &middot; Documents Cabinet",
 3
 ],
@@ -3324,10 +3304,6 @@
 3
 ],
 [
-"Mould Rack",
-3
-],
-[
 "per pull-out shelf",
 3
 ],
@@ -3336,135 +3312,11 @@
 3
 ],
 [
-"Tool cabinets",
-2
-],
-[
-"Hanger racks",
-2
-],
-[
-"Benches for assembly, repair and packing.",
-2
-],
-[
-"Drawers that lock, roll and carry weight.",
-2
-],
-[
-"A full wall of bench, storage and light.",
-2
-],
-[
-"CNC tool storage",
-2
-],
-[
-"Holders for BT, HSK and ISO tooling.",
-2
-],
-[
-"Mould racks and pull-out racks.",
-2
-],
-[
-"For staff, shoes and phones.",
-2
-],
-[
-"Small parts, sorted and visible.",
-2
-],
-[
-"Tools and stock hung where you can see them.",
-2
-],
-[
-"A4 drawers for forms and records.",
-2
-],
-[
-"Boards, hooks and bins for any wall.",
-2
-],
-[
-"Steel drawers for home and office.",
-2
-],
-[
-"20 or 30 key-locked drawers",
-2
-],
-[
-"Phone lockers",
+"Workstations",
 2
 ],
 [
 "and",
-2
-],
-[
-"For vises, presses and engine work.",
-2
-],
-[
-"Up to 2,000 kg",
-2
-],
-[
-"1224 to 2100 mm wide",
-2
-],
-[
-"The everyday bench. Add drawers, a panel, sockets and light.",
-2
-],
-[
-"1500 or 1800 mm wide",
-2
-],
-[
-"A lighter bench for assembly and packing.",
-2
-],
-[
-"Black or white frame",
-2
-],
-[
-"1200 or 1500 mm wide",
-2
-],
-[
-"Wipes clean for food, pharma and labs.",
-2
-],
-[
-"1217 to 1821 mm wide",
-2
-],
-[
-"Six people around one bench.",
-2
-],
-[
-"2500 mm across",
-2
-],
-[
-"Paper roll, shelf and drawers within reach.",
-2
-],
-[
-"Roll holder and shelf",
-2
-],
-[
-"1500 mm wide",
-2
-],
-[
-"Vises, stools and lights for the bench.",
 2
 ],
 [
@@ -3492,7 +3344,7 @@
 2
 ],
 [
-"Workbench Seating —",
+"Workbench Seating",
 2
 ],
 [
@@ -3500,23 +3352,15 @@
 2
 ],
 [
-"Bench Vise —",
-2
-],
-[
 "Taiwan",
 2
 ],
 [
-"Ultra Thin LED Light —",
+"Ultra Thin LED Light",
 2
 ],
 [
 "WP-9003 / WP-9004",
-2
-],
-[
-"Packing Station —",
 2
 ],
 [
@@ -4140,47 +3984,7 @@
 2
 ],
 [
-"Lockable drawers for hand tools.",
-2
-],
-[
-"45 kg per drawer",
-2
-],
-[
-"Deep drawers for dies, parts and heavy tooling.",
-2
-],
-[
-"100 kg per drawer, 200 kg per T drawer",
-2
-],
-[
-"700, 1000 or 1200 mm tall",
-2
-],
-[
-"Take the tools to the job.",
-2
-],
-[
-"Shelves, drawers or stainless steel",
-2
-],
-[
-"Small parts that tilt out to your hand.",
-2
-],
-[
-"Bins tilt 50°",
-2
-],
-[
-"Tool Cabinet —",
-2
-],
-[
-"Tool Cabinet - H700 —",
+"Tool Cabinet - H700",
 2
 ],
 [
@@ -4188,19 +3992,19 @@
 2
 ],
 [
-"Tool Cabinet - H1000 —",
+"Tool Cabinet - H1000",
 2
 ],
 [
-"48 variants",
-2
-],
-[
-"Tool Cabinet - H1200 —",
+"Tool Cabinet - H1200",
 2
 ],
 [
 "64 variants",
+2
+],
+[
+"Products",
 2
 ],
 [
@@ -4412,34 +4216,6 @@
 2
 ],
 [
-"Steel boards for walls and benches.",
-2
-],
-[
-"5 colours",
-2
-],
-[
-"900 to 2100 mm wide",
-2
-],
-[
-"Clip on, move them whenever the job changes.",
-2
-],
-[
-"Metal, plastic or stainless",
-2
-],
-[
-"Bins, shelves and holders for each kind of tool.",
-2
-],
-[
-"12 lines",
-2
-],
-[
 "13 variants",
 2
 ],
@@ -4604,30 +4380,6 @@
 2
 ],
 [
-"Black cabinets, tool wall, sockets and light in one run.",
-2
-],
-[
-"620 to 3660 mm wide",
-2
-],
-[
-"12 lines that fit together",
-2
-],
-[
-"The same idea in light grey steel.",
-2
-],
-[
-"600 to 3000 mm wide",
-2
-],
-[
-"10 lines that fit together",
-2
-],
-[
 "RY",
 2
 ],
@@ -4673,6 +4425,10 @@
 ],
 [
 "from RM2,205.15",
+2
+],
+[
+"3 sizes",
 2
 ],
 [
@@ -4792,10 +4548,6 @@
 2
 ],
 [
-"Team Bin",
-2
-],
-[
 "TA-154 / TA-155 are optional.",
 2
 ],
@@ -4888,30 +4640,6 @@
 2
 ],
 [
-"Holders stand upright in drawers that lock.",
-2
-],
-[
-"200 kg per T drawer",
-2
-],
-[
-"Bring the next set of holders to the machine.",
-2
-],
-[
-"Holders on racks behind doors that lock.",
-2
-],
-[
-"900 to 910 mm wide",
-2
-],
-[
-"Solid or window doors",
-2
-],
-[
 "from RM1,349.60",
 2
 ],
@@ -4980,51 +4708,11 @@
 2
 ],
 [
-"See-through drawers for screws, fuses and fittings.",
+"Hanging Bin",
 2
 ],
 [
-"Clear drawer fronts",
-2
-],
-[
-"450 to 904 mm wide",
-2
-],
-[
-"Open bins that stack or hang.",
-2
-],
-[
-"5 sizes of each",
-2
-],
-[
-"Up to 50 kg",
-2
-],
-[
-"Clip small boxes together into a wall.",
-2
-],
-[
-"See-through fronts",
-2
-],
-[
-"Team Bin —",
-2
-],
-[
-"Hanging Bin —",
-2
-],
-[
-"Tilt Out Bin —",
-2
-],
-[
-"Team Case —",
+"Tilt Out Bin",
 2
 ],
 [
@@ -5168,26 +4856,6 @@
 2
 ],
 [
-"A tool wall you can stand anywhere, or wheel around.",
-2
-],
-[
-"Single or double-sided",
-2
-],
-[
-"Stand-alone or mobile",
-2
-],
-[
-"Show products on shelves and hooks.",
-2
-],
-[
-"Drawer holds 45 kg",
-2
-],
-[
 "Double-sided",
 2
 ],
@@ -5209,10 +4877,6 @@
 ],
 [
 "Double-sided ❘ KR-24",
-2
-],
-[
-"Display Stand —",
 2
 ],
 [
@@ -5360,27 +5024,7 @@
 2
 ],
 [
-"A4 drawers for forms, job cards and records.",
-2
-],
-[
-"Desktop or floor-standing",
-2
-],
-[
-"1 to 3 columns",
-2
-],
-[
-"Stacked trays for the desk.",
-2
-],
-[
-"260 mm wide",
-2
-],
-[
-"Documents cabinet (With doors) —",
+"Documents cabinet (With doors)",
 2
 ],
 [
@@ -5389,14 +5033,6 @@
 ],
 [
 "The TOA-14 document tray",
-2
-],
-[
-"Key or combination lock",
-2
-],
-[
-"3 to 27 doors",
 2
 ],
 [
@@ -5484,30 +5120,6 @@
 2
 ],
 [
-"Pull the shelf out, lift the mould straight up.",
-2
-],
-[
-"1,000 kg per shelf",
-2
-],
-[
-"Optional 500 kg hoist rail",
-2
-],
-[
-"Shelves that slide out for tools and jigs.",
-2
-],
-[
-"80 kg per shelf",
-2
-],
-[
-"Links side by side",
-2
-],
-[
 "Pull-out shelves",
 2
 ],
@@ -5552,18 +5164,6 @@
 2
 ],
 [
-"A steel cabinet with a rubber wood top.",
-2
-],
-[
-"35 kg per drawer",
-2
-],
-[
-"700 or 900 mm wide",
-2
-],
-[
 "Chest of Drawers Household Items",
 2
 ],
@@ -5588,39 +5188,91 @@
 1
 ],
 [
-"Workbenches and steel storage for industry",
+"The Tanko catalogue, distributed in Malaysia since 2006.",
 1
 ],
 [
-"Made by Tanko in Taiwan. Supplied and supported in Malaysia by Primaxs.",
+"Authorised dealer for Tanko Enterprise Co., Ltd. — the Taiwan industrial-storage manufacturer since 1975. Stocked in Selangor, quoted in Ringgit, warranty administered locally.",
 1
 ],
 [
-"CNC storage",
+"Eleven core Tanko ranges,",
 1
 ],
 [
-"Explore the range",
+"from workbench to CNC storage.",
 1
 ],
 [
-"Eleven ranges, from workbenches to CNC tool storage.",
+"Heavy-duty industrial workbenches, all sizes",
 1
 ],
 [
-"Parts cabinets",
+"Standard, heavy-duty, trolleys &amp; tilt-out carts",
 1
 ],
 [
-"Document cabinets",
+"Configurable production &amp; assembly workstations",
 1
 ],
 [
-"Chests of drawers",
+"CNC tool cabinets &amp; trolleys — BT, HSK, ISO",
 1
 ],
 [
-"New and popular",
+"Mould racks &amp; pull-out storage racks",
+1
+],
+[
+"Personal &amp; departmental steel storage lockers",
+1
+],
+[
+"Parts cabinets, bins &amp; team cases",
+1
+],
+[
+"Mobile &amp; fixed hanger racks and display stands",
+1
+],
+[
+"A4 document cabinets &amp; document trays",
+1
+],
+[
+"Pegboards, hooks &amp; hangers",
+1
+],
+[
+"Chest of drawers &amp; home storage",
+1
+],
+[
+"Heavy-Duty Workbenches for Every Shop Floor",
+1
+],
+[
+"CNC Tool Storage — BT, HSK &amp; ISO",
+1
+],
+[
+"Modular Workstations You Can Configure",
+1
+],
+[
+"Flagship configurations,",
+1
+],
+[
+"real specifications.",
+1
+],
+[
+"New from Tanko",
+1
+],
+[
+"The latest Tanko ranges, now available in Malaysia through Primaxs &mdash; ask for a Ringgit quotation.",
 1
 ],
 [
@@ -5636,7 +5288,7 @@
 1
 ],
 [
-"For factories, cleanrooms &amp; surau",
+"For factories, cleanrooms & surau",
 1
 ],
 [
@@ -5644,35 +5296,15 @@
 1
 ],
 [
+"20 or 30 key-locked drawers",
+1
+],
+[
 "Monitor stand WP-9031",
 1
 ],
 [
-"Steel, with document holder &amp; tray",
-1
-],
-[
-"Professional Workbench",
-1
-],
-[
-"Heavy Duty Workbench",
-1
-],
-[
-"Mobile Tool Cabinet",
-1
-],
-[
-"Documents cabinet (Floor-standing)",
-1
-],
-[
-"Professional Workstation",
-1
-],
-[
-"Mobile Hanger Rack",
+"Steel, with document holder & tray",
 1
 ],
 [
@@ -5688,7 +5320,15 @@
 1
 ],
 [
-"Industries we serve across Malaysia",
+"Phone lockers",
+1
+],
+[
+"Industries we serve",
+1
+],
+[
+"across Malaysia.",
 1
 ],
 [
@@ -5748,7 +5388,23 @@
 1
 ],
 [
-"A local channel for a Taiwan catalogue",
+"Send us your model list",
+1
+],
+[
+"and we'll come back with a quote.",
+1
+],
+[
+"Send us your list",
+1
+],
+[
+"A local channel",
+1
+],
+[
+"for a Taiwan catalogue.",
 1
 ],
 [
@@ -5792,7 +5448,143 @@
 1
 ],
 [
-"Questions buyers ask",
+"tanko established",
+1
+],
+[
+"primaxs incorporated",
+1
+],
+[
+"product categories",
+1
+],
+[
+"SKUs catalogued",
+1
+],
+[
+"Workbenches, tool cabinets &amp; storage",
+1
+],
+[
+"for Malaysian industry.",
+1
+],
+[
+"Primaxs Marketing (M) Sdn Bhd is the exclusive Malaysia distributor for Tanko Enterprise Co., Ltd. — the Taiwan industrial storage manufacturer established in 1975. Our catalogue covers",
+1
+],
+[
+"industrial workbenches",
+1
+],
+[
+"modular workstations",
+1
+],
+[
+"tool cabinets",
+1
+],
+[
+"CNC tool storage",
+1
+],
+[
+"steel lockers",
+1
+],
+[
+"parts cabinets",
+1
+],
+[
+"warehouse racking",
+1
+],
+[
+"perforated boards",
+1
+],
+[
+"— all built to Taiwanese quality standards and supported locally from our Selangor office.",
+1
+],
+[
+"Malaysian factories, workshops and facilities choose Tanko because the range is engineered for real shop-floor conditions. Heavy-duty workbenches handle fabrication, assembly and maintenance tasks with load ratings that match production demands. Tool cabinets and roller cabinets keep expensive hand tools secure and organised across shifts. CNC tool storage protects BT, HSK and ISO tool holders from chips and moisture in machining shops across Selangor, Johor and Penang.",
+1
+],
+[
+"Whether you are outfitting a new production line in Klang, upgrading a maintenance workshop in Johor Bahru, or equipping a technical training centre in Kuching, Primaxs provides full specification support, Ringgit quotations, Malaysia stock on popular models and nationwide delivery. Our team has physically handled the full Tanko range — we help you select the right configuration, drawer layout and top material for your application, not just sell you a catalogue number.",
+1
+],
+[
+"We serve",
+1
+],
+[
+"manufacturing plants",
+1
+],
+[
+"automotive workshops",
+1
+],
+[
+"CNC machining shops",
+1
+],
+[
+"laboratories and cleanrooms",
+1
+],
+[
+"schools and campuses",
+1
+],
+[
+"electronics and EMS facilities",
+1
+],
+[
+", and",
+1
+],
+[
+"food and pharmaceutical production",
+1
+],
+[
+"across Malaysia. Every product comes with the Tanko manufacturer warranty, administered locally through our office — no cross-border RMA delays.",
+1
+],
+[
+"Browse the full range above, or",
+1
+],
+[
+"send us your model list",
+1
+],
+[
+"for a fast quotation with pricing, lead time and delivery options. We also recommend reading our",
+1
+],
+[
+"industrial storage guides",
+1
+],
+[
+"for practical advice on specifying workbenches, tool cabinets and storage systems for Malaysian conditions.",
+1
+],
+[
+"Questions Malaysian buyers",
+1
+],
+[
+"ask about Tanko storage.",
 1
 ],
 [
@@ -5904,114 +5696,6 @@
 1
 ],
 [
-"Workbenches, tool cabinets &amp; storage for Malaysian industry.",
-1
-],
-[
-"Primaxs Marketing (M) Sdn Bhd is the exclusive Malaysia distributor for Tanko Enterprise Co., Ltd. — the Taiwan industrial storage manufacturer established in 1975. Our catalogue covers",
-1
-],
-[
-"industrial workbenches",
-1
-],
-[
-"modular workstations",
-1
-],
-[
-"tool cabinets",
-1
-],
-[
-"steel lockers",
-1
-],
-[
-"parts cabinets",
-1
-],
-[
-"warehouse racking",
-1
-],
-[
-"perforated boards",
-1
-],
-[
-"— all built to Taiwanese quality standards and supported locally from our Selangor office.",
-1
-],
-[
-"Malaysian factories, workshops and facilities choose Tanko because the range is engineered for real shop-floor conditions. Heavy-duty workbenches handle fabrication, assembly and maintenance tasks with load ratings that match production demands. Tool cabinets and roller cabinets keep expensive hand tools secure and organised across shifts. CNC tool storage protects BT, HSK and ISO tool holders from chips and moisture in machining shops across Selangor, Johor and Penang.",
-1
-],
-[
-"Whether you are outfitting a new production line in Klang, upgrading a maintenance workshop in Johor Bahru, or equipping a technical training centre in Kuching, Primaxs provides full specification support, Ringgit quotations, Malaysia stock on popular models and nationwide delivery. Our team has physically handled the full Tanko range — we help you select the right configuration, drawer layout and top material for your application, not just sell you a catalogue number.",
-1
-],
-[
-"We serve",
-1
-],
-[
-"manufacturing plants",
-1
-],
-[
-"automotive workshops",
-1
-],
-[
-"CNC machining shops",
-1
-],
-[
-"laboratories and cleanrooms",
-1
-],
-[
-"schools and campuses",
-1
-],
-[
-"electronics and EMS facilities",
-1
-],
-[
-", and",
-1
-],
-[
-"food and pharmaceutical production",
-1
-],
-[
-"across Malaysia. Every product comes with the Tanko manufacturer warranty, administered locally through our office — no cross-border RMA delays.",
-1
-],
-[
-"Browse the full range above, or",
-1
-],
-[
-"send us your model list",
-1
-],
-[
-"for a fast quotation with pricing, lead time and delivery options. We also recommend reading our",
-1
-],
-[
-"industrial storage guides",
-1
-],
-[
-"for practical advice on specifying workbenches, tool cabinets and storage systems for Malaysian conditions.",
-1
-],
-[
 "Industrial Storage &amp; Tool Cabinets Malaysia | Primaxs",
 1
 ],
@@ -6036,11 +5720,19 @@
 1
 ],
 [
+"Tanko industrial workbenches for factories, workshops and assembly lines across Malaysia. Performance, Professional, Heavy Duty, Stainless Steel and Hexagonal lines, with rubber, laminate, stainless-steel or steel-top surfaces, plus accessories like bench vises and pegboards.",
+1
+],
+[
 "24 variants",
 1
 ],
 [
 "&middot; 9 variants",
+1
+],
+[
+"Sourcing Workbenches in Malaysia?",
 1
 ],
 [
@@ -6220,14 +5912,6 @@
 1
 ],
 [
-"Tanko industrial workbenches for factories, workshops and assembly lines across Malaysia. Performance, Professional, Heavy Duty, Stainless Steel and Hexagonal lines, with rubber, laminate, stainless-steel or steel-top surfaces, plus accessories like bench vises and pegboards.",
-1
-],
-[
-"Sourcing Workbenches in Malaysia?",
-1
-],
-[
 "A Tanko workbench with a pegboard upright, power sockets and a lockable drawer unit.",
 1
 ],
@@ -6300,15 +5984,11 @@
 1
 ],
 [
-"&middot; 24 variants",
-1
-],
-[
-"458 models across 14 lines. Prices are guide prices in Ringgit for the base configuration of each line; drawers, panels and lighting are quoted on top. Free delivery and installation in Selangor and Kuala Lumpur.",
-1
-],
-[
 "A heavy duty bench earns the name at the frame, not the top. These are rated to 2,000kg on the Steel Top and Heavy Duty lines — the load at which a lighter frame stops springing back and takes a permanent lean.",
+1
+],
+[
+"&middot; 24 variants",
 1
 ],
 [
@@ -6321,6 +6001,10 @@
 ],
 [
 "Sourcing Heavy Duty Workbenches in Malaysia?",
+1
+],
+[
+"458 models across 14 lines. Prices are guide prices in Ringgit for the base configuration of each line; drawers, panels and lighting are quoted on top. Free delivery and installation in Selangor and Kuala Lumpur.",
 1
 ],
 [
@@ -6372,10 +6056,6 @@
 1
 ],
 [
-"16 models across 4 lines. Prices are guide prices in Ringgit for the base configuration of each line; drawers, panels and lighting are quoted on top. Free delivery and installation in Selangor and Kuala Lumpur.",
-1
-],
-[
 "A hexagonal bench is a team cell, not a bench. Six operators work around one surface with shared tooling in the middle, which removes the walking between stations that a straight line of benches builds in.",
 1
 ],
@@ -6389,6 +6069,10 @@
 ],
 [
 "Sourcing Hexagonal Workbenches in Malaysia?",
+1
+],
+[
+"16 models across 4 lines. Prices are guide prices in Ringgit for the base configuration of each line; drawers, panels and lighting are quoted on top. Free delivery and installation in Selangor and Kuala Lumpur.",
 1
 ],
 [
@@ -6408,15 +6092,11 @@
 1
 ],
 [
-"6 variants &middot; Packing Station",
-1
-],
-[
-"6 models across 1 lines. Prices are guide prices in Ringgit for the base configuration of each line; drawers, panels and lighting are quoted on top. Free delivery and installation in Selangor and Kuala Lumpur.",
-1
-],
-[
 "A packing station is a bench that runs continuously, and the thing that fails first is never the frame — it is the reach. Carton stock, tape, labels and the scanner all end up on the work surface, and the packer loses seconds per parcel to clutter.",
+1
+],
+[
+"6 variants &middot; Packing Station",
 1
 ],
 [
@@ -6440,15 +6120,15 @@
 1
 ],
 [
+"6 models across 1 lines. Prices are guide prices in Ringgit for the base configuration of each line; drawers, panels and lighting are quoted on top. Free delivery and installation in Selangor and Kuala Lumpur.",
+1
+],
+[
 "Packing Station Workbenches Malaysia | Primaxs",
 1
 ],
 [
 "Tanko packing station workbenches Malaysia — built for despatch benches that run all day. Taiwan-made, Ringgit pricing, local warranty.",
-1
-],
-[
-"56 models across 4 lines. Prices are guide prices in Ringgit for the base configuration of each line; drawers, panels and lighting are quoted on top. Free delivery and installation in Selangor and Kuala Lumpur.",
 1
 ],
 [
@@ -6468,6 +6148,10 @@
 1
 ],
 [
+"56 models across 4 lines. Prices are guide prices in Ringgit for the base configuration of each line; drawers, panels and lighting are quoted on top. Free delivery and installation in Selangor and Kuala Lumpur.",
+1
+],
+[
 "Performance Workbenches Malaysia — from RM904 | Primaxs",
 1
 ],
@@ -6477,10 +6161,6 @@
 ],
 [
 "Performance Workbenches Malaysia | Primaxs",
-1
-],
-[
-"156 models across 8 lines. Prices are guide prices in Ringgit for the base configuration of each line; drawers, panels and lighting are quoted on top. Free delivery and installation in Selangor and Kuala Lumpur.",
 1
 ],
 [
@@ -6500,6 +6180,10 @@
 1
 ],
 [
+"156 models across 8 lines. Prices are guide prices in Ringgit for the base configuration of each line; drawers, panels and lighting are quoted on top. Free delivery and installation in Selangor and Kuala Lumpur.",
+1
+],
+[
 "Professional Workbenches Malaysia — from RM1,277 | Primaxs",
 1
 ],
@@ -6512,6 +6196,10 @@
 1
 ],
 [
+"Stainless is not a finish on these benches, it is the working surface. A 1.2mm stainless top takes daily washdown, food acids and disinfectant without staining, and it has no laminate seam for anything to get behind — which is the whole argument in a food, pharma or laboratory audit.",
+1
+],
+[
 "1217mm",
 1
 ],
@@ -6521,6 +6209,18 @@
 ],
 [
 "1817mm",
+1
+],
+[
+"The alternative fails in a specific way. A laminate top survives the chemicals but not the seam: water works under the edge strip, the substrate swells, and the lifted edge becomes the thing the auditor photographs. A painted steel top chips, and every chip is a corrosion site in Malaysian humidity.",
+1
+],
+[
+"Every line below is a Tanko frame with a stainless top, built in Taiwan, so the choice is about size, cabinet configuration and duty rating rather than about whether the surface will hold up.",
+1
+],
+[
+"Sourcing Stainless Steel Workbenches in Malaysia?",
 1
 ],
 [
@@ -6581,22 +6281,6 @@
 ],
 [
 "from RM8,717.00",
-1
-],
-[
-"Stainless is not a finish on these benches, it is the working surface. A 1.2mm stainless top takes daily washdown, food acids and disinfectant without staining, and it has no laminate seam for anything to get behind — which is the whole argument in a food, pharma or laboratory audit.",
-1
-],
-[
-"The alternative fails in a specific way. A laminate top survives the chemicals but not the seam: water works under the edge strip, the substrate swells, and the lifted edge becomes the thing the auditor photographs. A painted steel top chips, and every chip is a corrosion site in Malaysian humidity.",
-1
-],
-[
-"Every line below is a Tanko frame with a stainless top, built in Taiwan, so the choice is about size, cabinet configuration and duty rating rather than about whether the surface will hold up.",
-1
-],
-[
-"Sourcing Stainless Steel Workbenches in Malaysia?",
 1
 ],
 [
@@ -6868,7 +6552,7 @@
 1
 ],
 [
-"Workbench-Top (H)50mm",
+"Ｗorkbench-Top (H)50mm",
 1
 ],
 [
@@ -7044,7 +6728,7 @@
 1
 ],
 [
-"Workbench-Top Thickness 50mm",
+"Ｗorkbench-Top Thickness 50mm",
 1
 ],
 [
@@ -8508,6 +8192,10 @@
 1
 ],
 [
+"Workbench Accessories range within our workbenches — 4 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
+1
+],
+[
 "4 variants &middot; Workbench Accessories",
 1
 ],
@@ -8521,10 +8209,6 @@
 ],
 [
 "2 variants &middot; Workbench Accessories",
-1
-],
-[
-"Workbench Accessories range within our workbenches — 4 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
 1
 ],
 [
@@ -8912,7 +8596,11 @@
 1
 ],
 [
-"Tilt-Out Bin Cart",
+"Steel tool cabinets and mobile chests for automotive workshops and MRO teams. Standard and Heavy-Duty cabinets, mobile trolleys and tilt-out bin carts — full-extension slides rated for daily industrial use.",
+1
+],
+[
+"Sourcing Tool Cabinets in Malaysia?",
 1
 ],
 [
@@ -9160,14 +8848,6 @@
 1
 ],
 [
-"Steel tool cabinets and mobile chests for automotive workshops and MRO teams. Standard and Heavy-Duty cabinets, mobile trolleys and tilt-out bin carts — full-extension slides rated for daily industrial use.",
-1
-],
-[
-"Sourcing Tool Cabinets in Malaysia?",
-1
-],
-[
 "A Tanko tool trolley with a divided drawer, beside a parts cabinet with dozens of small drawers.",
 1
 ],
@@ -9340,7 +9020,7 @@
 1
 ],
 [
-"90% extension",
+"90% extention",
 1
 ],
 [
@@ -9920,6 +9600,14 @@
 1
 ],
 [
+"Heavy-Duty Tool Cabinet range within our tool cabinets — 4 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
+1
+],
+[
+"Sourcing Heavy-Duty Tool Cabinet Tool Cabinets in Malaysia?",
+1
+],
+[
 "EA-7, EA-10, EA-12 and the mobile EA-7M",
 1
 ],
@@ -9981,14 +9669,6 @@
 ],
 [
 "tool cabinet vs tool chest vs tool trolley guide",
-1
-],
-[
-"Heavy-Duty Tool Cabinet range within our tool cabinets — 4 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
-1
-],
-[
-"Sourcing Heavy-Duty Tool Cabinet Tool Cabinets in Malaysia?",
 1
 ],
 [
@@ -10064,6 +9744,10 @@
 1
 ],
 [
+"Standard Tool Cabinet range within our tool cabinets — 6 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
+1
+],
+[
 "3 variants &middot; Standard Tool Cabinet",
 1
 ],
@@ -10077,6 +9761,10 @@
 ],
 [
 "8 variants &middot; Standard Tool Cabinet",
+1
+],
+[
+"Sourcing Standard Tool Cabinet Tool Cabinets in Malaysia?",
 1
 ],
 [
@@ -10100,14 +9788,6 @@
 1
 ],
 [
-"Standard Tool Cabinet range within our tool cabinets — 6 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
-1
-],
-[
-"Sourcing Standard Tool Cabinet Tool Cabinets in Malaysia?",
-1
-],
-[
 "Standard Tool Cabinets Malaysia — from RM1,603 | Primaxs",
 1
 ],
@@ -10120,7 +9800,15 @@
 1
 ],
 [
+"Tilt Out Bins Cart range within our tool cabinets — 1 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
+1
+],
+[
 "64 variants &middot; Tilt Out Bins Cart",
+1
+],
+[
+"Sourcing Tilt Out Bins Cart Tool Cabinets in Malaysia?",
 1
 ],
 [
@@ -10148,14 +9836,6 @@
 1
 ],
 [
-"Tilt Out Bins Cart range within our tool cabinets — 1 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
-1
-],
-[
-"Sourcing Tilt Out Bins Cart Tool Cabinets in Malaysia?",
-1
-],
-[
 "Tilt Out Bins Cart Tool Cabinets Malaysia — from RM3,133 | Primaxs",
 1
 ],
@@ -10168,7 +9848,15 @@
 1
 ],
 [
+"Trolley range within our tool cabinets — 3 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
+1
+],
+[
 "15 variants &middot; Trolley",
+1
+],
+[
+"Sourcing Trolley Tool Cabinets in Malaysia?",
 1
 ],
 [
@@ -10196,14 +9884,6 @@
 1
 ],
 [
-"Trolley range within our tool cabinets — 3 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
-1
-],
-[
-"Sourcing Trolley Tool Cabinets in Malaysia?",
-1
-],
-[
 "Trolley Tool Cabinets Malaysia — from RM1,024 | Primaxs",
 1
 ],
@@ -10220,11 +9900,7 @@
 1
 ],
 [
-"Boards",
-1
-],
-[
-"Bins and holders",
+"Wall- and bench-mounted perforated boards plus the full Tanko range of steel, plastic and stainless-steel hooks, hangers and specialist holders for shadow-board tool control.",
 1
 ],
 [
@@ -10236,11 +9912,11 @@
 1
 ],
 [
-"Tray —",
+"Tray for Perforated Board - KP-4701",
 1
 ],
 [
-"Tray for Perforated Board - KP-4701",
+"Sourcing Perforated Boards in Malaysia?",
 1
 ],
 [
@@ -10376,14 +10052,6 @@
 1
 ],
 [
-"Wall- and bench-mounted perforated boards plus the full Tanko range of steel, plastic and stainless-steel hooks, hangers and specialist holders for shadow-board tool control.",
-1
-],
-[
-"Sourcing Perforated Boards in Malaysia?",
-1
-],
-[
 "Frequently asked questions — Perforated Boards",
 1
 ],
@@ -10420,7 +10088,15 @@
 1
 ],
 [
+"Hangers range within our perforated boards — 12 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
+1
+],
+[
 "17 variants &middot; Hangers",
+1
+],
+[
+"Sourcing Hangers Perforated Boards in Malaysia?",
 1
 ],
 [
@@ -10440,19 +10116,15 @@
 1
 ],
 [
-"Hangers range within our perforated boards — 12 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
-1
-],
-[
-"Sourcing Hangers Perforated Boards in Malaysia?",
-1
-],
-[
 "Hangers Perforated Boards Malaysia — from RM639 | Primaxs",
 1
 ],
 [
 "Tanko hangers perforated boards in Malaysia: 14 model lines, compared side by side with sizes and specifications. Prices from RM639.",
+1
+],
+[
+"Hooks range within our perforated boards — 3 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
 1
 ],
 [
@@ -10465,6 +10137,10 @@
 ],
 [
 "64 variants &middot; Hooks",
+1
+],
+[
+"Sourcing Hooks Perforated Boards in Malaysia?",
 1
 ],
 [
@@ -10481,14 +10157,6 @@
 ],
 [
 "Metal and stainless steel hooks share broadly similar load ratings within each hook type, so the deciding factor is usually environment rather than strength.",
-1
-],
-[
-"Hooks range within our perforated boards — 3 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
-1
-],
-[
-"Sourcing Hooks Perforated Boards in Malaysia?",
 1
 ],
 [
@@ -10768,7 +10436,7 @@
 1
 ],
 [
-"Work with perforated boards. Suitable for all Tanko hanging bin .",
+"Work with perforated boards. Suitable for all Tanko (Malaysia distributor: Primaxs) hanging bin .",
 1
 ],
 [
@@ -11548,7 +11216,15 @@
 1
 ],
 [
+"Perforated Board range within our perforated boards — 3 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
+1
+],
+[
 "46 variants &middot; Perforated Board",
+1
+],
+[
+"Sourcing Perforated Board Perforated Boards in Malaysia?",
 1
 ],
 [
@@ -11565,14 +11241,6 @@
 ],
 [
 "Panel colour is a cosmetic choice on the KQ-3 range and does not affect load rating or hole pitch.",
-1
-],
-[
-"Perforated Board range within our perforated boards — 3 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
-1
-],
-[
-"Sourcing Perforated Board Perforated Boards in Malaysia?",
 1
 ],
 [
@@ -11636,6 +11304,10 @@
 1
 ],
 [
+"Configurable production and inspection workstations built on a common frame. Professional and Classic lines add drawer units, pegboards, overhead shelving, lighting and power to match the operation. Engineered in Taiwan by Tanko, stocked and supported in Malaysia by Primaxs.",
+1
+],
+[
 "RFC",
 1
 ],
@@ -11645,6 +11317,10 @@
 ],
 [
 "SCA/SCB",
+1
+],
+[
+"Sourcing Modular Workstations in Malaysia?",
 1
 ],
 [
@@ -11776,14 +11452,6 @@
 1
 ],
 [
-"Configurable production and inspection workstations built on a common frame. Professional and Classic lines add drawer units, pegboards, overhead shelving, lighting and power to match the operation. Engineered in Taiwan by Tanko, stocked and supported in Malaysia by Primaxs.",
-1
-],
-[
-"Sourcing Modular Workstations in Malaysia?",
-1
-],
-[
 "Frequently asked questions — Modular Workstations",
 1
 ],
@@ -11852,6 +11520,10 @@
 1
 ],
 [
+"Classic range within our modular workstations — 10 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
+1
+],
+[
 "2 variants &middot; Classic",
 1
 ],
@@ -11861,10 +11533,6 @@
 ],
 [
 "7 variants &middot; Classic",
-1
-],
-[
-"Classic range within our modular workstations — 10 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
 1
 ],
 [
@@ -11888,6 +11556,10 @@
 1
 ],
 [
+"Professional range within our modular workstations — 12 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
+1
+],
+[
 "10 variants &middot; Professional",
 1
 ],
@@ -11897,10 +11569,6 @@
 ],
 [
 "4 variants &middot; Professional",
-1
-],
-[
-"Professional range within our modular workstations — 12 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
 1
 ],
 [
@@ -12588,11 +12256,11 @@
 1
 ],
 [
-"Drawer cabinet",
+"Precision storage for CNC tool holders — BT-30, BT-40, BT-50, HSK and ISO. Fitted drawers protect tool interfaces from chips and moisture while keeping high-value holders organised by station.",
 1
 ],
 [
-"Cabinet with doors",
+"Sourcing CNC Tool Storage in Malaysia?",
 1
 ],
 [
@@ -12664,14 +12332,6 @@
 1
 ],
 [
-"Precision storage for CNC tool holders — BT-30, BT-40, BT-50, HSK and ISO. Fitted drawers protect tool interfaces from chips and moisture while keeping high-value holders organised by station.",
-1
-],
-[
-"Sourcing CNC Tool Storage in Malaysia?",
-1
-],
-[
 "Frequently asked questions — CNC Tool Storage",
 1
 ],
@@ -12736,6 +12396,14 @@
 1
 ],
 [
+"CNC Tool Cabinet with Door range within our cnc tool storage — 3 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
+1
+],
+[
+"Sourcing CNC Tool Cabinet with Door CNC Tool Storage in Malaysia?",
+1
+],
+[
 "Why an enclosed door matters for CNC tooling",
 1
 ],
@@ -12753,14 +12421,6 @@
 ],
 [
 "Primaxs is the exclusive Malaysia distributor for Tanko, supplying from stock held in Seri Kembangan, Selangor with 3&ndash;7 working days on popular configurations. Delivery and installation are free within Selangor and Kuala Lumpur, with outstation delivery &mdash; including East Malaysia and Singapore &mdash; quoted separately. Every cabinet carries a 1-year warranty against manufacturing defects, administered locally.",
-1
-],
-[
-"CNC Tool Cabinet with Door range within our cnc tool storage — 3 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
-1
-],
-[
-"Sourcing CNC Tool Cabinet with Door CNC Tool Storage in Malaysia?",
 1
 ],
 [
@@ -12784,6 +12444,14 @@
 1
 ],
 [
+"CNC Tool Cabinet range within our cnc tool storage — 4 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
+1
+],
+[
+"Sourcing CNC Tool Cabinet CNC Tool Storage in Malaysia?",
+1
+],
+[
 "Fixed CNC cabinets: H1000, H1200 and mobile options",
 1
 ],
@@ -12804,14 +12472,6 @@
 1
 ],
 [
-"CNC Tool Cabinet range within our cnc tool storage — 4 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
-1
-],
-[
-"Sourcing CNC Tool Cabinet CNC Tool Storage in Malaysia?",
-1
-],
-[
 "CNC Tool Cabinets Malaysia — from RM3,627 | Primaxs",
 1
 ],
@@ -12821,6 +12481,14 @@
 ],
 [
 "CNC Tool Cabinet - H1000 EA-10032-33N",
+1
+],
+[
+"CNC Trolley range within our cnc tool storage — 3 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
+1
+],
+[
+"Sourcing CNC Trolley CNC Tool Storage in Malaysia?",
 1
 ],
 [
@@ -12841,14 +12509,6 @@
 ],
 [
 "All three lines include an A4 document holder or storage tray for travellers and setting sheets, plus handles sized for one-handed pushing. Primaxs holds Malaysia stock for the popular configurations at our Seri Kembangan warehouse, with 3&ndash;7 working days on stocked items and free delivery and installation in Selangor and Kuala Lumpur. Every unit carries a 1-year warranty against manufacturing defects, administered locally rather than shipped back to Taiwan.",
-1
-],
-[
-"CNC Trolley range within our cnc tool storage — 3 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
-1
-],
-[
-"Sourcing CNC Trolley CNC Tool Storage in Malaysia?",
 1
 ],
 [
@@ -13108,19 +12768,15 @@
 1
 ],
 [
-"Parts cabinet",
-1
-],
-[
-"Parts bins",
-1
-],
-[
-"Tilt-out and team cases",
+"Small-parts organisation for spares rooms and service benches — parts cabinets, tilt-out and hanging parts bins, and team cases. Keep fasteners and spares visible and countable.",
 1
 ],
 [
 "22 variants",
+1
+],
+[
+"Sourcing Parts Cabinets in Malaysia?",
 1
 ],
 [
@@ -13205,14 +12861,6 @@
 ],
 [
 "The Tanko range separates the two problems: lockable drawers with fixed compartments for high-value spares, and open sloped bins for fast-moving consumables, with frame load ratings published to 1,000kg. Made in Taiwan and supplied in Malaysia by Primaxs, exclusive Tanko distributor since 2006, priced in Ringgit with a 1-year warranty against manufacturing defects handled here in Selangor. Free delivery and installation in Selangor and Kuala Lumpur; outstation delivery is itemised on the quote.",
-1
-],
-[
-"Small-parts organisation for spares rooms and service benches — parts cabinets, tilt-out and hanging parts bins, and team cases. Keep fasteners and spares visible and countable.",
-1
-],
-[
-"Sourcing Parts Cabinets in Malaysia?",
 1
 ],
 [
@@ -13340,11 +12988,19 @@
 1
 ],
 [
+"Parts Bin range within our parts cabinets — 2 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
+1
+],
+[
 "10 variants &middot; Parts Bin",
 1
 ],
 [
 "17 variants &middot; Parts Bin",
+1
+],
+[
+"Sourcing Parts Bin Parts Cabinets in Malaysia?",
 1
 ],
 [
@@ -13368,14 +13024,6 @@
 1
 ],
 [
-"Parts Bin range within our parts cabinets — 2 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
-1
-],
-[
-"Sourcing Parts Bin Parts Cabinets in Malaysia?",
-1
-],
-[
 "Parts Bins Malaysia — from RM422 | Primaxs",
 1
 ],
@@ -13396,6 +13044,10 @@
 1
 ],
 [
+"Parts Cabinet range within our parts cabinets — 6 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
+1
+],
+[
 "13 variants &middot; Parts Cabinet",
 1
 ],
@@ -13409,6 +13061,10 @@
 ],
 [
 "4 variants &middot; Parts Cabinet",
+1
+],
+[
+"Sourcing Parts Cabinet Parts Cabinets in Malaysia?",
 1
 ],
 [
@@ -13429,14 +13085,6 @@
 ],
 [
 "Primaxs holds Malaysia stock for popular configurations at our Seri Kembangan warehouse, with 3&ndash;7 working days on stocked items and free delivery and installation in Selangor and Kuala Lumpur. Every cabinet is covered for 1 year against manufacturing defects, administered locally rather than shipped back to Taiwan.",
-1
-],
-[
-"Parts Cabinet range within our parts cabinets — 6 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
-1
-],
-[
-"Sourcing Parts Cabinet Parts Cabinets in Malaysia?",
 1
 ],
 [
@@ -13652,6 +13300,14 @@
 1
 ],
 [
+"Team Case range within our parts cabinets — 2 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
+1
+],
+[
+"Sourcing Team Case Parts Cabinets in Malaysia?",
+1
+],
+[
 "Tilt Out Bin vs Team Case",
 1
 ],
@@ -13673,14 +13329,6 @@
 ],
 [
 "Both ranges share the same side-link and drawer-stop hardware used elsewhere in the parts cabinet range, so a mixed set of Tilt Out Bin and Team Case still reads consistently on the same bench.",
-1
-],
-[
-"Team Case range within our parts cabinets — 2 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
-1
-],
-[
-"Sourcing Team Case Parts Cabinets in Malaysia?",
 1
 ],
 [
@@ -13876,11 +13524,11 @@
 1
 ],
 [
-"Hanger rack",
+"Modular hanger racks and display stands for tool control, workshop layout and technical display. Perforated panels and shelf accessories snap onto the base frame.",
 1
 ],
 [
-"Display stand",
+"Sourcing Hanger Racks in Malaysia?",
 1
 ],
 [
@@ -13937,14 +13585,6 @@
 ],
 [
 "Mobile hanger racks, hanger display stands and louvre panel systems &mdash; how to choose between wall-fixed, free-standing and mobile frames, and how many panels a station actually needs.",
-1
-],
-[
-"Modular hanger racks and display stands for tool control, workshop layout and technical display. Perforated panels and shelf accessories snap onto the base frame.",
-1
-],
-[
-"Sourcing Hanger Racks in Malaysia?",
 1
 ],
 [
@@ -14156,7 +13796,15 @@
 1
 ],
 [
+"Display Stand range within our hanger racks — 3 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
+1
+],
+[
 "8 variants &middot; Display Stand",
+1
+],
+[
+"Sourcing Display Stand Hanger Racks in Malaysia?",
 1
 ],
 [
@@ -14180,14 +13828,6 @@
 1
 ],
 [
-"Display Stand range within our hanger racks — 3 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
-1
-],
-[
-"Sourcing Display Stand Hanger Racks in Malaysia?",
-1
-],
-[
 "Display Stand Hanger Racks Malaysia — from RM1,675 | Primaxs",
 1
 ],
@@ -14204,7 +13844,15 @@
 1
 ],
 [
+"Hanger Rack range within our hanger racks — 6 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
+1
+],
+[
 "7 variants &middot; Hanger Rack",
+1
+],
+[
+"Sourcing Hanger Rack Hanger Racks in Malaysia?",
 1
 ],
 [
@@ -14221,14 +13869,6 @@
 ],
 [
 "Primaxs Marketing (M) Sdn Bhd is the exclusive Malaysia distributor for Tanko, with stock held in Seri Kembangan, Selangor, and 3–7 working days on stocked items. Free delivery and installation apply within Selangor and Kuala Lumpur; outstation delivery nationwide, including East Malaysia, and to Singapore, is itemised on the quote, with a 1-year warranty against manufacturing defects administered locally.",
-1
-],
-[
-"Hanger Rack range within our hanger racks — 6 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
-1
-],
-[
-"Sourcing Hanger Rack Hanger Racks in Malaysia?",
 1
 ],
 [
@@ -14512,11 +14152,11 @@
 1
 ],
 [
-"Document cabinet",
+"A4-format document cabinets and trays for QA records, job cards and manuals kept at the point of use — desktop and floor-standing formats.",
 1
 ],
 [
-"Document tray",
+"Sourcing Documents Cabinets in Malaysia?",
 1
 ],
 [
@@ -14573,14 +14213,6 @@
 ],
 [
 "A4 document cabinets and stackable trays for Malaysian production offices, QA stations and spares rooms &mdash; and why laminated board fails at the line.",
-1
-],
-[
-"A4-format document cabinets and trays for QA records, job cards and manuals kept at the point of use — desktop and floor-standing formats.",
-1
-],
-[
-"Sourcing Documents Cabinets in Malaysia?",
 1
 ],
 [
@@ -14852,6 +14484,10 @@
 1
 ],
 [
+"Documents Cabinet range within our documents cabinets — 6 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
+1
+],
+[
 "4 variants &middot; Documents Cabinet",
 1
 ],
@@ -14861,6 +14497,10 @@
 ],
 [
 "8 variants &middot; Documents Cabinet",
+1
+],
+[
+"Sourcing Documents Cabinet Documents Cabinets in Malaysia?",
 1
 ],
 [
@@ -14884,14 +14524,6 @@
 1
 ],
 [
-"Documents Cabinet range within our documents cabinets — 6 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
-1
-],
-[
-"Sourcing Documents Cabinet Documents Cabinets in Malaysia?",
-1
-],
-[
 "Document Cabinets Malaysia — from RM217 | Primaxs",
 1
 ],
@@ -14912,7 +14544,15 @@
 1
 ],
 [
+"Documents Tray range within our documents cabinets — 1 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
+1
+],
+[
 "1 variant &middot; Documents Tray",
+1
+],
+[
+"Sourcing Documents Tray Documents Cabinets in Malaysia?",
 1
 ],
 [
@@ -14933,14 +14573,6 @@
 ],
 [
 "A tray system also suits a reception desk or a shared printer station, where paperwork changes hands between people rather than being filed by one person. Because trays stack rather than sit side by side, adding capacity does not use any extra desk space &mdash; only height.",
-1
-],
-[
-"Documents Tray range within our documents cabinets — 1 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
-1
-],
-[
-"Sourcing Documents Tray Documents Cabinets in Malaysia?",
 1
 ],
 [
@@ -15012,71 +14644,31 @@
 1
 ],
 [
-"Grey lockers",
+"Multi-compartment steel lockers with combination or key locks for factories, gyms and campuses. Configurable by compartment count and lock type.",
 1
 ],
 [
-"The standard staff locker.",
+"16 variants",
 1
 ],
 [
-"2 to 15 compartments",
+"Key-Lock Locker (FD)",
 1
 ],
 [
-"White lockers",
+"Shoe Cabinet (FC)",
 1
 ],
 [
-"With a wood top, for offices and staff rooms.",
+"Phone Locker with Drawers (FE)",
 1
 ],
 [
-"2 or 4 compartments",
+"Changing-Room Bench (FP)",
 1
 ],
 [
-"Key-lock lockers",
-1
-],
-[
-"Many small doors in one compact block.",
-1
-],
-[
-"12 layouts",
-1
-],
-[
-"Shoe cabinets",
-1
-],
-[
-"For factories, cleanrooms and surau.",
-1
-],
-[
-"Desktop top and legs optional",
-1
-],
-[
-"Phones stay outside the production floor.",
-1
-],
-[
-"Changing-room bench",
-1
-],
-[
-"A steel bench to sit and change on.",
-1
-],
-[
-"Holds 300 kg",
-1
-],
-[
-"1000 or 1500 mm wide",
+"Sourcing Lockers in Malaysia?",
 1
 ],
 [
@@ -15513,14 +15105,6 @@
 ],
 [
 "Compartment count, lock type and ventilation — how to specify steel lockers for factories, changing rooms and campuses in Malaysia.",
-1
-],
-[
-"Multi-compartment steel lockers with combination or key locks for factories, gyms and campuses. Configurable by compartment count and lock type.",
-1
-],
-[
-"Sourcing Lockers in Malaysia?",
 1
 ],
 [
@@ -16276,11 +15860,11 @@
 1
 ],
 [
-"Mould rack",
+"Heavy-duty steel racks for injection moulds and die sets in two- and three-column configurations, plus pull-out racks for heavy tooling that needs easy access.",
 1
 ],
 [
-"Pull-out rack",
+"Sourcing Racks in Malaysia?",
 1
 ],
 [
@@ -16365,14 +15949,6 @@
 ],
 [
 "Load ratings, mould-rack point loads and safe stacking — how to specify heavy storage racking for Malaysian warehouses and tool rooms.",
-1
-],
-[
-"Heavy-duty steel racks for injection moulds and die sets in two- and three-column configurations, plus pull-out racks for heavy tooling that needs easy access.",
-1
-],
-[
-"Sourcing Racks in Malaysia?",
 1
 ],
 [
@@ -16552,6 +16128,14 @@
 1
 ],
 [
+"Mould Rack range within our racks — 2 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
+1
+],
+[
+"Sourcing Mould Rack Racks in Malaysia?",
+1
+],
+[
 "About Mould Racks",
 1
 ],
@@ -16569,14 +16153,6 @@
 ],
 [
 "Both frame widths accept the same optional hoist rail, so the choice can be made on shelf count alone.",
-1
-],
-[
-"Mould Rack range within our racks — 2 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
-1
-],
-[
-"Sourcing Mould Rack Racks in Malaysia?",
 1
 ],
 [
@@ -16600,7 +16176,15 @@
 1
 ],
 [
+"Pull-out Rack range within our racks — 1 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
+1
+],
+[
 "4 variants &middot; Pull-out Rack",
+1
+],
+[
+"Sourcing Pull-out Rack Racks in Malaysia?",
 1
 ],
 [
@@ -16624,14 +16208,6 @@
 1
 ],
 [
-"Pull-out Rack range within our racks — 1 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
-1
-],
-[
-"Sourcing Pull-out Rack Racks in Malaysia?",
-1
-],
-[
 "Pull-Out Racks Malaysia | Primaxs",
 1
 ],
@@ -16648,7 +16224,11 @@
 1
 ],
 [
-"Chest of drawers",
+"Tanko chest-of-drawers and home storage units — the same steel build quality as the industrial range, sized for home and light-commercial use.",
+1
+],
+[
+"Sourcing Household Items in Malaysia?",
 1
 ],
 [
@@ -16692,14 +16272,6 @@
 1
 ],
 [
-"Tanko chest-of-drawers and home storage units — the same steel build quality as the industrial range, sized for home and light-commercial use.",
-1
-],
-[
-"Sourcing Household Items in Malaysia?",
-1
-],
-[
 "Frequently asked questions — Household Items",
 1
 ],
@@ -16732,11 +16304,11 @@
 1
 ],
 [
-"2 variants &middot; Chest of Drawers",
+"Chest of Drawers range within our household items — 1 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
 1
 ],
 [
-"Chest of Drawers range within our household items — 1 model lines from Tanko, distributed in Malaysia by Primaxs. Compare options and request a quote.",
+"2 variants &middot; Chest of Drawers",
 1
 ],
 [
@@ -16752,7 +16324,7 @@
 1
 ],
 [
-"Tanko patented partitions",
+"Tanko (Malaysia distributor: Primaxs) patented partitions",
 1
 ],
 [

@@ -4,21 +4,21 @@
   git archive 12ceaa50ee docs | tar -x -C <folder>        # the pages before this design
   python tools/build_lineup.py <folder> [path filter]      # writes docs/
 
-Titles, descriptions, canonicals, hreflang, JSON-LD and H1 wording are copied untouched. Text moves or folds, it is not deleted.
+Titles, descriptions, canonicals, hreflang, JSON-LD and H1 wording are copied untouched. Text moves or folds; no sentence is changed, added or deleted.
 Chinese pages: run the zh pipeline afterwards (build_lang, add_lang_picker, chrome_zh)."""
 import glob, html, json, os, re, sys, urllib.parse
 from multiprocessing import Pool
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lineup_data import RANGES, LINEUP, KINDS, UI
 
-VER = '202612230900'
+VER = '202612231200'
 FONT = 'https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap'
 WA = 'https://wa.me/601158419886?text='
 WA_ICON = '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a9.9 9.9 0 0 0-8.5 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18.2a8.200 8.200 0 0 1-4.200-1.150l-.300-.180-3.100.820.830-3-.200-.310A8.200 8.200 0 1 1 12 20.200Zm4.500-6.100c-.250-.130-1.460-.720-1.690-.800-.220-.080-.390-.130-.550.120-.160.250-.630.800-.780.970-.140.160-.290.180-.530.060a6.700 6.700 0 0 1-3.350-2.930c-.250-.440.250-.400.720-1.350.080-.160.040-.300-.020-.420l-.760-1.820c-.200-.480-.400-.410-.550-.420h-.470a.900.900 0 0 0-.650.300 2.750 2.750 0 0 0-.860 2.050c0 1.200.880 2.370 1 2.530.120.170 1.730 2.640 4.190 3.700 1.560.670 2.170.730 2.950.610.470-.070 1.460-.600 1.660-1.170.210-.580.210-1.070.150-1.170-.060-.110-.220-.170-.470-.290Z"/></svg>'
 BY_URL = {}
 for k, r in RANGES.items():
-    BY_URL['/%s/' % k] = BY_URL['/%s/' % r['bm']] = k
-KIND_BY_URL = {x[0]: (rk, x) for rk, xs in KINDS.items() for x in xs}
+    BY_URL['/%s/' % k] = BY_URL['/%s/' % r] = k
+KIND_BY_URL = {u: (rk, pic) for rk, xs in KINDS.items() for u, pic in xs}
 TOP_GUIDES = ['how-to-choose-a-workbench-malaysia', 'tool-trolley-vs-tool-chest-vs-tool-cabinet-malaysia', 'steel-locker-buying-guide-malaysia', 'cnc-tool-storage-management-malaysia',
               'metal-pegboard-malaysia', 'modular-workstations-5s-workplace-organisation-malaysia', 'warehouse-racking-mould-rack-shelving-malaysia', 'esd-anti-static-workbench-malaysia',
               'tanko-workbench-pricing-quote-guide-malaysia', 'new-factory-storage-fit-out-checklist-malaysia']
@@ -31,11 +31,6 @@ def plain(s): return re.sub(r' style="[^"]*"', '', s)
 def first(rx, s, d=''):
     m = re.search(rx, s, re.S)
     return (m[1] if m.lastindex else m[0]) if m else d
-
-
-def fix_words(s):
-    """Damage from an old search-and-replace, plus full-width letters and one spelling mistake."""
-    return s.replace('Tanko (Malaysia distributor: Primaxs)', 'Tanko').replace('Ｗ', 'W').replace('extention', 'extension')
 
 
 def img(key, alt, sizes, eager=False, cls=''):
@@ -68,7 +63,8 @@ def header(t, lang, path):
     lab = lambda rx, d: first(rx, h, d).strip()
     nav = first(r'<ul class="nav-list">.*?</nav>', h)
     # 72 range and type pages had an empty product menu: every page takes the list from its homepage
-    home_nav = open(os.path.join(BASE, 'ms/index.html' if lang else 'index.html'), encoding='utf8').read()
+    en = lab(r'<a href="/products/" class="nav-toggle"[^>]*>(.*?)<span', '') == 'Products'       # most Malay pages carry the English menu
+    home_nav = open(os.path.join(BASE, 'index.html' if en else 'ms/index.html'), encoding='utf8').read()
     mega = re.findall(r'<a class="mega-item"[^>]*href="([^"]+)"[^>]*>\s*<span class="mi-name">(.*?)</span>', home_nav, re.S)
     assert len(mega) == 11
     order = list(RANGES)
@@ -111,7 +107,7 @@ def header(t, lang, path):
        '\n'.join('<a class="mega-item" role="menuitem" href="%s">%s<span class="mi-name">%s</span></a>' % (u, img(BY_URL[u], '', '120px'), n.strip()) for u, n in mega),
        lab(r'class="mega-foot"><a[^>]*>(.*?)</a>', 'View all'),
        cur('/guides/'), lab(r'<a href="/guides/" class="nav-toggle"[^>]*>(.*?)<span', 'Guides'), ''.join(li(*x) for x in top), li('/guides/', gl['/guides/']).replace('<a ', '<a class="dd-all" '),
-       cur('/industries/', '/locations/'), 'Industri' if lang else 'Industries',
+       cur('/industries/', '/locations/'), 'Industries' if en else 'Industri',
        li(*pl[cut]).replace('<a ', '<a class="dd-h" ') + ''.join(li(*x) for x in pl[cut + 1:]), li(*pl[0]).replace('<a ', '<a class="dd-h" ') + ''.join(li(*x) for x in pl[1:cut]),
        cur('/download/'), lab(r'<li><a href="/download/">(.*?)</a>', 'Download'), cur('/about/'), lab(r'<li><a href="/about/">(.*?)</a>', 'About Us'),
        cur('/contact/'), lab(r'<li><a href="/contact/">(.*?)</a>', 'Contact Us'), first(r'<button type="button" id="nav-search-btn".*?</button>', nav),
@@ -138,20 +134,7 @@ def closing(t, lang):
     return t.replace(m[0], new, 1)
 
 
-def malay_frame(t):
-    # Malay pages used to carry the English menu, closing band and footer: take them from the Malay home, keep the page's own language links
-    ms = open(os.path.join(BASE, 'ms/index.html'), encoding='utf8').read()
-    for rx in (r'<header class="site-header">.*?</header>', r'<section class="cta-band".*?</footer>'):
-        old, new = first(rx, t), first(rx, ms)
-        assert old and new, rx
-        pick = first(r'<li class="lang-pick">.*?</li>', old)
-        if pick: new = new.replace(first(r'<li class="lang-pick">.*?</li>', new), pick, 1)
-        t = t.replace(old, new, 1)
-    return t
-
-
 def shell(t, lang, path):
-    if lang and path != '/ms/': t = malay_frame(t)
     t = re.sub(r'/assets/css/main\.css\?v=\d+', '/assets/css/main.css?v=' + VER, t)
     t = re.sub(r'https://fonts\.googleapis\.com/css2\?family=[^"\']+', FONT, t)
     t = re.sub(r'(/assets/js/(?:wa_float|analytics|picker)\.js)\?v=\d+', r'\1?v=' + VER, t)
@@ -166,66 +149,75 @@ def shell(t, lang, path):
 def home(t, lang):
     a, b = t.index('<main id="main-content">'), t.index('<section class="cta-band"')
     m = t[a:b]
-    u = lambda k: UI[k][lang]
-    href = lambda k: '/%s/' % (RANGES[k]['bm'] if lang else k)
-    alts = {}
+    href = lambda k: '/%s/' % (RANGES[k] if lang else k)
+    h2 = lambda s: first(r'<h2[^>]*>(.*?)</h2>', s).strip()
+    sec = {i: first(r'<section[^>]*id="%s">(.*?)</section>' % i, m) for i in ('categories', 'featured', 'malaysia-guide', 'faq')}
+    alts, name, desc = {}, {}, {}
     for h, body in re.findall(r'<li class="v4-cat">\s*<a href="([^"]+)">(.*?)</a>', m, re.S):
-        alts[BY_URL[h]] = first(r'alt="([^"]*)"', body)
-    h1 = text(first(r'<h1[^>]*>(.*?)</h1>', m))
-    o = ['<main id="main-content">\n<section class="lineup" aria-labelledby="home-h">\n<div class="lineup-copy">\n<h1 id="home-h">%s</h1>\n<p class="lineup-display">%s</p>\n<p class="lineup-sub">%s</p>\n</div>\n<ul class="lineup-row" role="list">'
-         % (esc(h1), u('display'), u('sub'))]
-    for i, (k, mm, name) in enumerate(LINEUP):
-        o.append('<li style="--mm:%d;--i:%d"><a href="%s">%s<span>%s</span></a></li>' % (mm, i, href(k), img(k, html.unescape(alts[k]), '(max-width: 899px) 220px, 300px', eager=True), name[lang]))
-    o.append('</ul>\n</section>\n\n<section class="block" id="range">\n<div class="container">\n<div class="block-head"><h2>%s</h2><p>%s</p></div>\n<ul class="tiles" role="list">' % (u('explore'), u('ranges_sub')))
-    for i, (k, r) in enumerate(RANGES.items()):
-        o.append('<li class="tile%s"><a href="%s"><h3>%s</h3><p>%s</p><div class="tile-img">%s</div></a></li>' % (' tile-big' if i < 2 else '', href(k), r['name'][lang], r['line'][lang],
-                 img(k, html.unescape(alts[k]), '(max-width: 719px) %s, %s' % (('88vw', '600px') if i < 2 else ('42vw', '400px')))))
-    o.append('</ul>\n</div>\n</section>\n')
+        k = BY_URL[h]
+        alts[k], name[k], desc[k] = html.unescape(first(r'alt="([^"]*)"', body)), first(r'<h3[^>]*>(.*?)</h3>', body), first(r'<p class="v4-cat-desc">(.*?)</p>', body)
+    head = lambda h, p='': '<div class="block-head"><h2>%s</h2>%s</div>' % (h, p and '<p>%s</p>' % p)
+    wrap = lambda body, attr='': '<section class="block"%s>\n<div class="container">\n%s\n</div>\n</section>\n' % (attr, body)
 
-    # new and popular: one row that scrolls sideways
+    o = ['<main id="main-content">\n<section class="lineup" aria-labelledby="home-h">\n<div class="lineup-copy">\n<h1 id="home-h">%s</h1>\n<p class="lineup-display">%s</p>\n<p class="lineup-sub">%s</p>\n</div>\n<ul class="lineup-row" role="list">'
+         % (first(r'<h1[^>]*>(.*?)</h1>', m).strip(), first(r'v4-hero-tagline">(.*?)</p>', m), first(r'v4-hero-sub">(.*?)</p>', m))]
+    for i, (k, mm) in enumerate(LINEUP):
+        o.append('<li style="--mm:%d;--i:%d"><a href="%s">%s<span>%s</span></a></li>' % (mm, i, href(k), img(k, alts[k], '(max-width: 899px) 220px, 300px', eager=True), name[k]))
+    o.append('</ul>\n</section>\n')
+
+    o.append(wrap('%s\n<ul class="tiles" role="list">%s</ul>' % (head(h2(sec['categories'])), '\n'.join(
+        '<li class="tile%s"><a href="%s"><h3>%s</h3><p>%s</p><div class="tile-img">%s</div></a></li>' % (' tile-big' if i < 2 else '', href(k), name[k], desc[k],
+            img(k, alts[k], '(max-width: 719px) %s, %s' % (('88vw', '600px') if i < 2 else ('42vw', '400px')))) for i, k in enumerate(RANGES))), ' id="range"'))
+
+    slides = re.findall(r'<article class="v4-slide"[^>]*>(.*?)</article>', m, re.S)[1:]
+    pics = {'workbench': 'wb-heavy-duty', 'cnc-tool': 'cn-cnc-tool-cabinet', 'workstation': 'ws-classic'}
+    o.append(wrap('<ul class="leads" role="list">%s</ul>' % '\n'.join(
+        '<li><a href="%s"><h2>%s</h2><span class="more">%s</span>%s</a></li>' % (first(r'href="([^"]+)"', x), h2(x), first(r'<a [^>]*>(.*?)</a>', x),
+            img(pics[BY_URL[first(r'href="([^"]+)"', x)]], html.unescape(first(r'alt="([^"]*)"', x)), '(max-width: 719px) 80vw, 400px')) for x in slides)))
+
+    cards = re.findall(r'<li class="v4-feat-card">(.*?)</li>', m, re.S)
+    o.append('<section class="block block-shelf" id="featured">\n<div class="container"><div class="block-head"><h2>%s</h2><div class="shelf-nav"><button type="button" data-shelf="-1" aria-label="Previous products"></button><button type="button" data-shelf="1" aria-label="More products"></button></div></div></div>\n<ul class="shelf" role="list" tabindex="0" aria-label="%s">' % (h2(sec['featured']), text(h2(sec['featured']).replace('<br>', ' '))))
+    for c in cards:
+        pic = re.sub(r'sizes="[^"]*"', 'sizes="280px"', first(r'<picture>.*?</picture>', c) or first(r'<img[^>]*>', c))
+        tags = re.findall(r'<span class="v4-badge[^>]*>(.*?)</span>', c)
+        o.append('<li><a href="%s"><div class="shelf-img">%s</div><h3>%s</h3><p>%s</p><p>%s</p>%s</a></li>' % (first(r'href="([^"]+)"', c), pic, first(r'v4-feat-name">(.*?)</h3>', c), first(r'v4-feat-sku">(.*?)</span>', c),
+                 first(r'v4-feat-dim">(.*?)</p>', c), tags and '<p class="tags">%s</p>' % ''.join('<span>%s</span>' % x for x in tags) or ''))
+    o.append('</ul>\n</section>\n')
+
     new = first(r'<!-- new-from-tanko -->.*?</section>', t)
-    cards = []
-    for c in re.findall(r'<li class="fam-card">(.*?)</li>', new, re.S):
-        cards.append((first(r'href="([^"]+)"', c), first(r'<img[^>]*>', c), first(r'class="name">(.*?)</div>', c), first(r'class="meta">(.*?)</div>', c)))
-    for c in re.findall(r'<li class="v4-feat-card">(.*?)</li>', m, re.S):
-        pic = first(r'<picture>.*?</picture>', c) or first(r'<img[^>]*>', c)
-        cards.append((first(r'href="([^"]+)"', c), pic, first(r'class="v4-feat-name">(.*?)</h3>', c), first(r'class="v4-feat-sku">(.*?)</span>', c)))
-    o.append('<section class="block block-shelf" id="featured">\n<div class="container"><div class="block-head"><h2>%s</h2><div class="shelf-nav"><button type="button" data-shelf="-1" aria-label="Previous products"></button><button type="button" data-shelf="1" aria-label="More products"></button></div></div></div>\n<ul class="shelf" role="list" tabindex="0" aria-label="%s">' % (u('popular'), u('popular')))
-    for h, pic, n, meta in cards:
-        pic = re.sub(r'sizes="[^"]*"', 'sizes="280px"', pic)
-        o.append('<li><a href="%s"><div class="shelf-img">%s</div><h3>%s</h3><p>%s</p></a></li>' % (h, pic, n, re.sub(r'&(?!\w+;|#)', '&amp;', meta)))
-    o.append('</ul>\n<div class="container">%s</div>\n</section>\n' % plain(first(r'</ul>(<p[^>]*>.*?</p>)', new)).replace('<p>', '<p class="shelf-note">'))
+    ul = re.sub(r'sizes="[^"]*"', 'sizes="(max-width: 700px) 45vw, 300px"', first(r'<ul class="fam-grid">.*?</ul>', new))
+    o.append(wrap('%s\n%s\n%s' % (head(h2(new), first(r'</h2>\s*<p[^>]*>(.*?)</p>', new)), ul.replace('fam-grid', 'fam-grid fam-grid-4'), plain(first(r'</ul>\s*(<p[^>]*>.*?</p>)', new)).replace('<p>', '<p class="shelf-note">'))))
 
     ind = re.findall(r'<li class="v4-ind-row">(.*?)</li>', m, re.S)
-    o.append('<section class="block">\n<div class="container">\n<div class="block-head"><h2>%s</h2></div>\n<ul class="uses" role="list">' % u('industries'))
-    for r in ind:
-        o.append('<li><h3>%s</h3><p>%s</p><p class="uses-links">%s</p></li>' % (first(r'v4-ind-name">(.*?)</h3>', r), first(r'v4-ind-desc">(.*?)</p>', r), ' '.join(x.strip() for x in re.findall(r'<a .*?</a>', first(r'v4-ind-links">(.*?)</div>', r), re.S))))
-    o.append('</ul>\n</div>\n</section>\n')
+    o.append(wrap('%s\n<ul class="uses" role="list">%s</ul>' % (head(h2(m[m.rindex('<section', 0, m.index('v4-ind-row')):])), '\n'.join('<li><h3>%s</h3><p>%s</p><p class="uses-links">%s</p></li>' % (
+        first(r'v4-ind-name">(.*?)</h3>', x), first(r'v4-ind-desc">(.*?)</p>', x), ' '.join(y.strip() for y in re.findall(r'<a .*?</a>', first(r'v4-ind-links">(.*?)</div>', x), re.S))) for x in ind))))
+
+    send = first(r'<section class="v4-cta">(.*?)</section>', m)
+    o.append(wrap('<div class="send"><h2>%s</h2><a class="btn" href="/enquiry/">%s</a></div>' % (h2(send), first(r'<a [^>]*>(.*?)</a>', send))))
 
     why = first(r'<div class="v4-why-copy">(.*?)</div>', m)
-    o.append('<section class="block">\n<div class="container why">\n<div class="why-copy"><h2>%s</h2>%s<p>%s</p></div>\n<ul class="why-list" role="list">' % (u('why'), first(r'<p>.*?</p>', why), re.sub(r'class="[^"]*"', 'class="more"', first(r'<a .*?</a>', why))))
-    for n, d in re.findall(r'<div class="v4-trust-item">\s*<strong>(.*?)</strong>\s*<span>(.*?)</span>', m, re.S):
-        o.append('<li><h3>%s</h3><p>%s</p></li>' % (n, d))
-    o.append('</ul>\n</div>\n</section>\n')
+    trust = re.findall(r'<div class="v4-trust-item">\s*<strong>(.*?)</strong>\s*<span>(.*?)</span>', m, re.S)
+    stats = re.findall(r'v4-stat-n">(.*?)</span>\s*<span class="v4-stat-l">(.*?)</span>', m, re.S)
+    o.append(wrap('<div class="why">\n<div class="why-copy"><h2>%s</h2>%s<p>%s</p></div>\n<ul class="why-list" role="list">%s</ul>\n</div>\n<ul class="stats" role="list">%s</ul>' % (
+        h2(why), first(r'<p>.*?</p>', why), re.sub(r'class="[^"]*"', 'class="more"', first(r'<a .*?</a>', why)),
+        '\n'.join('<li><h3>%s</h3><p>%s</p></li>' % x for x in trust), '\n'.join('<li><b>%s</b> <span>%s</span></li>' % x for x in stats))))
 
-    guide = first(r'id="malaysia-guide">(.*?)</section>', m)
-    gh = re.sub(r'<br>\s*', ' ', first(r'<h2[^>]*>(.*?)</h2>', guide))
-    faq = first(r'<section[^>]*id="faq">(.*?)</section>', m)
-    items = re.findall(r'<details[^>]*>.*?</details>', faq, re.S)
-    o.append('<section class="block" id="faq">\n<div class="container">\n<div class="block-head"><h2>%s</h2></div>\n<div class="folds">\n%s\n%s</div>\n</div>\n</section>\n</main>' % (
-        u('questions'), '\n'.join(plain(x) for x in items), '<details id="malaysia-guide"><summary>%s</summary>%s</details>' % (gh, plain(first(r'<div class="v4-guide-content"[^>]*>(.*?)</div>', guide)))))
-    assert len(cards) == 12 and len(ind) == 6 and len(items) >= 7 and len(alts) == 11, (len(cards), len(ind), len(items), len(alts))
+    o.append(wrap('%s\n<div class="prose prose-cols">%s</div>' % (head(h2(sec['malaysia-guide'])), plain(first(r'<div class="v4-guide-content"[^>]*>(.*?)</div>', sec['malaysia-guide']))), ' id="malaysia-guide"'))
+    items = re.findall(r'<details[^>]*>.*?</details>', sec['faq'], re.S)
+    o.append(wrap('%s\n<div class="folds">\n%s\n</div>' % (head(h2(sec['faq'])), '\n'.join(plain(x) for x in items)), ' id="faq"') + '</main>')
+    n = (len(slides), len(cards), new.count('fam-card"'), len(ind), len(trust), len(stats), len(alts), len(items))
+    assert n[:7] == (3, 8, 4, 6, 4, 4, 11) and n[7] >= 7, n
     return t[:a] + '\n'.join(o) + t[b:]
 
 
 # ---------------------------------------------------------------- range and type pages
 def card_names(ul):
-    """'Heavy Duty Workbench — Drawers' reads 'Drawers' on a page that already says Heavy Duty Workbenches."""
+    """'Heavy Duty Workbench — Drawers': the family small, the kind large."""
     def one(m):
         n = m[2].strip()
         if ' — ' not in n: return m[0]
         a, b = n.rsplit(' — ', 1)
-        return '%s<span class="n-base">%s — </span>%s%s' % (m[1], a, b, m[3])
+        return '%s<span class="n-base">%s<span class="h-dash"> — </span></span>%s%s' % (m[1], a, b, m[3])
     return re.sub(r'(<div class="name">)(.*?)(</div>)', one, ul, flags=re.S)
 
 
@@ -267,12 +259,12 @@ def sort_sections(region):
     return r
 
 
-def fold_list(r, lang, about):
-    o = []
-    for h, body in r['folds']:
-        o.append(fold(h, body) if h else '')
-    if about: o.append(fold(UI['about'][lang], about + ''.join(b for h, b in r['folds'] if not h) + r['note']))
-    return '<section class="block">\n<div class="container">\n<div class="block-head"><h2>%s</h2></div>\n<div class="folds">\n%s</div>\n</div>\n</section>\n' % (UI['more'][lang], ''.join(o))
+def fold_list(r, prose=''):
+    """Text without a heading stays open; every section with a heading folds under that heading."""
+    prose += ''.join(plain(b) for h, b in r['folds'] if not h) + (r['note'] and '<div class="callout">%s</div>' % r['note'])
+    folds = ''.join(fold(h, b) for h, b in r['folds'] if h)
+    return (prose and '<section class="block">\n<div class="container">\n<div class="prose prose-cols">%s</div>\n</div>\n</section>\n' % prose) + (
+        folds and '<section class="block">\n<div class="container">\n<div class="folds">\n%s</div>\n</div>\n</section>\n' % folds)
 
 
 def faq_block(r):
@@ -286,52 +278,60 @@ def page_parts(t):
     return a, b, reg, first(r'<nav class="crumbs.*?</nav>', reg), first(r'<h1[^>]*>.*?</h1>', reg), first(r'<div class="page-head[^>]*>(.*?)</div>\s*(?:<nav|</div>)', reg)
 
 
+def pill_names(key):
+    """link -> the name the old category buttons used"""
+    s = open(os.path.join(BASE, key, 'index.html'), encoding='utf8').read()
+    return {u: n.strip() for u, n in re.findall(r'<a href="([^"]+)" class="subcol-pill[^>]*>(.*?)</a>', s, re.S)}
+
+
 def range_page(t, lang, key):
     a, b, reg, crumbs, h1, ph = page_parts(t)
-    kinds, r = KINDS[key], sort_sections(reg)
-    about = ''.join(plain(x) for x in re.findall(r'<p class="page-(?:lede|sub)"[^>]*>.*?</p>', ph, re.S)).replace(' class="page-lede"', '').replace(' class="page-sub"', '')
-    about += ''.join(re.findall(r'<div class="(?:hub-narrative|cat-body-copy)[^>]*>(.*?)</div>', reg, re.S))      # the Malay pages keep their buying advice here
+    r, names = sort_sections(reg), pill_names(key)
+    lede = ''.join(plain(x) for x in re.findall(r'<p class="page-(?:lede|sub)"[^>]*>.*?</p>', ph, re.S)).replace('page-lede', 'range-lede').replace('page-sub', 'range-lede')
+    prose = ''.join(re.findall(r'<div class="(?:hub-narrative|cat-body-copy)[^>]*>(.*?)</div>', reg, re.S))      # the Malay pages keep their buying advice here
     switch = plain(first(r'<p class="lang-switch"[^>]*>.*?</p>', ph))
-    o = ['<main id="main-content">\n<div class="container">%s\n<div class="range-head%s">%s<p class="range-line">%s</p></div>\n</div>\n' % (crumbs, ' range-head-w' if '-' in text(h1) else '', h1_split(h1), RANGES[key]['line'][lang])]
-    o.append('<section class="kinds">\n<div class="container">\n<h2>%s</h2>\n<ul class="kind-grid k%d" role="list">' % (UI['which'][lang], len(kinds)))
-    for i, (url, pic, name, line, facts) in enumerate(kinds):
-        o.append('<li><a href="%s"><div class="kind-img">%s</div><h3>%s</h3><p>%s</p>%s</a></li>' % (url, img(pic, '%s — %s' % (RANGES[key]['name'][lang], name[lang]), '(max-width: 719px) 80vw, 560px', eager=i < 2), name[lang], line[lang],
-                 '' if not facts else '<ul class="facts">%s</ul>' % ''.join('<li>%s</li>' % f[lang] for f in facts)))
+    o = ['<main id="main-content">\n<div class="container">%s\n<div class="range-head%s">%s%s</div>\n</div>\n' % (crumbs, ' range-head-w' if '-' in text(h1) else '', h1_split(h1), lede)]
+    # big photos: one per kind, or one per model card where the range has no kinds
+    pic, kinds, title = dict(KINDS[key]), [], ''
+    if key in ('locker', 'household-items'):
+        title, ul = r['models'][0]
+        for c in re.findall(r'<li class="fam-card">(.*?)</li>', ul, re.S):
+            u = first(r'href="([^"]+)"', c)
+            kinds.append((u, pic.get(u) or KINDS[key][0][1], first(r'<div class="name">(.*?)</div>', c), '<p>%s</p>' % first(r'<div class="meta">(.*?)</div>', c)))
+        if key == 'locker': assert {k[0] for k in kinds} == set(pic); kinds.sort(key=lambda k: list(pic).index(k[0]))
+        elif not lang: title = '<a href="%s">%s</a>' % (KINDS[key][0][0], title)
+        r['models'] = r['models'][1:]
+    else:
+        kinds = [(u, p, names[u], '') for u, p in KINDS[key]]
+    o.append('<section class="kinds">\n<div class="container">\n%s<ul class="kind-grid k%d" role="list">' % (title and '<h2>%s</h2>\n' % title, len(kinds)))
+    for i, (url, p, name, meta) in enumerate(kinds):
+        o.append('<li><a href="%s"><div class="kind-img">%s</div><h3>%s</h3>%s</a></li>' % (url, img(p, text(name), '(max-width: 719px) 80vw, 560px', eager=i < 2), name, meta))
     o.append('</ul>\n</div>\n</section>\n')
-    subs = [u for u in re.findall(r'<a href="([^"]+)" class="subcol-pill', reg) if BY_URL.get(u) != key]
-    assert not [u for u in subs if u not in [k[0] for k in kinds]], (key, subs)
-    r['models'] = [(re.findall(r'<div class="name">(.*?)</div>', ul, re.S)[0] if h in ('Products', 'Produk') and ul.count('fam-card') == 1 else h, ul)
-                   for h, ul in sorted(r['models'], key=lambda x: x[0] in ('Products', 'Produk'))]
-    if len(r['models']) > 1:
-        o.append('<section class="block">\n<div class="container">\n<div class="block-head"><h2>%s</h2></div>\n<div class="folds folds-models">\n' % UI['all_models'][lang])
-        for h, ul in r['models']:
-            o.append('<details class="fold"><summary><h3>%s</h3><span class="count">%d</span></summary><div class="fold-body">%s</div></details>' % (h, ul.count('<li class="fam-card">'), card_names(ul)))
+    assert not [u for u in names if BY_URL.get(u) != key and u not in pic], (key, names)
+    if r['models']:
+        o.append('<section class="block">\n<div class="container">\n<div class="folds folds-models">\n')
+        o += [fold(h, card_names(ul)) for h, ul in sorted(r['models'], key=lambda x: x[0] in ('Products', 'Produk'))]
         o.append('</div>\n</div>\n</section>\n')
-    elif key != 'locker' and len(kinds) > 1:
-        o.append('<section class="block">\n<div class="container">\n<div class="block-head"><h2>%s</h2></div>\n%s\n</div>\n</section>\n' % (r['models'][0][0], card_names(r['models'][0][1])))
-    o += [fold_list(r, lang, about), r['photos'], faq_block(r)]
+    o += [fold_list(r, prose), r['photos'], faq_block(r)]
     if switch: o.append('<div class="container switch-row">%s</div>\n' % switch)
     return t[:a] + '\n'.join(o) + '</main>\n' + t[b:]
 
 
 def type_page(t, lang, path):
-    rk, (url, pic, name, line, facts) = KIND_BY_URL[path]
+    rk, pic = KIND_BY_URL[path]
     a, b, reg, crumbs, h1, ph = page_parts(t)
     r = sort_sections(reg)
-    about = ''.join(plain(x) for x in re.findall(r'<p class="page-(?:lede|sub)"[^>]*>.*?</p>', ph, re.S)).replace(' class="page-lede"', '').replace(' class="page-sub"', '')
-    nav = first(r'<nav class="subcol-nav".*?</nav>', reg)
-    parent = first(r'<a href="/%s/">([^<]+)</a>' % rk, first(r'<footer class="site-footer">.*', t)) or first(r'href="/%s/">.*?mi-name">(.*?)</span>' % rk, t)
-    if '<a href="/%s/">' % rk not in crumbs:
-        crumbs = crumbs.replace('<span class="current">', '<a href="/%s/">%s</a><span class="sep">/</span>\n    <span class="current">' % (rk, parent.strip()), 1)
-    o = ['<main id="main-content">\n<div class="container">%s\n<div class="type-head"><div>%s<p class="range-line">%s</p>%s</div><div class="type-img">%s</div></div>\n%s\n</div>\n' % (
-        crumbs, h1_split(h1), line[lang], '' if not facts else '<ul class="facts">%s</ul>' % ''.join('<li>%s</li>' % f[lang] for f in facts), img(pic, text(h1).split(' — ')[0], '(max-width: 859px) 80vw, 560px', eager=True), nav)]
-    o.append('<section class="block block-models">\n<div class="container">\n<div class="block-head"><h2>%s</h2></div>\n%s\n</div>\n</section>\n' % (UI['choose_model'][lang], '\n'.join(card_names(ul) for _, ul in r['models'])))
-    o += [fold_list(r, lang, about), r['photos'], faq_block(r)]
+    lede = plain(first(r'<p class="page-lede"[^>]*>.*?</p>', ph)).replace('page-lede', 'range-lede')
+    subs = ''.join(plain(x) for x in re.findall(r'<p class="page-sub"[^>]*>.*?</p>', ph, re.S)).replace(' class="page-sub"', '')
+    o = ['<main id="main-content">\n<div class="container">%s\n<div class="type-head"><div>%s%s</div><div class="type-img">%s</div></div>\n%s\n</div>\n' % (
+        crumbs, h1_split(h1), lede, img(pic, text(h1).split(' — ')[0], '(max-width: 859px) 80vw, 560px', eager=True), first(r'<nav class="subcol-nav".*?</nav>', reg))]
+    o.append('<section class="block block-models">\n<div class="container">\n%s\n</div>\n</section>\n' % '\n'.join('<div class="block-head"><h2>%s</h2></div>\n%s' % (h, card_names(ul)) for h, ul in r['models']))
+    o += [fold_list(r, subs), r['photos'], faq_block(r)]
     return t[:a] + '\n'.join(o) + '</main>\n' + t[b:]
 
 
 # ---------------------------------------------------------------- product pages
-NOTE = 'Guide price in Ringgit. Your quotation confirms the final price.'
+NOTE = UI['price_note'][0]       # the wording of the variant pages
 
 
 def series_page(t, lang, path):
@@ -426,9 +426,6 @@ def build(f):
     elif 'class="variant"' in t: kind = 'variant'; t = variant_page(t, lang)
     elif 'class="cat-grid"' in t: kind = 'products'; t = products_page(t, lang)
     else: kind = 'page'; t = h1_split(t) if path in ('/guides/', '/industries/', '/locations/') else t
-    c = t.index('<main') if '<main' in t else 0
-    t = t[:c] + fix_words(t[c:])
-    if lang: t = t[:c] + t[c:].replace('>Frequently asked questions', '>Soalan lazim')
     out = 'docs' + path + 'index.html' if f.endswith('index.html') else 'docs/' + os.path.basename(f)
     if not os.path.exists(out) or open(out, encoding='utf-8', newline='').read() != t:
         open(out, 'w', encoding='utf-8', newline='').write(t)

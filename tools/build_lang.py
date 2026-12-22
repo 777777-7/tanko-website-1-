@@ -104,16 +104,11 @@ def load_glossary(lang):
 
 
 def with_lineup_forms(gl, lang):
-    """The line-up design (tools/build_lineup.py) shows some known strings in two parts, corrects three
-    typing slips in the English and adds its own labels. Derive those forms here instead of listing them twice.
-    An entry that is already in the glossary always wins."""
-    from build_lineup import fix_words
-    from lineup_data import RANGES, LINEUP, KINDS, UI
+    """The line-up design (tools/build_lineup.py) shows "Name — qualifier" in two parts and adds the WhatsApp buttons.
+    Derive those forms here instead of listing them twice. An entry that is already in the glossary always wins."""
+    from lineup_data import UI
     out = dict(gl)
     for k, v in gl.items():
-        k2 = re.sub(r'\s+', ' ', fix_words(k)).strip()
-        if k2 != k: out.setdefault(k2, v.replace('Tanko（马来西亚总代理：Primaxs）', 'Tanko'))
-    for k, v in list(out.items()):                      # "Name — qualifier" is now two text nodes
         if ' — ' not in k: continue
         dash = next((d for d in (' — ', ' —— ', '——', '—') if d in v), None)
         if not dash: continue
@@ -121,13 +116,7 @@ def with_lineup_forms(gl, lang):
             ks, vs = [x.strip() for x in ks], [x.strip() for x in vs]
             out.setdefault(ks[0], vs[0]); out.setdefault(ks[0] + ' —', vs[0] + ' —'); out.setdefault(ks[1], vs[1])
     if lang == 'zh':
-        sys.path.insert(0, os.path.join(ROOT, 'tools', 'i18n'))
-        from lineup_zh import LINEUP_ZH
-        for k, v in LINEUP_ZH.items(): out.setdefault(k, v)
-        new = [x[f] for x in RANGES.values() for f in ('name', 'line')] + [x[2] for x in LINEUP] + list(UI.values())
-        for kinds in KINDS.values():
-            for _, _, name, line, facts in kinds: new += [name, line, *facts]
-        for en, _, zh in new: out.setdefault(en, zh)
+        for en, _, zh in UI.values(): out.setdefault(en, zh)
     return out
 
 
