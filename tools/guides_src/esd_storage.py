@@ -69,6 +69,8 @@ GUIDE = dict(
          'Anti-static storage boxes and totes are loose containers for carrying and kitting parts between stations. Anti-static drawer cabinets stay in one place and give every part a labelled location in the component store or at the bench. Tanko makes the drawer cabinets (TKI-2 "-9", 20 to 75 drawers, from RM325.35) and black anti-static hanging bins; for conductive transport totes and shielding bags, use an ESD consumables supplier.'),
         ('What are anti-static containers made of?',
          'Most are polypropylene loaded with carbon or another additive so the surface is conductive or static-dissipative, and some are conductive kraft board. Dissipative storage is usually specified at 10^4 to 10^11 ohm surface resistance, and the Tanko TKI-2 "-9" drawers are listed at 10^4 to 10^6 ohm. Check the figure against your ESD control plan (ANSI/ESD S20.20 or IEC 61340-5-1) before use.'),
+        ('Where can I buy ESD bins and anti-static drawers in Malaysia?',
+         'Primaxs Marketing (M) Sdn Bhd in Balakong, Selangor, supplies Tanko anti-static storage: TKI-2 cabinets with 20 to 75 black drawers listed at 10^4 to 10^6 ohm (RM325.35 to RM1,156.80) and TKI-83 anti-static hanging bins in five sizes, quoted on request. Delivery and installation are free in Selangor and Kuala Lumpur.'),
     ],
     ranges=[
         ('/parts-cabinet/tki-2/', 'TKI-2 parts cabinets', 'the "-9" versions have black anti-static drawers, from RM325.35 for 20 drawers'),
@@ -122,6 +124,20 @@ GUIDE = dict(
   <li><strong>For kitting and line feeding:</strong> the mobile TKI-2515-9M moves a full set of parts to the line on castors.</li>
   <li><strong>For high-value parts:</strong> the lockable TKI-2515D-9 keeps drives, boards and programmed chips behind a door.</li>
 </ul>
+
+<h2>ESD bin, anti-static box or ESD cabinet: which one to buy</h2>
+<p>Buyers use these names for different products. Match the container to the job first, then compare prices.</p>
+<div style="overflow-x:auto;-webkit-overflow-scrolling:touch;"><table>
+  <thead><tr><th>Name</th><th>What it is for</th><th>Do we supply it?</th></tr></thead>
+  <tbody>
+    <tr><td>ESD bin</td><td>Small parts picked by hand at the bench; hangs on a panel</td><td>Yes: black anti-static <a href="/parts-cabinet/tki-83/">TKI-83 hanging bins</a>, five sizes, quoted on request</td></tr>
+    <tr><td>ESD drawer cabinet</td><td>Sorted components in a store or beside the line</td><td>Yes: <a href="/parts-cabinet/tki-2/">TKI-2</a> with 20, 40 or 75 anti-static drawers, from RM325.35</td></tr>
+    <tr><td>Lockable ESD cabinet</td><td>High-value parts that need a door and a lock</td><td>Yes: TKI-2515D-9, RM2,578.70</td></tr>
+    <tr><td>Anti-static box or container with a lid</td><td>Moving parts between sites or processes</td><td>No: ask a packaging supplier for conductive boxes</td></tr>
+    <tr><td>Conductive tote or PCB magazine rack</td><td>Moving boards through the line</td><td>No: ask an SMT equipment supplier</td></tr>
+  </tbody>
+</table></div>
+<p>We list what we do not sell so your shortlist is quick. Many plants buy totes from a packaging supplier and the bench, bins and drawer cabinets from us.</p>
 
 <h2>Setting it up so it works</h2>
 <ol>

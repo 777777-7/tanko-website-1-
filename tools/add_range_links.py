@@ -27,6 +27,7 @@ G = {  # key: (guide slug, link text)
     "dw": ("pegboard-display-wall-shop-showroom-malaysia", "Pegboard display walls for shops"),
     "rk": ("warehouse-racking-mould-rack-shelving-malaysia", "Warehouse racking, mould racks and shelving guide"),
     "lk": ("steel-locker-buying-guide-malaysia", "Steel locker buying guide"),
+    "ph": ("phone-locker-malaysia", "Phone lockers: sizes and price per phone"),
     "st": ("industrial-storage-solutions-malaysia", "Industrial storage systems in Malaysia: types and prices"),
 }
 SUB = {
@@ -37,18 +38,18 @@ SUB = {
     "workbench/heavy-duty": ("Heavy duty workbenches compared", "hd wb top"),
     "workbench/stainless-steel": ("Stainless steel workbenches compared", "ss top"),
     "workbench/professional": ("Professional workbenches compared", "wb top ht"),
-    "workbench/performance": ("Performance workbenches compared", "wb ht esd"),
+    "workbench/performance": ("Performance workbenches compared", "wb esd es ht"),
     "workbench/hexagonal": ("Hexagonal workbenches", "wb hd"),
     "workbench/packing-station": ("Packing station workbenches", "wb ht"),
     "workbench/workbench-accessories": ("Workbench accessories", "wb hd"),
-    "workstation/professional": ("Professional workstations compared", "ws esd ht"),
-    "workstation/classic": ("Classic workstations compared", "ws esd"),
+    "workstation/professional": ("Professional workstations compared", "ws esd es ht"),
+    "workstation/classic": ("Classic workstations compared", "ws esd es"),
     "cnc-tool/cnc-tool-cabinet": ("CNC tool cabinets compared", "cnc"),
     "cnc-tool/cnc-tool-cabinet-with-door": ("CNC tool cabinets with doors", "cnc"),
     "cnc-tool/cnc-trolley": ("CNC tool trolleys", "cnc"),
     "documents-cabinet/documents-cabinet": ("Document cabinets compared", "doc pb"),
     "documents-cabinet/documents-tray": ("Document trays", "doc"),
-    "hanger-rack/hanger-rack": ("Hanger racks compared", "hr st"),
+    "hanger-rack/hanger-rack": ("Hanger racks compared", "hr es st"),
     "hanger-rack/display-stand": ("Display stands", "dw hr"),
     "parts-cabinet/parts-cabinet": ("Parts cabinets compared", "pb es st"),
     "parts-cabinet/parts-bin": ("Parts bins compared", "pb es"),
@@ -61,7 +62,7 @@ SUB = {
 }
 EXTRA = {"tool-cabinet/ekk-1m": ["tool-cabinet/trolley"], "perforated-board/kp-47": ["perforated-board/hangers"],
          "workbench/wp-9031": ["workbench/workbench-accessories"], "workbench/wpk_1": ["workbench/packing-station"]}
-CAT = {"locker": "lk st", "household-items": "lk"}
+CAT = {"locker": "lk ph st", "household-items": "lk"}
 
 
 def main_of(s):

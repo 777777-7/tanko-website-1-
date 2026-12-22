@@ -53,6 +53,8 @@ GUIDE = dict(
          'A tool box cabinet is a floor-standing steel cabinet of drawers that does the job of several portable tool boxes, with one central lock. Tanko makes them fixed (EGA-1 from RM1,602.65, EA-7 heavy duty from RM2,651.00) and mobile on castors (EGA-2M from RM1,662.90). Delivery and installation are free in Selangor and Kuala Lumpur.'),
         ('How much weight can a tool drawer hold?',
          "It depends on the slide. Tanko standard tool cabinet drawers are rated 45kg (50kg on the ELA-1), heavy-duty EA drawers 100kg, and the EA T drawer 200kg at full extension. Weigh the heaviest drawer's contents and choose a rating with margin to spare."),
+        ('How much does a tool trolley cost in Malaysia?',
+         'A Tanko tool trolley starts from RM1,024.25 for an open 3-shelf EKA-3M and RM1,060.40 for the EKB-3M with drawers. Roller cabinets with a central lock start from RM1,662.90 (EGA-2M), and the heavy-duty EA-7M with 100kg drawers from RM3,627.05. Light trolleys on marketplaces cost less but carry less per shelf and castor.'),
     ],
     ranges=[
         ('/tool-cabinet/trolley/', 'Tool trolleys', 'EKA-3M open trolley, EKB-3M drawer trolley, EKA-3MS stainless trolley'),
@@ -98,6 +100,21 @@ GUIDE = dict(
 </ul>
 <p>All three run on 4-inch PU castors rated to 400kg, so load capacity is rarely the deciding factor. The choice is between open shelves, which are fast to grab from, and drawers, which keep dust and loose parts contained.</p>
 <p>Three-tier service carts sell for under RM100 on Malaysian marketplaces and are fine for a home garage. In a production area, three things separate a working trolley from a disposable one: the castor rating, whether a shelf takes a point load without bowing, and whether the panel and accessories outlast the first year.</p>
+
+<h2>Tool trolley and roller cabinet prices in Malaysia</h2>
+<p>Tool trolleys and roller cabinets are sold from about RM100 to over RM5,000 here, which makes prices hard to compare. The price follows how much each drawer and castor carries. These are Tanko guide prices by type.</p>
+<div style="overflow-x:auto;-webkit-overflow-scrolling:touch;"><table>
+  <thead><tr><th>Budget</th><th>What you get</th><th>Tanko model</th><th>Guide price</th></tr></thead>
+  <tbody>
+    <tr><td>About RM1,000</td><td>Open 3-shelf trolley, 400kg castors</td><td><a href="/tool-cabinet/eka-3m/">EKA-3M</a></td><td>from RM1,024.25</td></tr>
+    <tr><td>RM1,000 to RM2,300</td><td>Trolley with shelves and drawers</td><td><a href="/tool-cabinet/ekb-3m/">EKB-3M</a></td><td>from RM1,060.40</td></tr>
+    <tr><td>RM1,600 to RM1,900</td><td>Roller cabinet with 45kg drawers and central lock</td><td><a href="/tool-cabinet/ega-2m/">EGA-2M</a></td><td>from RM1,662.90</td></tr>
+    <tr><td>From RM1,675</td><td>Stainless steel trolley for food and pharma</td><td><a href="/tool-cabinet/eka-3ms/">EKA-3MS</a></td><td>from RM1,674.95</td></tr>
+    <tr><td>RM2,400 to RM3,600</td><td>Roller cabinet with side tray and tool panel</td><td><a href="/tool-cabinet/egl-1/">EGL-1</a>, <a href="/tool-cabinet/egm-1/">EGM-1</a></td><td>from RM2,410.00</td></tr>
+    <tr><td>From RM3,600</td><td>Heavy-duty roller cabinet, 100kg drawers, 1,000kg castors</td><td><a href="/tool-cabinet/ea-7m/">EA-7M</a></td><td>from RM3,627.05</td></tr>
+  </tbody>
+</table></div>
+<p>These are empty units without tools. Delivery and installation are free in Selangor and Kuala Lumpur; outstation delivery is itemised on the quotation.</p>
 
 <h2>When a tool chest makes sense</h2>
 <p>A tool chest solves a space problem. Sockets, spanners, pliers, measuring tools and bits are small and flat, and they are easiest to find one layer deep in shallow drawers. A chest puts a stack of those drawers at eye level, on a bench or on top of a cabinet, without using more floor.</p>

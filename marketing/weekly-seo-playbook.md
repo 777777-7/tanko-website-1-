@@ -134,3 +134,10 @@ top 10 is weak. That is the reason for one research-led page a week rather than 
 - **Answers:** 341 pages said "Contact us for exact dimensions" in the FAQ and schema although the size was on the page; now they state it. 24 pages have no size to state. New ranges got a price answer, one range answer and the matching guide (`tools/improve_variant_faqs.py`).
 - LinkedIn free plan: personalised invitations are capped per month; the 3 sent today used up December.
 - Check on 19 Jan: image clicks in GSC, Merchant Center image warnings.
+
+## 22 Dec 2026 (late): demand research, AI answers, local price tables
+- /sales/ Nov + Dec: 81 WhatsApp sends logged. The basket page (/enquiry/) brings about half, then the metal pegboard guide, homepage and /products/. ChatGPT sent at least three visitors who opened or sent WhatsApp (home, /workbench/, EGA-1).
+- GSC AI report, 28 days: 72 clicks / 2,765 impressions. Best pages: metal pegboard guide, /workbench/, homepage, ESD storage guide, pharma industry page.
+- Google AI Mode test: Primaxs first for tool cabinets, ESD storage, tool trolley, mould rack, BT40 storage, steel locker. Late mention for Penang electronics, Johor (BM) and phone lockers.
+- Added with tools/add_demand_sections.py: price tables + FAQs on Penang, Johor, KL/Selangor (new factory fit-out), phone locker (price per phone), trolley guide (price by budget), ESD storage (bin vs box vs cabinet), BM delivery FAQs. ESD storage and phone locker guides now linked from 38 more range pages.
+- Titles, URLs and descriptions unchanged. Re-test the three weak AI prompts and 'esd storage', 'tool trolley', 'phone locker' on 19 Jan.
