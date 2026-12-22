@@ -4,9 +4,9 @@ import html, json, os, re
 D = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "docs")
 DL = "Free delivery and installation in KL and Selangor."
 FIX = {
- "locker/locker-gray": ("Steel Locker FBB (Grey) Malaysia — from RM2,110 | Primaxs",
+ "locker/locker-gray": ("Steel Locker FBB (Grey) Malaysia — from RM1,832 | Primaxs",
      "Tanko FBB grey steel lockers in Malaysia: 16 models, W900 mm, 2 to 15 compartments, key or combination lock. From RM2,110. " + DL),
- "locker/locker-white": ("Steel Locker FBA (White) Malaysia — from RM1,615 | Primaxs",
+ "locker/locker-white": ("Steel Locker FBA (White) Malaysia — from RM1,350 | Primaxs",
      "Tanko FBA white steel lockers with rubber wood top: 4 models, W900 mm, 2 or 4 compartments, key or combination lock. From RM1,615. " + DL),
  "locker/fd": ("Key-Lock Steel Locker Malaysia — 3 to 27 Doors | Primaxs",
      "Tanko FD key-lock steel lockers: 48 models, W890 x D350 mm, 3 to 27 doors, each with its own key. For factories, hostels and schools. " + DL),

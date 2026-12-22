@@ -5,12 +5,12 @@ import re
 
 Q4 = {
 # ---- titles kept as already published ----
-"Steel Locker Malaysia — Staff &amp; Hostel, from RM1,615 | Primaxs": "马来西亚钢制置物柜 — RM1,350 起 | Primaxs",
+"Steel Locker Malaysia — Staff &amp; Hostel, from RM615 | Primaxs": "马来西亚钢制置物柜 — RM615 起 | Primaxs",
 "Mould Rack Malaysia — Pull-Out, Made by Tanko | Primaxs": "马来西亚模具架 — RM9,471 起 | Primaxs",
 "Tool Cabinet Malaysia — Heavy Duty &amp; On Wheels, from RM1,025 | Primaxs": "马来西亚工具柜、工具箱与推车 — RM1,025 起 | Primaxs",
 "Steel Perforated Board Malaysia — from RM168.70 | Primaxs": "马来西亚洞洞板与工具展示板 | Primaxs",
-"Steel Locker FBB (Grey) Malaysia — from RM2,110 | Primaxs": "马来西亚钢制置物柜 FBB（灰色）— RM1,832 起 | Primaxs",
-"Steel Locker FBA (White) Malaysia — from RM1,615 | Primaxs": "马来西亚钢制置物柜 FBA（白色）— RM1,350 起 | Primaxs",
+"Steel Locker FBB (Grey) Malaysia — from RM1,832 | Primaxs": "马来西亚钢制置物柜 FBB（灰色）— RM1,832 起 | Primaxs",
+"Steel Locker FBA (White) Malaysia — from RM1,350 | Primaxs": "马来西亚钢制置物柜 FBA（白色）— RM1,350 起 | Primaxs",
 "Mould Racks Malaysia — from RM9,471 | Primaxs": "马来西亚模具架型号对比 — RM9,471 起 | Primaxs",
 # ---- meta descriptions ----
 "Steel lockers for factory staff and worker hostels: 2 to 15 doors, ventilated, combination or key lock. See which models meet the Act 446 hostel size.": "工厂员工与外劳宿舍钢制置物柜：2 至 15 门，通风设计，密码锁或钥匙锁。查看哪些型号符合 446 法令的宿舍尺寸要求。",

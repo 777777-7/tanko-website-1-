@@ -115,4 +115,4 @@ top 10 is weak. That is the reason for one research-led page a week rather than 
 - Chrome recount of tanko.com.tw: 154 English product pages, all covered. WAS-64 (1,800 mm bench) is only on the Chinese site, not added.
 - HEUER vises (WP-53) now say made in Germany and show jaw specs. Site search now includes every model. All 114 Chinese pages rebuilt.
 - Still price on request: every "+ FCP-2" legs version (FCP-2 is in no price list), EKC shelf / perforated board carts, WP-51 and WP-53 vises.
-- Not changed: price figures in the /locker/, /locker/locker-gray/ and /locker/locker-white/ titles (now higher than the real starting price).
+- Title prices updated on approval (22 Dec): /locker/ RM615, locker-gray RM1,832, locker-white RM1,350. Wording unchanged; watch these three in GSC for 4 weeks.
