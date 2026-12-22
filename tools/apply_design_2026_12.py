@@ -70,6 +70,7 @@ def home(t):
     t = t.replace('v4-slide is-active', 'v4-slide').replace(' id="hero-track"', '')
     t = re.sub(r'(<a class="v4-btn[^>]*>[^<]*?)(?:&nbsp;|\s)*→', r'\1', t)
     t = re.sub(r'(<div class="v4-ind-links">)(.*?)(</div>)', lambda m: m[1] + re.sub(r'(?:&nbsp;|\s)*[—→]</a>', '</a>', m[2]) + m[3], t, flags=re.S)
+    t = re.sub(r'(v4-hero-tanko-logo"[^>]*?) loading="lazy"', r'\1', t)
     cta = re.search(r'<a class="v4-btn v4-btn-primary" href="([^"]*)">([^<]*)</a>', t)
     tile = f'<li class="v4-cat v4-cat-ask"><a href="{cta[1]}">{cta[2].strip()}<span aria-hidden="true">→</span></a></li>\n '
     return re.sub(r'(<ul class="v4-cats".*?)(</ul>)', lambda m: m[1] + tile + m[2], t, count=1, flags=re.S)

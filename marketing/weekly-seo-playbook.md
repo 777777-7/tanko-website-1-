@@ -141,3 +141,10 @@ top 10 is weak. That is the reason for one research-led page a week rather than 
 - Google AI Mode test: Primaxs first for tool cabinets, ESD storage, tool trolley, mould rack, BT40 storage, steel locker. Late mention for Penang electronics, Johor (BM) and phone lockers.
 - Added with tools/add_demand_sections.py: price tables + FAQs on Penang, Johor, KL/Selangor (new factory fit-out), phone locker (price per phone), trolley guide (price by budget), ESD storage (bin vs box vs cabinet), BM delivery FAQs. ESD storage and phone locker guides now linked from 38 more range pages.
 - Titles, URLs and descriptions unchanged. Re-test the three weak AI prompts and 'esd storage', 'tool trolley', 'phone locker' on 19 Jan.
+
+## 22 Dec 2026 (night): whole-site redesign
+- One stylesheet, docs/assets/css/main.css (51 KB), replaces site.css (157 KB, six stacked designs). Rules of the design are in the comment at the top of the file: white page, grey product tiles, one typeface, red only for the main action.
+- tools/apply_design_2026_12.py moves pages to it (safe to re-run). Words, titles, URLs, descriptions and schema were compared page by page with the old site: unchanged, apart from homepage decoration and repeated slides.
+- Phone menu now lists the product categories. Choosing a colour on EGL-1, EKC and TKI-83 now changes the photo.
+- After any CSS or JS edit: bump ?v= on all pages, because those files are cached for a year.
+- Check on 19 Jan: clicks and positions in GSC against 289 clicks / 22.2k impressions, and WhatsApp sends in /sales/ against 81 for Nov and Dec.

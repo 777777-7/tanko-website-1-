@@ -8,7 +8,7 @@
   var variants = data.variants || [];
   if (!variants.length) return;
   var bySku = {};
-  variants.forEach(function (v) { bySku[v.sku] = v; });
+  variants.forEach(function (v) { if (!bySku[v.sku]) bySku[v.sku] = v; });  // first colour is the cover photo
   var current = bySku[data.defaultSku] || variants[0];
   var selection = Object.assign({}, current.values);
   var optContainer = document.getElementById("opt-container");
@@ -104,7 +104,9 @@
     var picked = [];
     Object.keys(selection).forEach(function (k) {
       var v = String(selection[k] || "").toLowerCase();
-      if (v && ai[v]) picked = picked.concat(ai[v]);
+      // some photo keys lack the closing bracket: "egl-185m (red"
+      var hit = v && (ai[v] || ai[v.replace(/\)$/, "")]);
+      if (hit) picked = picked.concat(hit);
     });
     var seen = {}, out = [];
     picked.forEach(function (p) { if (!seen[p]) { seen[p] = 1; out.push(p); } });
