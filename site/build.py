@@ -77,9 +77,9 @@ env.globals["gsc_verification"] = GSC_VERIFICATION
 env.globals["ga4_id"] = GA4_ID
 
 # ---------- Critical CSS ---------------------------------------------------
-# Inlined into <head> so first paint doesn't wait for the full site.css.
+# Inlined into <head> so first paint doesn't wait for the full main.css.
 # Covers :root palette + font + baseline body + header + home-v4 hero +
-# generic category/family stage styling. site.css is then loaded async via
+# generic category/family stage styling. main.css is then loaded async via
 # rel="preload" as="style" onload="this.rel='stylesheet'" so it's not
 # render-blocking. Small enough (~3.5 KB) to keep the head-inline overhead
 # negligible on 300-500 byte gzip cost.
@@ -503,7 +503,7 @@ def _optimize_images(folder):
 def _minify_css(css):
     """Small, safe CSS minifier: strips /* ... */ comments, collapses
     whitespace around selectors/declarations, drops trailing semicolons.
-    Enough to cut ~20-25% off site.css without a full parser."""
+    Enough to cut ~20-25% off main.css without a full parser."""
     css = re.sub(r"/\*.*?\*/", "", css, flags=re.DOTALL)
     css = re.sub(r"\s+", " ", css)
     css = re.sub(r"\s*([{}:;,>~+])\s*", r"\1", css)
@@ -528,9 +528,9 @@ def _minify_js(js):
 def copy_static():
     dst_css = os.path.join(DIST, "assets", "css")
     os.makedirs(dst_css, exist_ok=True)
-    with open(os.path.join(STATIC, "css", "site.css"), encoding="utf-8") as f:
+    with open(os.path.join(STATIC, "css", "main.css"), encoding="utf-8") as f:
         css = f.read()
-    with open(os.path.join(dst_css, "site.css"), "w", encoding="utf-8", newline="\n") as f:
+    with open(os.path.join(dst_css, "main.css"), "w", encoding="utf-8", newline="\n") as f:
         f.write(_minify_css(css))
     # JS
     dst_js = os.path.join(DIST, "assets", "js")

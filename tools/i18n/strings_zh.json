@@ -72,12 +72,12 @@
 152
 ],
 [
-"Perforated board",
-120
+"Workbenches",
+122
 ],
 [
-"Workbenches",
-117
+"Perforated board",
+120
 ],
 [
 "Color",
@@ -200,16 +200,16 @@
 48
 ],
 [
-"Modular Workstations",
-47
-],
-[
 "Top",
 47
 ],
 [
 "Standard",
 47
+],
+[
+"Modular Workstations",
+46
 ],
 [
 "With leveler screws",
@@ -273,6 +273,10 @@
 ],
 [
 "With lock",
+40
+],
+[
+"ESD storage: anti-static drawers and bins",
 40
 ],
 [
@@ -448,7 +452,7 @@
 25
 ],
 [
-"CNC Tool Storage",
+"Parts Cabinets",
 24
 ],
 [
@@ -488,7 +492,7 @@
 24
 ],
 [
-"Parts Cabinets",
+"CNC Tool Storage",
 23
 ],
 [
@@ -540,12 +544,12 @@
 22
 ],
 [
-"Hanger Racks",
+"White / Black",
 21
 ],
 [
-"White / Black",
-21
+"Hanger Racks",
+20
 ],
 [
 "Workbench Loading",
@@ -688,6 +692,10 @@
 18
 ],
 [
+"Lockers",
+17
+],
+[
 "Documents Cabinets",
 17
 ],
@@ -738,10 +746,6 @@
 [
 "/unit",
 16
-],
-[
-"Lockers",
-15
 ],
 [
 "WD",
@@ -936,10 +940,6 @@
 12
 ],
 [
-"View range&nbsp;→",
-11
-],
-[
 "Baca halaman ini dalam Bahasa Malaysia →",
 11
 ],
@@ -1104,10 +1104,6 @@
 10
 ],
 [
-"Racks",
-9
-],
-[
 "Performance",
 9
 ],
@@ -1244,7 +1240,7 @@
 9
 ],
 [
-"View details&nbsp;→",
+"Racks",
 8
 ],
 [
@@ -1464,10 +1460,6 @@
 8
 ],
 [
-"ESD storage: anti-static drawers and bins",
-8
-],
-[
 "PS",
 8
 ],
@@ -1626,10 +1618,6 @@
 [
 "Steel document cabinets for production offices",
 7
-],
-[
-"Workbenches&nbsp;—",
-6
 ],
 [
 "Performance Workbench — Standard",
@@ -1976,10 +1964,6 @@
 6
 ],
 [
-"Household Items",
-5
-],
-[
 "WAT",
 5
 ],
@@ -2144,19 +2128,11 @@
 5
 ],
 [
-"EST.&nbsp;1975 &middot; AUTHORISED MALAYSIA DEALER",
+"Browse the range",
 4
 ],
 [
-"Authorised dealer for Tanko Enterprise Co., Ltd. — the Taiwan industrial-storage manufacturer since 1975. Stocked in Selangor, quoted in Ringgit, warranty administered locally.",
-4
-],
-[
-"Send us your list",
-4
-],
-[
-"Browse the range&nbsp;→",
+"Household Items",
 4
 ],
 [
@@ -2652,15 +2628,11 @@
 4
 ],
 [
-"Products",
+"Send us your list",
 3
 ],
 [
 "Multi-Config",
-3
-],
-[
-"Lockers&nbsp;—",
 3
 ],
 [
@@ -3460,55 +3432,7 @@
 3
 ],
 [
-"Configurable production &amp; assembly workstations",
-2
-],
-[
-"Heavy-duty industrial workbenches, all sizes",
-2
-],
-[
-"Standard, heavy-duty, trolleys &amp; tilt-out carts",
-2
-],
-[
-"CNC tool cabinets &amp; trolleys — BT, HSK, ISO",
-2
-],
-[
-"Mould racks &amp; pull-out storage racks",
-2
-],
-[
-"Mobile &amp; fixed hanger racks and display stands",
-2
-],
-[
-"Personal &amp; departmental steel storage lockers",
-2
-],
-[
-"Parts cabinets, bins &amp; team cases",
-2
-],
-[
-"A4 document cabinets &amp; document trays",
-2
-],
-[
-"Pegboards, hooks &amp; hangers",
-2
-],
-[
-"Chest of drawers &amp; home storage",
-2
-],
-[
-"Workstations&nbsp;—",
-2
-],
-[
-"Parts Cabinets&nbsp;—",
+"Workstations",
 2
 ],
 [
@@ -4081,6 +4005,10 @@
 ],
 [
 "Applicable packaging specification",
+2
+],
+[
+"Products",
 2
 ],
 [
@@ -5132,6 +5060,10 @@
 2
 ],
 [
+"Phone lockers: sizes and price per phone",
+2
+],
+[
 "*For FBA-204W &amp; FBA-204AW",
 2
 ],
@@ -5200,15 +5132,7 @@
 2
 ],
 [
-"Industrial Storage",
-1
-],
-[
-"&amp; Tool Cabinets",
-1
-],
-[
-"— Malaysia",
+"Industrial Storage &amp; Tool Cabinets — Malaysia",
 1
 ],
 [
@@ -5216,7 +5140,7 @@
 1
 ],
 [
-"Plate 01 / 4",
+"Authorised dealer for Tanko Enterprise Co., Ltd. — the Taiwan industrial-storage manufacturer since 1975. Stocked in Selangor, quoted in Ringgit, warranty administered locally.",
 1
 ],
 [
@@ -5224,27 +5148,11 @@
 1
 ],
 [
-"Plate 02 / 4",
-1
-],
-[
 "CNC Tool Storage — BT, HSK &amp; ISO",
 1
 ],
 [
-"Plate 03 / 4",
-1
-],
-[
 "Modular Workstations You Can Configure",
-1
-],
-[
-"Plate 04 / 4",
-1
-],
-[
-"EXCLUSIVE",
 1
 ],
 [
@@ -5256,19 +5164,11 @@
 1
 ],
 [
-"LOCAL",
-1
-],
-[
 "Stock in Selangor",
 1
 ],
 [
 "Popular models held locally; quoted and delivered in Ringgit.",
-1
-],
-[
-"NATIONWIDE",
 1
 ],
 [
@@ -5280,23 +5180,11 @@
 1
 ],
 [
-"SUPPORT",
-1
-],
-[
 "Local after-sales",
 1
 ],
 [
 "Help from a Malaysia office — sourcing, spec and warranty routing.",
-1
-],
-[
-"PRODUCTS",
-1
-],
-[
-"THE RANGE",
 1
 ],
 [
@@ -5308,7 +5196,47 @@
 1
 ],
 [
-"SELECTED MODELS",
+"Configurable production &amp; assembly workstations",
+1
+],
+[
+"Heavy-duty industrial workbenches, all sizes",
+1
+],
+[
+"Standard, heavy-duty, trolleys &amp; tilt-out carts",
+1
+],
+[
+"CNC tool cabinets &amp; trolleys — BT, HSK, ISO",
+1
+],
+[
+"Mould racks &amp; pull-out storage racks",
+1
+],
+[
+"Mobile &amp; fixed hanger racks and display stands",
+1
+],
+[
+"Personal &amp; departmental steel storage lockers",
+1
+],
+[
+"Parts cabinets, bins &amp; team cases",
+1
+],
+[
+"A4 document cabinets &amp; document trays",
+1
+],
+[
+"Pegboards, hooks &amp; hangers",
+1
+],
+[
+"Chest of drawers &amp; home storage",
 1
 ],
 [
@@ -5344,7 +5272,59 @@
 1
 ],
 [
-"WHO WE EQUIP",
+"New from Tanko",
+1
+],
+[
+"The latest Tanko ranges, now available in Malaysia through Primaxs &mdash; ask for a Ringgit quotation.",
+1
+],
+[
+"Key-lock lockers (FD)",
+1
+],
+[
+"12 layouts, 3 to 27 doors",
+1
+],
+[
+"Steel shoe cabinets (FC)",
+1
+],
+[
+"For factories, cleanrooms & surau",
+1
+],
+[
+"Phone lockers (FE)",
+1
+],
+[
+"20 or 30 key-locked drawers",
+1
+],
+[
+"Monitor stand WP-9031",
+1
+],
+[
+"Steel, with document holder & tray",
+1
+],
+[
+"Buying guides:",
+1
+],
+[
+"Steel shoe cabinets",
+1
+],
+[
+"&middot;",
+1
+],
+[
+"Phone lockers",
 1
 ],
 [
@@ -5356,19 +5336,11 @@
 1
 ],
 [
-"i",
-1
-],
-[
 "Factories &amp; Manufacturing",
 1
 ],
 [
 "Production-line workstations, tool control and parts organisation for continuous shift operations.",
-1
-],
-[
-"ii",
 1
 ],
 [
@@ -5380,31 +5352,11 @@
 1
 ],
 [
-"Tool Cabinets&nbsp;—",
-1
-],
-[
-"Perforated Boards&nbsp;—",
-1
-],
-[
-"iii",
-1
-],
-[
 "Laboratories &amp; Cleanrooms",
 1
 ],
 [
 "Stainless-steel worksurfaces, chemical-resistant storage and modular lab benching.",
-1
-],
-[
-"Documents Cabinets&nbsp;—",
-1
-],
-[
-"iv",
 1
 ],
 [
@@ -5416,10 +5368,6 @@
 1
 ],
 [
-"v",
-1
-],
-[
 "Electronics &amp; EMS",
 1
 ],
@@ -5428,11 +5376,7 @@
 1
 ],
 [
-"ESD guide&nbsp;—",
-1
-],
-[
-"vi",
+"ESD guide",
 1
 ],
 [
@@ -5444,11 +5388,7 @@
 1
 ],
 [
-"Stainless guide&nbsp;—",
-1
-],
-[
-"WHY PRIMAXS",
+"Stainless guide",
 1
 ],
 [
@@ -5464,7 +5404,7 @@
 1
 ],
 [
-"More about Primaxs&nbsp;→",
+"More about Primaxs",
 1
 ],
 [
@@ -5481,10 +5421,6 @@
 ],
 [
 "SKUs catalogued",
-1
-],
-[
-"INDUSTRIAL STORAGE MALAYSIA",
 1
 ],
 [
@@ -5604,10 +5540,6 @@
 1
 ],
 [
-"FREQUENTLY ASKED",
-1
-],
-[
 "Questions Malaysian buyers",
 1
 ],
@@ -5724,19 +5656,11 @@
 1
 ],
 [
-"READY TO SPECIFY",
-1
-],
-[
 "Send us your model list",
 1
 ],
 [
 "and we'll come back with a quote.",
-1
-],
-[
-"Send us your list&nbsp;→",
 1
 ],
 [

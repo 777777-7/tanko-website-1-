@@ -138,15 +138,15 @@ def main(dry=False):
                 fh.write(html)
         print('   added     %s' % os.path.relpath(path, ROOT))
 
-    css_path = os.path.join(DOCS, 'assets', 'css', 'site.css')
+    css_path = os.path.join(DOCS, 'assets', 'css', 'main.css')
     with io.open(css_path, encoding='utf-8') as fh:
         css = fh.read()
     if 'lang-modal__card' in css:
-        print('   already   site.css')
+        print('   already   main.css')
     elif not dry:
         with io.open(css_path, 'a', encoding='utf-8', newline='') as fh:
             fh.write(CSS)
-        print('   added     site.css')
+        print('   added     main.css')
 
 
 if __name__ == '__main__':
