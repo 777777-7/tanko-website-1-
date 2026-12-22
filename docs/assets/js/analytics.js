@@ -81,7 +81,7 @@
       return;
     }
     // 2. WhatsApp SEND button inside the modal — actual send with basket
-    if (e.target.closest("#wa-send-btn")) {
+    if (e.target.closest("#wa-send-btn, a[data-wa]")) {
       post("whatsapp_send");
       return;
     }

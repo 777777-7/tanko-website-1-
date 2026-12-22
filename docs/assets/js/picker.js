@@ -19,6 +19,33 @@
   var detailsLink = document.getElementById("details-link");
   var addBtn = document.getElementById("add-to-basket");            // basket-flow replacement
   var thumbsWrap = document.getElementById("stage-thumbs");
+  var priceBox = document.getElementById("price");
+  var priceVal = document.getElementById("price-val");
+  var waLink = document.getElementById("wa-product");
+  var WORDS = {
+    ms: { "Dimensions": "Ukuran", "Material / Top": "Bahan / permukaan", "Colour": "Warna", "Load capacity": "Kapasiti beban", "Price on request": "Harga atas permintaan" },
+    zh: { "Dimensions": "尺寸", "Material / Top": "材质 / 台面", "Colour": "颜色", "Load capacity": "承重", "Price on request": "价格请询问" }
+  }[(document.documentElement.lang || "").slice(0, 2)] || {};
+  function say(s) { return WORDS[s] || s; }
+  // Shown text only: "Wood(W)" reads "Wood", "Perforated board(H600)+Shelf" reads "Perforated board H600 + Shelf". The data keeps its codes.
+  function pretty(s) {
+    return String(s).replace(/\s*\((?:F|N|S|W)\)/g, "").replace(/\s*\((T[GH]|G|H\d+)\)/g, " $1 ").replace(/\s*\+\s*/g, " + ").replace(/\s+/g, " ").trim();
+  }
+  // Chinese pages: option words, longest phrase first
+  var ZH = "Drawer Qty (Color)|抽屉数量（颜色）|Model No. (color)|型号（颜色）|Cabinet (slide system)|柜体（滑轨式）|Closed end hook|封口挂钩|Semicircle hook|半圆挂钩|Independent type|独立式|Combination lock|密码锁|Perforated board|洞洞板|standard drawer|标准抽屉|Hanging Cabinet|吊柜|Stainless steel|不锈钢|Top / Material|台面 / 材质|Doors / layout|门数 / 布局|Specification|规格|Pull-out Rack|抽拉式货架|Tool Holders|刀柄规格|Linkable type|可连接式|Cabinet legs|柜脚|Laminate top|美耐板桌面|Spring Clips|弹簧夹|Parts cabinet|零件柜|Parts drawer|零件抽屉|Storage unit|储物单元|Tanko-top|Tanko 桌面|anti-static|防静电|transparent|透明|Combination|组合|Shelf depth|层板深度|Wall cabinet|壁柜|Tool Cabinet|工具柜|Single hook|单钩|Double hook|双钩|Accessories|配件|Independent|独立式|Desktop top|桌面板|Stand-alone|独立式|Top / legs|台面 / 柜脚|Rubber top|橡胶桌面|Rubber mat|橡胶垫|Dimensions|尺寸|Shelf Qty|层板数量|Hoist Rail|吊轨|Drawer Qty|抽屉数量|Perforated|洞洞板|Side panel|侧板|Back panel|背板|Hooks Set|挂钩组|Steel Top|钢制台面|Panel set|背板组合|Top Cover|顶盖|Top chest|顶箱|Loop hook|环形钩|Steel drawer|钢制抽屉|Stainless|不锈钢|Wood top|木质桌面|Linkable|可连接式|Louvred|百叶板|T drawer|T 型抽屉|Laminate|美耐板|Key Lock|钥匙锁|Standard|标准型|PVC mat|PVC 垫|Cabinet|柜体|Drawers|抽屉|Drawer|抽屉|Layer|层|layers|层|Colour|颜色|Rubber|橡胶|Socket|插座|Mobile|移动式|U hook|U 型钩|L hook|L 型钩|V hook|V 型钩|Yellow|黄色|Orange|橙色|Model|型号|Panel|背板|Width|宽度|Shelf|层板|Light|照明|Black|黑色|White|白色|Green|绿色|doors|门|large|大|small|小|Bins|料盒|Type|类型|Lock|锁|Wood|木质|None|无|Gray|灰色|Blue|蓝色|Pink|粉色|legs|柜脚|type|型|pcs|件|Red|红色|Yes|有|No|无".split("|");
+  var zh = {}, zhRx = null;
+  if ((document.documentElement.lang || "").slice(0, 2) === "zh") {
+    for (var z = 0; z < ZH.length; z += 2) zh[ZH[z].toLowerCase()] = ZH[z + 1];
+    zhRx = new RegExp("(^|[^A-Za-z])(" + ZH.filter(function (_, i) { return i % 2 === 0; }).map(function (w) { return w.replace(/[.()\/]/g, "\\$&"); }).join("|") + ")(?![A-Za-z])", "gi");
+  }
+  function local(s) {
+    s = pretty(s);
+    return zhRx ? s.replace(zhRx, function (_, b, w) { return b + zh[w.toLowerCase()]; }) : s;
+  }
+  function shownModel(sep, words) {
+    var s = String(current.sku || "").replace(/\s*\(([^()]*)\)\s*$/, sep + "$1");
+    return s + extras().map(function (v) { return sep + (words || pretty)(v); }).join("");
+  }
   function findExact(sel) {
     for (var i = 0; i < variants.length; i++) {
       var ok = true;
@@ -64,8 +91,8 @@
       group.className = "opt-group";
       var head = document.createElement("div");
       head.className = "opt-head";
-      head.innerHTML = '<span class="opt-label">' + axis.label + '</span>' +
-                       '<span class="opt-chosen">' + (selection[axis.key] || "") + '</span>';
+      head.innerHTML = '<span class="opt-label">' + local(axis.label) + '</span>' +
+                       '<span class="opt-chosen">' + local(selection[axis.key] || "") + '</span>';
       group.appendChild(head);
       var choices = document.createElement("div");
       choices.className = "opt-choices";
@@ -73,7 +100,7 @@
         var b = document.createElement("button");
         b.type = "button";
         b.className = "opt-choice";
-        b.textContent = val;
+        b.textContent = local(val);
         b.setAttribute("aria-pressed", String(selection[axis.key]) === String(val) ? "true" : "false");
         b.setAttribute("data-available", isAvailable(axis.key, val) ? "true" : "false");
         b.addEventListener("click", function () { chooseValue(axis.key, val); });
@@ -85,15 +112,15 @@
   }
   function renderSpecs() {
     var rows = [];
-    if (current.dims) rows.push(["Dimensions", current.dims]);
-    if (current.material) rows.push(["Material / Top", current.material]);
-    if (current.color) rows.push(["Colour", current.color]);
-    if (current.load) rows.push(["Load capacity", current.load]);
+    if (current.dims) rows.push([say("Dimensions"), String(current.dims).replace(/(\d)\s*[x×]\s*(?=[A-Z])/g, "$1 × ").replace(/(\d)mm\b/g, "$1 mm")]);
+    if (current.material) rows.push([say("Material / Top"), local(current.material)]);
+    if (current.color) rows.push([say("Colour"), local(current.color)]);
+    if (current.load) rows.push([say("Load capacity"), current.load]);
     var covered = { "Top": 1, "Material": 1, "Color": 1, "Colour": 1, "__color__": 1, "__model__": 1 };
     axes.forEach(function (axis) {
       if (covered[axis.key]) return;
       var v = current.values[axis.key];
-      if (v && String(v).toLowerCase() !== "none") rows.push([axis.label, v]);
+      if (v && String(v).toLowerCase() !== "none") rows.push([local(axis.label), local(v)]);
     });
     specList.innerHTML = rows.map(function (r) {
       return '<li><span class="k">' + r[0] + '</span><span class="v">' + r[1] + '</span></li>';
@@ -149,7 +176,7 @@
       thumbsWrap.style.display = thumbs.length > 1 ? "flex" : "none";
     }
   }
-  function displaySku() {
+  function extras() {
     var suffixKeys = ["Top", "Material", "Color", "Colour", "__color__"];
     var pieces = [];
     var skuLc = String(current.sku || "").toLowerCase();
@@ -160,11 +187,15 @@
       if (skuLc.indexOf("(" + String(v).toLowerCase()) >= 0) return; // already in SKU
       pieces.push(v);
     });
+    return pieces;
+  }
+  function displaySku() {
+    var pieces = extras();
     return pieces.length ? current.sku + "(" + pieces.join(", ") + ")" : current.sku;
   }
   function render() {
     var dsku = displaySku();
-    if (modelVal) modelVal.textContent = dsku;
+    if (modelVal) modelVal.textContent = shownModel(" · ", local);
     if (quoteLink) quoteLink.href = base + "enquiry/?sku=" + encodeURIComponent(dsku);
     if (addBtn) {
       addBtn.setAttribute("data-sku", dsku);
@@ -179,6 +210,8 @@
       if (current.url) { detailsLink.href = base + current.url; detailsLink.style.display = ""; }
       else { detailsLink.style.display = "none"; }
     }
+    if (priceBox) { priceBox.hidden = false; priceVal.textContent = current.price || say("Price on request"); }
+    if (waLink) waLink.setAttribute("data-wa", (data.family || "") + " " + shownModel(", "));
     renderOptions();
     renderSpecs();
     renderMedia();

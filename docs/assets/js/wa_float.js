@@ -1,6 +1,6 @@
 /* WhatsApp floating button — opens a basket-review modal, then builds a
    pre-filled wa.me link that includes the selected product codes.
-   Empty basket → original greeting only + catalogue link. */
+   Empty basket: opens WhatsApp directly (see site.js). */
 (function () {
   var KEY = "primaxs.basket.v1";
   var WA_NUMBER = "601158419886";
@@ -97,6 +97,9 @@
   document.addEventListener("click", function (e) {
     if (e.target.closest("#wa-fab")) {
       e.preventDefault();
+      // nothing in the basket: go straight to WhatsApp, naming the product on this page
+      var site = window.PrimaxsSite;
+      if (!load().length && site) { window.open(site.waUrl(site.pageProduct()), "_blank", "noopener"); return; }
       openModal();
       return;
     }

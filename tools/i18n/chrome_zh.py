@@ -84,6 +84,12 @@ CHROME = {
     "Modular Workstations": "模组式工作站",
     "Hanger Racks": "挂架",
     "Lockers": "置物柜",
+    "Racks": "货架",
+    "Parts Cabinets": "零件柜",
+    "Documents Cabinets": "文件柜",
+    "Perforated Boards": "洞洞板",
+    "Household Items": "抽屉柜",
+    "Industries": "行业",
 }
 
 

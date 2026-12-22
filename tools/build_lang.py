@@ -18,6 +18,7 @@ Usage:
 """
 import re, io, os, json, glob, sys, collections
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://www.storagesystem.com.my"
 MIN_COVERAGE = 1.0
@@ -98,7 +99,36 @@ def all_strings(html):
 
 def load_glossary(lang):
     p = os.path.join(ROOT, 'tools', 'i18n', 'glossary_%s.json' % lang)
-    return json.load(io.open(p, encoding='utf-8')) if os.path.exists(p) else {}
+    gl = json.load(io.open(p, encoding='utf-8')) if os.path.exists(p) else {}
+    return with_lineup_forms(gl, lang)
+
+
+def with_lineup_forms(gl, lang):
+    """The line-up design (tools/build_lineup.py) shows some known strings in two parts, corrects three
+    typing slips in the English and adds its own labels. Derive those forms here instead of listing them twice.
+    An entry that is already in the glossary always wins."""
+    from build_lineup import fix_words
+    from lineup_data import RANGES, LINEUP, KINDS, UI
+    out = dict(gl)
+    for k, v in gl.items():
+        k2 = re.sub(r'\s+', ' ', fix_words(k)).strip()
+        if k2 != k: out.setdefault(k2, v.replace('Tanko（马来西亚总代理：Primaxs）', 'Tanko'))
+    for k, v in list(out.items()):                      # "Name — qualifier" is now two text nodes
+        if ' — ' not in k: continue
+        dash = next((d for d in (' — ', ' —— ', '——', '—') if d in v), None)
+        if not dash: continue
+        for ks, vs in ((k.split(' — ', 1), v.split(dash, 1)), (k.rsplit(' — ', 1), v.rsplit(dash, 1))):
+            ks, vs = [x.strip() for x in ks], [x.strip() for x in vs]
+            out.setdefault(ks[0], vs[0]); out.setdefault(ks[0] + ' —', vs[0] + ' —'); out.setdefault(ks[1], vs[1])
+    if lang == 'zh':
+        sys.path.insert(0, os.path.join(ROOT, 'tools', 'i18n'))
+        from lineup_zh import LINEUP_ZH
+        for k, v in LINEUP_ZH.items(): out.setdefault(k, v)
+        new = [x[f] for x in RANGES.values() for f in ('name', 'line')] + [x[2] for x in LINEUP] + list(UI.values())
+        for kinds in KINDS.values():
+            for _, _, name, line, facts in kinds: new += [name, line, *facts]
+        for en, _, zh in new: out.setdefault(en, zh)
+    return out
 
 
 def rel_path(f):
