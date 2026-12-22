@@ -125,6 +125,7 @@ for dp, dn, fn in os.walk(ROOT):
         'image_link': img.group(1),
         'availability': 'in_stock',
         'price': '%s MYR' % price.group(1).replace(',', ''),
+        'multipack': (re.search(r'per pack of (\d+) pcs', s) or [None, ''])[1],
         'condition': 'new',
         'brand': 'Tanko',
         'mpn': sku,
@@ -162,6 +163,7 @@ if APPLY:
     for i in items:
         out.append('    <item>')
         for k, v in i.items():
+            if k == 'multipack' and not v: continue
             out.append('      <g:%s>%s</g:%s>' % (k, html.escape(str(v), quote=True), k))
         out.append('    </item>')
     out += ['  </channel>', '</rss>']

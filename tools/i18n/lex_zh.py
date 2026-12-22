@@ -548,6 +548,8 @@ T.update(BOILER)
 T.update(PB_PROSE)
 T.update(TC_PROSE)
 T.update(PROSE)
+from q4_2026_zh import Q4, q4_rules  # noqa: E402
+T.update(Q4)
 
 # page copy translated in batches and stored as a generated overlay, so the
 # very long English keys never have to be retyped (see overlay_batch*.py)
@@ -615,6 +617,9 @@ PASSTHRU = _PassThru()
 
 
 def _rules(s):
+    r = q4_rules(s)
+    if r is not None:
+        return r
     for rx, fmt in NUM_RULES:
         m = rx.match(s)
         if m:

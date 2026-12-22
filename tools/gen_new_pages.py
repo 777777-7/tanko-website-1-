@@ -125,11 +125,20 @@ def acc_text(a):
             "Top+foot": "desktop top and cabinet legs (FCP-2) fitted"}.get(a, a)
 
 
+PART_NAME = {"EKC-P07": "Perforated Board for EKC Cart", "WPK-21": "Tray for Packing Station"}
+PART_COPY = {
+    "EKC-P07": "The EKC-P07 is a black steel perforated panel, W632 x D14 x H455 mm. It fits layer C, the open bottom section of a standard Tanko EKC tilt-out bin cart, so hand tools and hanging bins can hang below the bins. Tanko hooks and hanging bins fit the panel.",
+    "WPK-21": "The WPK-21 is a steel tray for the Tanko WKT-5102F1 and WKT-5102W1 packing stations, W450 x D386 x H75 mm, with a 3 kg load capacity. It mounts on the side of the upright, so a label printer or packing slips stay within reach and off the packing surface.",
+}
+
+
 def variant_copy(p, fam_variants):
     f = p["family_slug"]
     a = p.get("attributes") or {}
     dims = p.get("dimensions") or ""
-    if f in ("fc", "fd"):
+    if p["sku"] in PART_COPY:
+        paras = [PART_COPY[p["sku"]]]
+    elif f in ("fc", "fd"):
         lt, total = layer_text(a.get("Layer"))
         what = "shoe cabinet" if f == "fc" else "key-lock locker"
         paras = ["The %s is a Tanko %s with %s, %s, measuring %s. %s" % (
@@ -173,6 +182,8 @@ def variant_copy(p, fam_variants):
 
 
 def short_name(p):
+    if p["sku"] in PART_NAME:
+        return PART_NAME[p["sku"]]
     a = p.get("attributes") or {}
     f = p["family_slug"]
     if f in ("fc", "fd"):
@@ -328,7 +339,7 @@ def make_variant(p, fam_variants):
     s = re.sub(r'(<button type="button" class="btn add-to-basket-btn")[^>]*>',
                lambda m: m.group(1) + ' data-sku="%s" data-name="%s" data-image="%s" data-url="%s">' % (
                    esc(sku), esc(h1), esc(img or ""), SITE + "/" + rel), s)
-    sib = [v for v in fam_variants if v["sku"] != sku][:10]
+    sib = list({vpath(v): v for v in fam_variants if v["sku"] != sku and (sku != "EKC-P07" or (v.get("attributes") or {}).get("Layer C") == "Perforated Board")}.values())[:10]
     rel_html = ('<section class="related" style="margin-top:2.5rem;"><h2>Related variants in the %s range</h2><ul>%s</ul></section>' % (
         esc(fam), "".join('<li><a href="/%s">%s &middot; %s</a></li>' % (vpath(v), esc(v["sku"]), esc(v.get("dimensions") or short_name(v))) for v in sib)))
     s, ok = replace_block(s, r'<section class="related" style="margin-top:2.5rem;">\s*<h2>Related variants', "section", rel_html)
@@ -533,7 +544,7 @@ def main():
             open(os.path.join(DOCS, rel, "index.html"), "w", encoding="utf-8", newline="").write(s)
     ext = {}
     for p in new:
-        if p["family_slug"] not in new_fams:
+        if p["family_slug"] not in new_fams and p["sku"] not in PART_NAME:   # parts are listed in the table, not the picker
             ext.setdefault(fpath(p), []).append(p)
     for fam_rel, vs in ext.items():
         axis = ("Type", "Stand-alone") if "/san-" in fam_rel else None

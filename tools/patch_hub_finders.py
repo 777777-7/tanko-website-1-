@@ -67,7 +67,7 @@ def door_table(bm):
     for n in sorted(k for k in by if k):
         full = sorted(by[n]["full"], key=lambda p: (price(p) or 9e9))
         fd = sorted(by[n]["fd"], key=h)
-        prices = [x for x in (price(p) for p in full) if x]
+        prices = [x for x in (price(p) for p in full + fd) if x]
         cell_full = ", ".join('<a href="%s">%s</a> (%s)' % (vurl(p), esc(p["sku"]), esc((p.get("dimensions") or "").replace(" ", ""))) for p in full[:2]) or "&mdash;"
         cell_fd = ", ".join('<a href="%s">%s</a> (H%d)' % (vurl(p), esc(p["sku"]), h(p)) for p in fd[:2]) or "&mdash;"
         rows += "<tr><td><strong>%d</strong></td><td>%s</td><td>%s</td><td>%s</td></tr>" % (
@@ -93,8 +93,8 @@ for rel, bm, anchor in (("locker/index.html", False, r'<section class="section" 
                         ("loker-besi/index.html", True, r'<section class="section" style="padding-top:0;" id="fc-fd-susunan">')):
     p = os.path.join(D, rel)
     s = open(p, encoding="utf-8").read()
-    if "<!-- door-finder -->" in s:
-        continue
+    # rebuild the block when it exists, so the prices stay current
+    s = re.sub(r'<!-- door-finder --><section[\s\S]*?</section>', "", s)
     m = re.search(anchor, s)
     block = (LOCKER_BM if bm else LOCKER_EN) % door_table(bm)
     s = s[:m.start()] + block + s[m.start():]

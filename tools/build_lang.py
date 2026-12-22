@@ -40,6 +40,7 @@ LANGS = {
 SKIP = re.compile(
     r'^[\s\W\d]*$'                                   # punctuation / digits only
     r'|^[WDHL]\d+(?:[\sx×*][WDHL]?\d+)*\s*(?:mm|cm)?$'  # W1800xD750xH800mm
+    r'|^[WDHLØ]\s?\d[\d.~–-]*(?:\s?mm)?(?:\s?[x×*]\s?[WDHL]\s?\d[\d.~–-]*(?:\s?mm)?)*(?:\s?\(inner [^)]*\))?$'  # size range W1500xH786–1400mm
     r'|^\d+(\.\d+)?$'                                 # bare number
     r'|^RM\s?[\d,]'                                   # price
     r'|^[A-Z]{1,4}[\-A-Z0-9]*\d[\-A-Z0-9]*$'          # SKU

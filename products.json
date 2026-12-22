@@ -27101,6 +27101,33 @@
     "distinct_title": "Drawers"
   },
   {
+    "sku": "WPK-21",
+    "product_family": "Packing Station",
+    "family_slug": "wkt_5102",
+    "category": "Workbench",
+    "category_slug": "workbench",
+    "subcategory": "Packing Station",
+    "color": null,
+    "dimensions": "W450xD386xH75 mm",
+    "material": "Steel",
+    "load_capacity": "3kg",
+    "attributes": {
+      "Type": "Tray",
+      "Fits": "WKT-5102F1 / WKT-5102W1 packing station"
+    },
+    "image_paths": [
+      "asset3/WPK-21.jpg",
+      "asset3/WPK-21_2.jpg"
+    ],
+    "tanko_url": "https://www.tanko.com.tw/en/products-detail/wkt_5102/",
+    "evidence": {
+      "tanko": true,
+      "pdf": false,
+      "image": true
+    },
+    "product_type": "accessory"
+  },
+  {
     "sku": "EKK-1M",
     "product_family": "Packing Cart",
     "family_slug": "ekk-1m",
@@ -50309,6 +50336,33 @@
     },
     "distinct_title": "Layer A, B",
     "product_type": "mother_product"
+  },
+  {
+    "sku": "EKC-P07",
+    "product_family": "Tilt Out Bins Cart",
+    "family_slug": "ekc",
+    "category": "Tool Cabinet",
+    "category_slug": "tool-cabinet",
+    "subcategory": "Tilt Out Bins Cart",
+    "color": "Black",
+    "dimensions": "W632xD14xH455 mm",
+    "material": "Steel",
+    "load_capacity": null,
+    "attributes": {
+      "Type": "Perforated board",
+      "Fits": "EKC standard cart, layer C"
+    },
+    "image_paths": [
+      "asset3/EKC-P07.jpg",
+      "asset3/EKC-P07_2.jpg"
+    ],
+    "tanko_url": "https://www.tanko.com.tw/en/products-detail/ekc/",
+    "evidence": {
+      "tanko": true,
+      "pdf": false,
+      "image": true
+    },
+    "product_type": "accessory"
   },
   {
     "sku": "FCA-303",
