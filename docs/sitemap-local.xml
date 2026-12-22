@@ -72,7 +72,7 @@
   </url>
   <url>
     <loc>https://www.storagesystem.com.my/locations/</loc>
-    <lastmod>2026-09-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -180,4 +180,14 @@
       <image:title>Industrial Storage Solutions in Seri Kembangan &amp; Balakong</image:title>
     </image:image>
   </url>
-  </urlset>
+  <url>
+    <loc>https://www.storagesystem.com.my/locations/negeri-sembilan/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.storagesystem.com.my/feed-img/asset3__WA-57F.jpg</image:loc>
+      <image:title>Industrial Storage, Workbenches and Lockers in Negeri Sembilan</image:title>
+    </image:image>
+  </url>
+</urlset>
