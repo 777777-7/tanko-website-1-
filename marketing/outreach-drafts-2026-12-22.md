@@ -1,6 +1,6 @@
 # Client outreach drafts, 22 Dec 2026
 
-**Status: drafts. Nothing has been sent.** No named contact with a public email was found for these plants.
+**Status: drafts. Nothing has been sent.** Named contacts were researched on 22 Dec and are kept privately, not in this public repository.
 Get a name first (call the main line, or LinkedIn search "[company] facilities / project / purchasing Malaysia"),
 then send from sales@storagesystem.my. Follow the sending rules in `outreach-email-playbook.md`: no attachment, one follow-up after a week.
 Best sending days: Tue 5 to Thu 7 January 2027, after the holidays.
