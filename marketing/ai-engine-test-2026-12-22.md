@@ -27,7 +27,7 @@ Signed-out sessions, so this is what a stranger sees. AI answers change from one
 - No page text, title or heading was changed.
 
 ## Next (needs an OK or a sign-in)
-1. New pages (existing pages stay as they are) for the missing searches: factory lockers, workbench supplier, Negeri Sembilan.
+1. DONE 22 Dec: new pages for factory lockers, workbench suppliers and Negeri Sembilan are live. Next: request indexing in Search Console.
 2. Bing Webmaster Tools: sign in and submit the sitemap.
 3. NewPages: add locker and workbench products to the existing listing.
 4. Wrong directory entries: all.biz (old Kuala Lumpur address), contact.page ("packaging machinery").
