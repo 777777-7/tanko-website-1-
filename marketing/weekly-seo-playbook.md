@@ -125,3 +125,12 @@ top 10 is weak. That is the reason for one research-led page a week rather than 
 - Heavy-duty tool cabinet page +2 FAQs. New Chinese pages: /zh/locker/fc, fd, fe, fp.
 - Fixed: today's earlier zh rebuild had dropped the language menu from every zh page. **Always run tools/add_lang_picker.py after build_lang.py.**
 - Off-site: Brave brand query still all.biz #1, contact.page #2 (old KL address), our /about/ now #3 (was #7). No reply to the 5 Nov correction emails. Bing Webmaster is signed out.
+
+## 22 Dec 2026 (night): main pictures and product answers
+- **Main pictures:** ~1,250 variant pages opened on a measurement drawing, with the product photo as a thumbnail; range pages also used the drawing for og:image and schema. `tools/fix_main_images.py` puts the photo first everywhere (page, preload, og, schema, basket, sitemaps, feed). Run it after any product import, then rebuild zh.
+- Covers for FC, FD, white and gray lockers now follow Tanko's product list (FCB-306G, FDA-309G, FBA-204AW, FBB-306A), set through `defaultSku` in the chooser.
+- EKC-P07 and WPK-21: clean cover, in-use photo, size drawing, new descriptions.
+- FBB-306.webp had been an empty file since 29 Aug (broken picture on the live page); rebuilt.
+- **Answers:** 341 pages said "Contact us for exact dimensions" in the FAQ and schema although the size was on the page; now they state it. 24 pages have no size to state. New ranges got a price answer, one range answer and the matching guide (`tools/improve_variant_faqs.py`).
+- LinkedIn free plan: personalised invitations are capped per month; the 3 sent today used up December.
+- Check on 19 Jan: image clicks in GSC, Merchant Center image warnings.
