@@ -1087,3 +1087,6 @@ Mould racks for injection moulds and die sets: Tanko MB-2 (2-column) from RM9,47
 ```
 - **7 Nov checks (Chrome back):** all 4 bengkel cross-posts from 5 Nov confirmed (Iklan Bengkel, Jual.beli (admin-approved), Workshop Bengkel kereta, bengkel kereta satu malaysia). LinkedIn: no new replies. No replies yet from contact.page / D&B / all.biz. GSC 28d: 236 clicks / 11.1k impr / pos 20.7. Indexing requested: /workbench/, ESD storage guide, trolley comparison guide.
 - **8 Nov — DONE (Wei Ming approved "Yes, all of it"):** 中文 TKI-2 parts-cabinet post live on the Page with image; cross-posts confirmed in /notifications for all 4 groups (五金机械批发/零售, 五金交流区～品牌～发展～批发 Supplier Hardware, 马来西亚建筑五金门业广告群, Hardware Tools Global Sourcing and Supply). Publer scheduled: A Tue 10 Nov 09:00 LinkedIn personal (offer line added to meet the every-post rule), B Tue 10 Nov 10:00 GBP Learn more → /workbench/, C Thu 12 Nov 09:00 LinkedIn Page, D Thu 12 Nov 10:00 GBP Learn more → /rack/. Each showed "Successfully scheduled".
+
+## 22 Dec 2026 — drafts awaiting approval
+All texts, images and dates: marketing/drafts-2026-12-22.md (3 Facebook, 4 Publer, 3 LinkedIn replies, 3 invites, 3 reminder emails). Last posts before this: FB 8 Nov, Publer 12 Nov.
