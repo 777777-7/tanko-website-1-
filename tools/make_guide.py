@@ -76,7 +76,9 @@ def main_html(g):
                   g['body'].strip(), flags=re.S)
     tpl = io.open(TEMPLATE, encoding='utf-8').read()
     # reuse the template's compliance aside and author box verbatim
-    compliance = re.search(r'<aside class="article-compliance".*?</aside>', tpl, re.S).group(0)
+    # a page may set compliance='' to leave the note out: it cites the Factories and
+    # Machinery Act 1967, which was repealed on 1 June 2024
+    compliance = g['compliance'] if 'compliance' in g else re.search(r'<aside class="article-compliance".*?</aside>', tpl, re.S).group(0)
     author = re.search(r'<aside class="author-box">.*?</aside>', tpl, re.S).group(0)
     return '''<main id="main-content">
 <div class="container">
