@@ -1,23 +1,23 @@
 [
 [
 "Details &rarr;",
-1763
+1869
 ],
 [
 "Model No.",
-692
+691
 ],
 [
 "Dimensions",
-655
+653
 ],
 [
 "Material",
-525
+523
 ],
 [
 "Steel",
-451
+449
 ],
 [
 "Workbench-top",
@@ -25,7 +25,7 @@
 ],
 [
 "None",
-232
+256
 ],
 [
 "Home",
@@ -37,6 +37,26 @@
 ],
 [
 "Model",
+163
+],
+[
+"Add to Basket",
+159
+],
+[
+"Full Specs &amp; Details",
+159
+],
+[
+"Variant Comparison",
+159
+],
+[
+"Specification",
+158
+],
+[
+"Features",
 157
 ],
 [
@@ -44,28 +64,8 @@
 155
 ],
 [
-"Add to Basket",
-153
-],
-[
-"Full Specs &amp; Details",
-153
-],
-[
-"Variant Comparison",
-153
-],
-[
 "Manufactured in Taiwan by Tanko &middot; Malaysia stock &middot; nationwide delivery. Not all combinations are stocked — request a quote to confirm lead time.",
 152
-],
-[
-"Specification",
-152
-],
-[
-"Features",
-151
 ],
 [
 "Perforated board",
@@ -77,7 +77,7 @@
 ],
 [
 "Color",
-110
+109
 ],
 [
 "Perforated board+Shelf",
@@ -125,31 +125,31 @@
 ],
 [
 "Shelf",
-86
+85
 ],
 [
 "Wood top(W)",
 74
 ],
 [
-"Note",
+"Drawers",
 70
 ],
 [
-"Drawers",
-69
+"Note",
+70
 ],
 [
 "Qty",
 63
 ],
 [
-"Drawer",
+"Model&nbsp;No.",
 62
 ],
 [
-"Model&nbsp;No.",
-62
+"Drawer",
+61
 ],
 [
 "Step&nbsp;01",
@@ -177,7 +177,7 @@
 ],
 [
 "Accessories",
-57
+55
 ],
 [
 "304 stainless steel",
@@ -205,7 +205,7 @@
 ],
 [
 "With leveler screws",
-45
+46
 ],
 [
 "Tanko-top(TG)",
@@ -284,6 +284,10 @@
 37
 ],
 [
+"Desktop",
+37
+],
+[
 "Step&nbsp;04",
 36
 ],
@@ -305,10 +309,6 @@
 ],
 [
 "Dimensions (WxDxH)",
-35
-],
-[
-"Desktop",
 35
 ],
 [
@@ -348,10 +348,6 @@
 30
 ],
 [
-"Gray",
-30
-],
-[
 "Product Ranges in this Category",
 29
 ],
@@ -385,6 +381,10 @@
 ],
 [
 "Unit of measurement",
+28
+],
+[
+"Gray",
 28
 ],
 [
@@ -448,19 +448,15 @@
 24
 ],
 [
-"no top or legs",
+"Desktop top (G)",
 24
 ],
 [
-"desktop top fitted",
+"Cabinet legs (FCP-2)",
 24
 ],
 [
-"cabinet legs (FCP-2) fitted",
-24
-],
-[
-"desktop top and cabinet legs (FCP-2) fitted",
+"Desktop top + legs",
 24
 ],
 [
@@ -521,6 +517,10 @@
 ],
 [
 "4 configurations. Every variant below has its own detail page.",
+20
+],
+[
+"Colored label",
 20
 ],
 [
@@ -612,7 +612,7 @@
 18
 ],
 [
-"Colored label",
+"Power tower",
 18
 ],
 [
@@ -621,6 +621,10 @@
 ],
 [
 "10pcs",
+18
+],
+[
+"Linkable",
 18
 ],
 [
@@ -656,16 +660,12 @@
 17
 ],
 [
+"Drawer stop design",
+17
+],
+[
 "Workbench-Top",
 17
-],
-[
-"Linkable",
-17
-],
-[
-"Drawer stop design",
-16
 ],
 [
 "400kg load capacity",
@@ -704,10 +704,6 @@
 15
 ],
 [
-"45kg load capacity",
-15
-],
-[
 "Stainless steel top(S)",
 14
 ],
@@ -724,11 +720,11 @@
 14
 ],
 [
-"2000kg",
+"Transparent front window",
 14
 ],
 [
-"Power tower",
+"2000kg",
 14
 ],
 [
@@ -772,10 +768,6 @@
 13
 ],
 [
-"Transparent front window",
-13
-],
-[
 "Division boxes",
 13
 ],
@@ -789,6 +781,10 @@
 ],
 [
 "Wall cabinet",
+13
+],
+[
+"45kg load capacity",
 13
 ],
 [
@@ -969,10 +965,6 @@
 ],
 [
 "F",
-10
-],
-[
-"1 pc",
 10
 ],
 [
@@ -1392,51 +1384,51 @@
 8
 ],
 [
-"2 layers, 3 compartments (3 large)",
+"3 doors, 2 layers (3 large)",
 8
 ],
 [
-"2 layers, 6 compartments (6 small)",
+"6 doors, 2 layers (6 small)",
 8
 ],
 [
-"3 layers, 9 compartments (9 small)",
+"6 doors, 3 layers (3 large + 3 small)",
 8
 ],
 [
-"4 layers, 12 compartments (12 small)",
+"9 doors, 3 layers (9 small)",
 8
 ],
 [
-"3 layers, 6 compartments (3 large + 3 small)",
+"9 doors, 6 layers (9 large)",
 8
 ],
 [
-"5 layers, 15 compartments (15 small)",
+"12 doors, 4 layers (12 small)",
 8
 ],
 [
-"6 layers, 9 compartments (9 large)",
+"12 doors, 6 layers (6 large + 6 small)",
 8
 ],
 [
-"6 layers, 18 compartments (18 small)",
+"15 doors, 5 layers (15 small)",
 8
 ],
 [
-"6 layers, 12 compartments (6 large + 6 small)",
+"15 doors, 6 layers (3 large + 12 small)",
 8
 ],
 [
-"6 layers, 15 compartments (3 large + 12 small)",
+"18 doors, 6 layers (18 small)",
 8
 ],
 [
-"8 layers, 24 compartments (24 small)",
+"24 doors, 8 layers (24 small)",
 8
 ],
 [
-"9 layers, 27 compartments (27 small)",
+"27 doors, 9 layers (27 small)",
 8
 ],
 [
@@ -1517,6 +1509,10 @@
 ],
 [
 "With levelers screws",
+7
+],
+[
+"PU castors",
 7
 ],
 [
@@ -1652,11 +1648,7 @@
 6
 ],
 [
-"Request a Quote",
-6
-],
-[
-"WhatsApp us",
+"1 pc",
 6
 ],
 [
@@ -1812,10 +1804,6 @@
 6
 ],
 [
-"PU castors",
-6
-],
-[
 "PP (black, anti-static)",
 6
 ],
@@ -1913,10 +1901,6 @@
 ],
 [
 "Workbench",
-5
-],
-[
-"Quantity",
 5
 ],
 [
@@ -2165,6 +2149,10 @@
 ],
 [
 "Power Tower Universal socket 110V~220V Air coupling (1 hole) Power plugs not included.",
+4
+],
+[
+"Dimensions：W746xD646xH250mm Included per side：Universal socket 110V~220V x 2 sets, air coupling (1 hole) x 1 set Power plugs not included",
 4
 ],
 [
@@ -2504,6 +2492,10 @@
 4
 ],
 [
+"Key lock",
+4
+],
+[
 "Closet rod x1 /unit,",
 4
 ],
@@ -2724,11 +2716,31 @@
 3
 ],
 [
+"Tabletop cutter",
+3
+],
+[
+"Tray",
+3
+],
+[
 "loading：20kg",
 3
 ],
 [
 "WP53118 001",
+3
+],
+[
+"Quantity",
+3
+],
+[
+"Desktop storage",
+3
+],
+[
+"Hook",
 3
 ],
 [
@@ -2793,6 +2805,30 @@
 ],
 [
 "Cabinet (slide system)",
+3
+],
+[
+"TK-8711 / TK-8712 / TK-8713",
+3
+],
+[
+"ABS division boxes for a 50 mm first drawer TK-8711：W74xD74xH26 mm TK-8712：W148xD74xH26 mm TK-8713：W148xD148xH26 mm Black (PP / anti-static) is optional",
+3
+],
+[
+"TK-8721 / TK-8722 / TK-8723",
+3
+],
+[
+"ABS division boxes for a 75 mm first drawer TK-8721：W74xD74xH45 mm TK-8722：W148xD74xH45 mm TK-8723：W148xD148xH45 mm Black (PP / anti-static) is optional",
+3
+],
+[
+"TK-8731 / TK-8732 / TK-8733",
+3
+],
+[
+"ABS division boxes for a 100 mm first drawer TK-8731：W74xD74xH70 mm TK-8732：W148xD74xH70 mm TK-8733：W148xD148xH70 mm Black (PP / anti-static) is optional",
 3
 ],
 [
@@ -3233,10 +3269,6 @@
 ],
 [
 "Phone Lockers for Factories, Cleanrooms &amp; Exam Halls in Malaysia",
-3
-],
-[
-"Storage unit",
 3
 ],
 [
@@ -3792,14 +3824,6 @@
 2
 ],
 [
-"Tabletop cutter",
-2
-],
-[
-"Tray",
-2
-],
-[
 "W",
 2
 ],
@@ -3873,6 +3897,14 @@
 ],
 [
 "WP53100 180",
+2
+],
+[
+"WP-9031 (Black)",
+2
+],
+[
+"Applicable packaging specification",
 2
 ],
 [
@@ -4392,6 +4424,10 @@
 2
 ],
 [
+"Outer dimensions：W160xD450xH117mm Inner dimensions：W120xD385xH98mm Material：PP, PS Items included：Colored label, divider Loading：10kg per drawer",
+2
+],
+[
 "Team Bin",
 2
 ],
@@ -4605,6 +4641,10 @@
 ],
 [
 "CEA drawer x 48 pcs",
+2
+],
+[
+"CEH Drawer",
 2
 ],
 [
@@ -4824,10 +4864,6 @@
 2
 ],
 [
-"Desktop storage",
-2
-],
-[
 "Floor-standing",
 2
 ],
@@ -4860,7 +4896,27 @@
 2
 ],
 [
-"Layer",
+"Door",
+2
+],
+[
+"Magnetic door catch",
+2
+],
+[
+"90° hold open",
+2
+],
+[
+"Cabinet Legs",
+2
+],
+[
+"Doors / layout",
+2
+],
+[
+"Top / legs",
 2
 ],
 [
@@ -4884,6 +4940,10 @@
 2
 ],
 [
+"Storage unit",
+2
+],
+[
 "Lock",
 2
 ],
@@ -4893,10 +4953,6 @@
 ],
 [
 "Steel Desktop ： Rubber wood",
-2
-],
-[
-"Key lock",
 2
 ],
 [
@@ -8260,11 +8316,23 @@
 1
 ],
 [
-"All 2 Monitor Stand models",
+"Optimum viewing angle",
 1
 ],
 [
-"WP-9031 (Black)",
+"Document holder",
+1
+],
+[
+"Anti-slip design",
+1
+],
+[
+"Dimensions：W600xD240xH80mm Material：Steel Color：White / Black Document holder：W210xD74xH150 mm Tray：W240xD80xH25 mm Hook：W170xD22xH32 mm",
+1
+],
+[
+"All 2 Monitor Stand models",
 1
 ],
 [
@@ -8357,6 +8425,22 @@
 ],
 [
 "Typical uses: e-commerce packing lines, warehouses and dispatch counters.",
+1
+],
+[
+"Packing station",
+1
+],
+[
+"Dimensions：W1200xD270xH215mm Material：Steel",
+1
+],
+[
+"Dimensions：W1500xD270xH215mm Material：Steel",
+1
+],
+[
+"A：WPK-14▸900mm WPK-15▸1200mm B：6mm",
 1
 ],
 [
@@ -9216,6 +9300,14 @@
 1
 ],
 [
+"EKC-P02 / EKC-P07",
+1
+],
+[
+"Shelf EKC-P02：W630xD230xH40mm, steel, 50kg load capacity Perforated board EKC-P07：W632xD14xH455mm, steel",
+1
+],
+[
 "Layer A, B",
 1
 ],
@@ -9253,10 +9345,6 @@
 ],
 [
 "Dimensions：W1300xD700xH1800 mm Material：Steel Roll holder loading：20kg",
-1
-],
-[
-"Applicable packaging specification",
 1
 ],
 [
@@ -11476,6 +11564,14 @@
 1
 ],
 [
+"RPB-92 / RPB-91",
+1
+],
+[
+"Pull-out shelf RPB-92：W733xD444mm, steel, 45kg load capacity Drawer set RPB-91：W865xD425xH312mm, steel, 45kg load capacity",
+1
+],
+[
 "Professional Workstation RA-9091 Malaysia — from RM1,530 | Primaxs",
 1
 ],
@@ -12776,10 +12872,6 @@
 1
 ],
 [
-"CEH Drawer",
-1
-],
-[
 "CEH Drawer Front window ▸ PS ABS drawers are suitable for oily items.",
 1
 ],
@@ -12937,6 +13029,10 @@
 ],
 [
 "Step 3",
+1
+],
+[
+"Outer dimensions：W168xD415xH115mm Inner dimensions：W146xD374xH95mm Material：Drawer ▸ ABS, front window ▸ PS Items included：Colored label, divider Loading：10 kg",
 1
 ],
 [
@@ -13581,6 +13677,14 @@
 ],
 [
 "Choosing between DD-31 and DD-32 is simply a question of how much boxed storage is needed beneath the closet rod. Both versions share the same overall footprint, so the choice does not affect the floor space required.",
+1
+],
+[
+"DD-31 / DD-32 shelf",
+1
+],
+[
+"Dimensions：W1000xD448xH216 mm Loading：50kg load capacity",
 1
 ],
 [
@@ -15000,6 +15104,106 @@
 1
 ],
 [
+"Tip-over restraint",
+1
+],
+[
+"FCA-303 / FCA-303G",
+1
+],
+[
+"Dimensions：W890xD350xH412mm — FCA-303 W890xD350xH430mm with desktop top — FCA-303G Material：Steel",
+1
+],
+[
+"FCB-306 / FCB-306G",
+1
+],
+[
+"Dimensions：W890xD350xH412mm — FCB-306 W890xD350xH430mm with desktop top — FCB-306G Material：Steel",
+1
+],
+[
+"FCB-309 / FCB-309G",
+1
+],
+[
+"Dimensions：W890xD350xH572mm — FCB-309 W890xD350xH590mm with desktop top — FCB-309G Material：Steel",
+1
+],
+[
+"FCC-30303 / FCC-30303G",
+1
+],
+[
+"Dimensions：W890xD350xH572mm — FCC-30303 W890xD350xH590mm with desktop top — FCC-30303G Material：Steel",
+1
+],
+[
+"FCA-309 / FCA-309G",
+1
+],
+[
+"Dimensions：W890xD350xH1052mm — FCA-309 W890xD350xH1070mm with desktop top — FCA-309G Material：Steel",
+1
+],
+[
+"FCB-318 / FCB-318G",
+1
+],
+[
+"Dimensions：W890xD350xH1052mm — FCB-318 W890xD350xH1070mm with desktop top — FCB-318G Material：Steel",
+1
+],
+[
+"FCC-30606 / FCC-30606G",
+1
+],
+[
+"Dimensions：W890xD350xH1052mm — FCC-30606 W890xD350xH1070mm with desktop top — FCC-30606G Material：Steel",
+1
+],
+[
+"FCC-30312 / FCC-30312G",
+1
+],
+[
+"Dimensions：W890xD350xH1052mm — FCC-30312 W890xD350xH1070mm with desktop top — FCC-30312G Material：Steel",
+1
+],
+[
+"FCD-30606 / FCD-30606G",
+1
+],
+[
+"Dimensions：W890xD350xH812mm — FCD-30606 W890xD350xH830mm with desktop top — FCD-30606G Material：Steel",
+1
+],
+[
+"FCD-30609 / FCD-30609G",
+1
+],
+[
+"Dimensions：W890xD350xH972mm — FCD-30609 W890xD350xH990mm with desktop top — FCD-30609G Material：Steel",
+1
+],
+[
+"FCD-30618 / FCD-30618G",
+1
+],
+[
+"Dimensions：W890xD350xH1452mm — FCD-30618 W890xD350xH1470mm with desktop top — FCD-30618G Material：Steel",
+1
+],
+[
+"FCD-30918 / FCD-30918G",
+1
+],
+[
+"Dimensions：W890xD350xH1612mm — FCD-30918 W890xD350xH1630mm with desktop top — FCD-30918G Material：Steel",
+1
+],
+[
 "All 48 Shoe Cabinet models",
 1
 ],
@@ -15020,22 +15224,6 @@
 1
 ],
 [
-"FCB-309 + FCP-2",
-1
-],
-[
-"FCB-309G + FCP-2",
-1
-],
-[
-"FCD-30606 + FCP-2",
-1
-],
-[
-"FCD-30606G + FCP-2",
-1
-],
-[
 "FCC-30303 + FCP-2",
 1
 ],
@@ -15044,11 +15232,11 @@
 1
 ],
 [
-"FCD-30609 + FCP-2",
+"FCB-309 + FCP-2",
 1
 ],
 [
-"FCD-30609G + FCP-2",
+"FCB-309G + FCP-2",
 1
 ],
 [
@@ -15060,11 +15248,11 @@
 1
 ],
 [
-"FCB-318 + FCP-2",
+"FCD-30606 + FCP-2",
 1
 ],
 [
-"FCB-318G + FCP-2",
+"FCD-30606G + FCP-2",
 1
 ],
 [
@@ -15076,11 +15264,27 @@
 1
 ],
 [
+"FCD-30609 + FCP-2",
+1
+],
+[
+"FCD-30609G + FCP-2",
+1
+],
+[
 "FCC-30312 + FCP-2",
 1
 ],
 [
 "FCC-30312G + FCP-2",
+1
+],
+[
+"FCB-318 + FCP-2",
+1
+],
+[
+"FCB-318G + FCP-2",
 1
 ],
 [
@@ -15140,6 +15344,102 @@
 1
 ],
 [
+"FDA-303 / FDA-303G",
+1
+],
+[
+"Dimensions：W890xD350xH412mm — FDA-303 W890xD350xH430mm with desktop top — FDA-303G Material：Steel",
+1
+],
+[
+"FDB-306 / FDB-306G",
+1
+],
+[
+"Dimensions：W890xD350xH412mm — FDB-306 W890xD350xH430mm with desktop top — FDB-306G Material：Steel",
+1
+],
+[
+"FDB-309 / FDB-309G",
+1
+],
+[
+"Dimensions：W890xD350xH572mm — FDB-309 W890xD350xH590mm with desktop top — FDB-309G Material：Steel",
+1
+],
+[
+"FDC-30303 / FDC-30303G",
+1
+],
+[
+"Dimensions：W890xD350xH572mm — FDC-30303 W890xD350xH590mm with desktop top — FDC-30303G Material：Steel",
+1
+],
+[
+"FDA-309 / FDA-309G",
+1
+],
+[
+"Dimensions：W890xD350xH1052mm — FDA-309 W890xD350xH1070mm with desktop top — FDA-309G Material：Steel",
+1
+],
+[
+"FDB-318 / FDB-318G",
+1
+],
+[
+"Dimensions：W890xD350xH1052mm — FDB-318 W890xD350xH1070mm with desktop top — FDB-318G Material：Steel",
+1
+],
+[
+"FDC-30606 / FDC-30606G",
+1
+],
+[
+"Dimensions：W890xD350xH1052mm — FDC-30606 W890xD350xH1070mm with desktop top — FDC-30606G Material：Steel",
+1
+],
+[
+"FDC-30312 / FDC-30312G",
+1
+],
+[
+"Dimensions：W890xD350xH1052mm — FDC-30312 W890xD350xH1070mm with desktop top — FDC-30312G Material：Steel",
+1
+],
+[
+"FDD-30606 / FDD-30606G",
+1
+],
+[
+"Dimensions：W890xD350xH812mm — FDD-30606 W890xD350xH830mm with desktop top — FDD-30606G Material：Steel",
+1
+],
+[
+"FDD-30609 / FDD-30609G",
+1
+],
+[
+"Dimensions：W890xD350xH972mm — FDD-30609 W890xD350xH990mm with desktop top — FDD-30609G Material：Steel",
+1
+],
+[
+"FDD-30618 / FDD-30618G",
+1
+],
+[
+"Dimensions：W890xD350xH1452mm — FDD-30618 W890xD350xH1470mm with desktop top — FDD-30618G Material：Steel",
+1
+],
+[
+"FDD-30918 / FDD-30918G",
+1
+],
+[
+"Dimensions：W890xD350xH1612mm — FDD-30918 W890xD350xH1630mm with desktop top — FDD-30918G Material：Steel",
+1
+],
+[
 "All 48 Locker (Key Lock) models",
 1
 ],
@@ -15160,14 +15460,6 @@
 1
 ],
 [
-"FDB-309 + FCP-2",
-1
-],
-[
-"FDB-309G + FCP-2",
-1
-],
-[
 "FDC-30303 + FCP-2",
 1
 ],
@@ -15176,19 +15468,11 @@
 1
 ],
 [
-"FDD-30606 + FCP-2",
+"FDB-309 + FCP-2",
 1
 ],
 [
-"FDD-30606G + FCP-2",
-1
-],
-[
-"FDD-30609 + FCP-2",
-1
-],
-[
-"FDD-30609G + FCP-2",
+"FDB-309G + FCP-2",
 1
 ],
 [
@@ -15200,11 +15484,11 @@
 1
 ],
 [
-"FDB-318 + FCP-2",
+"FDD-30606 + FCP-2",
 1
 ],
 [
-"FDB-318G + FCP-2",
+"FDD-30606G + FCP-2",
 1
 ],
 [
@@ -15216,11 +15500,27 @@
 1
 ],
 [
+"FDD-30609 + FCP-2",
+1
+],
+[
+"FDD-30609G + FCP-2",
+1
+],
+[
 "FDC-30312 + FCP-2",
 1
 ],
 [
 "FDC-30312G + FCP-2",
+1
+],
+[
+"FDB-318 + FCP-2",
+1
+],
+[
+"FDB-318G + FCP-2",
 1
 ],
 [
@@ -15280,6 +15580,30 @@
 1
 ],
 [
+"Hanging design",
+1
+],
+[
+"Dimensions：W550xD241xH500mm Material：Steel Items Included：Drawer x 20 pcs, 2 keys per drawer",
+1
+],
+[
+"Dimensions：W550xD241xH570mm Material：Steel Loading：2&quot; PU castors, 200kg load capacity Items Included：Drawer x 20 pcs, 2 keys per drawer",
+1
+],
+[
+"Dimensions：W800xD241xH500mm Material：Steel Items Included：Drawer x 30 pcs, 2 keys per drawer",
+1
+],
+[
+"Dimensions：W800xD241xH570mm Material：Steel Loading：2&quot; PU castors, 200kg load capacity Items Included：Drawer x 30 pcs, 2 keys per drawer",
+1
+],
+[
+"Outer Dimensions：W122xD240xH73mm Inner Dimensions：W107xD194xH66mm Material：Drawer ▸ ABS Front window ▸ PS Items Included：Colored label Loading：10 kg",
+1
+],
+[
 "All 4 Cell Phone Locker with Drawers models",
 1
 ],
@@ -15321,6 +15645,18 @@
 ],
 [
 "Typical uses: locker rooms, gowning areas, gyms and staff rest areas.",
+1
+],
+[
+"In a changing room",
+1
+],
+[
+"Dimensions：W1000xD380xH430mm Material：Steel Loading：300kg",
+1
+],
+[
+"Dimensions：W1500xD380xH430mm Material：Steel Loading：300kg",
 1
 ],
 [

@@ -111,6 +111,8 @@ top 10 is weak. That is the reason for one research-led page a week rather than 
 - Compared all 154 ranges on tanko.com.tw with our site: no model missing. Added parts EKC-P07 and WPK-21.
 - 74 list items priced (RM = whole USD rounded up x 12.05): FC, FD, FE, FP lockers, FBA/FBB key-lock lockers, ME racks, EKK-1M, WKT-5102, TE-211 (per 5 pcs). Data: site/_price_20261218.json, tool: tools/apply_price_list.py.
 - Sizes corrected from Tanko's own tables on 1,100+ variants (tools/dims_from_tanko.py, tools/apply_dims.py, tools/fill_range_sizes.py).
+- FC, FD, FE, FP, WP-9031 and WPK-1 now have the option chooser, Features and Specification tabs with Tanko size drawings (tools/add_range_tabs.py); accessory sizes added on 13 more ranges (tools/add_accessory_specs.py). All 489 size strings on tanko.com.tw now appear on our range pages.
+- Chrome recount of tanko.com.tw: 154 English product pages, all covered. WAS-64 (1,800 mm bench) is only on the Chinese site, not added.
 - HEUER vises (WP-53) now say made in Germany and show jaw specs. Site search now includes every model. All 114 Chinese pages rebuilt.
 - Still price on request: every "+ FCP-2" legs version (FCP-2 is in no price list), EKC shelf / perforated board carts, WP-51 and WP-53 vises.
 - Not changed: price figures in the /locker/, /locker/locker-gray/ and /locker/locker-white/ titles (now higher than the real starting price).

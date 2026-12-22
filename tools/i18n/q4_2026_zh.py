@@ -23,6 +23,18 @@ Q4 = {
 "Tilt-Out Bin Cart EKC": "斜口料盒推车 EKC",
 "Perforated board (part, sold separately)": "洞洞板（配件，另购）",
 "Tray (part, sold separately)": "托盘（配件，另购）",
+# ---- accessory specs (tools/add_accessory_specs.py) ----
+'ABS division boxes for a 50 mm first drawer TK-8711：W74xD74xH26 mm TK-8712：W148xD74xH26 mm TK-8713：W148xD148xH26 mm Black (PP / anti-static) is optional': '第一层抽屉高 50 mm 用 ABS 分隔盒 TK-8711：W74xD74xH26 mm TK-8712：W148xD74xH26 mm TK-8713：W148xD148xH26 mm 可选黑色（PP／防静电）',
+'ABS division boxes for a 75 mm first drawer TK-8721：W74xD74xH45 mm TK-8722：W148xD74xH45 mm TK-8723：W148xD148xH45 mm Black (PP / anti-static) is optional': '第一层抽屉高 75 mm 用 ABS 分隔盒 TK-8721：W74xD74xH45 mm TK-8722：W148xD74xH45 mm TK-8723：W148xD148xH45 mm 可选黑色（PP／防静电）',
+'ABS division boxes for a 100 mm first drawer TK-8731：W74xD74xH70 mm TK-8732：W148xD74xH70 mm TK-8733：W148xD148xH70 mm Black (PP / anti-static) is optional': '第一层抽屉高 100 mm 用 ABS 分隔盒 TK-8731：W74xD74xH70 mm TK-8732：W148xD74xH70 mm TK-8733：W148xD148xH70 mm 可选黑色（PP／防静电）',
+'Pull-out shelf RPB-92：W733xD444mm, steel, 45kg load capacity Drawer set RPB-91：W865xD425xH312mm, steel, 45kg load capacity': '抽拉层板 RPB-92：W733xD444mm，钢制，承重 45kg 抽屉组 RPB-91：W865xD425xH312mm，钢制，承重 45kg',
+'Shelf EKC-P02：W630xD230xH40mm, steel, 50kg load capacity Perforated board EKC-P07：W632xD14xH455mm, steel': '层板 EKC-P02：W630xD230xH40mm，钢制，承重 50kg 洞洞板 EKC-P07：W632xD14xH455mm，钢制',
+'Dimensions：W746xD646xH250mm Included per side：Universal socket 110V~220V x 2 sets, air coupling (1 hole) x 1 set Power plugs not included': '尺寸：W746xD646xH250mm 每侧内含：110V~220V 万用插座 x 2 组，气动接头（单孔）x 1 组 不含插头',
+'Power tower': '电源塔',
+'Outer dimensions：W168xD415xH115mm Inner dimensions：W146xD374xH95mm Material：Drawer ▸ ABS, front window ▸ PS Items included：Colored label, divider Loading：10 kg': '外部尺寸：W168xD415xH115mm 内部尺寸：W146xD374xH95mm 材质：抽屉 ▸ ABS，前窗 ▸ PS 内含：彩色标签、隔板 承重：10 kg',
+'Outer dimensions：W160xD450xH117mm Inner dimensions：W120xD385xH98mm Material：PP, PS Items included：Colored label, divider Loading：10kg per drawer': '外部尺寸：W160xD450xH117mm 内部尺寸：W120xD385xH98mm 材质：PP、PS 内含：彩色标签、隔板 承重：每屉 10kg',
+'Dimensions：W1000xD448xH216 mm Loading：50kg load capacity': '尺寸：W1000xD448xH216 mm 承重：50kg',
+'DD-31 / DD-32 shelf': 'DD-31 / DD-32 层板',
 # ---- locker hub ----
 "Key-Lock Locker (FD)": "钥匙锁置物柜（FD）", "KEY-LOCK LOCKER (FD)": "钥匙锁置物柜（FD）",
 "Shoe Cabinet (FC)": "钢制鞋柜（FC）", "SHOE CABINET (FC)": "钢制鞋柜（FC）",
