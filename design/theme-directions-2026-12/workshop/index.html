@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Workshop direction (draft, not published)</title>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;800&family=Sofia+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#10398c;--ink:#10151d;--floor:#b9bec4;--yel:#f3b70a;--d:"Sofia Sans Extra Condensed","Arial Narrow",sans-serif;--b:"Sofia Sans",system-ui,sans-serif;--k:calc(100vw/1440)}
+*{box-sizing:border-box;margin:0;padding:0}body{font:400 18px/1.5 var(--b);color:var(--ink);background:var(--floor)}a{color:inherit;text-decoration:none}img{display:block}
+::selection{background:var(--yel);color:var(--ink)}:focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 3px #fff}
+.hd{display:flex;align-items:center;gap:36px;height:76px;padding:0 48px;background:#fff;font-weight:600;position:sticky;top:0;z-index:20}
+.hd img{height:48px}.hd nav{display:flex;gap:30px;flex:1}.wa{background:var(--yel);padding:13px 22px;border-radius:3px;font-weight:700}.wa:hover{background:#ffcb2e}
+/* the room */
+.room{position:relative;height:calc(780*var(--k));background:#10398c url(room-blue.webp) center top/100% auto no-repeat}
+.room h1{position:absolute;inset:0 0 auto 0;height:calc(604*var(--k));padding:calc(34*var(--k)) 0 0 calc(48*var(--k));white-space:nowrap;font:800 calc(124*var(--k))/.87 var(--d);letter-spacing:-.012em;color:transparent;background:url(room-white.webp) center top/100% auto no-repeat;-webkit-background-clip:text;background-clip:text}
+.room .in{position:absolute;left:calc(690*var(--k));top:calc(276*var(--k));width:calc(640*var(--k));color:#fff;font-size:calc(19*var(--k));line-height:1.45;font-weight:500;text-shadow:0 1px 10px rgba(6,20,60,.45)}
+.pr{position:absolute;display:block;transition:transform .45s cubic-bezier(.16,1,.3,1)}
+.pr img{height:100%;width:auto;filter:saturate(1.04) contrast(1.03) brightness(.97)}
+.pr:before{content:"";position:absolute;left:4%;right:4%;bottom:-1.5%;height:9%;background:radial-gradient(closest-side,rgba(5,10,22,.62),rgba(5,10,22,0));z-index:-1}
+.pr .rf{position:absolute;left:0;top:97%;transform:scaleY(-1);opacity:.17;filter:blur(3px);-webkit-mask:linear-gradient(transparent 62%,#000);mask:linear-gradient(transparent 62%,#000)}
+.pr:hover{transform:translateY(calc(-10*var(--k)))}
+.lb{position:absolute;top:calc(704*var(--k));font:800 calc(33*var(--k))/1 var(--d);transform:translateX(-50%);white-space:nowrap;color:#0d1219}
+.lb:after{content:"";display:block;height:calc(5*var(--k));background:var(--yel);transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.16,1,.3,1);margin-top:4px}.lb.on:after{transform:scaleX(1)}
+.room:after{content:"";position:absolute;left:0;right:0;bottom:0;height:calc(90*var(--k));background:linear-gradient(transparent,#a3abbe)}.lb{z-index:40}
+/* floor plan of ranges */
+.floor{background:linear-gradient(#a3abbe,#c9cdd2 340px);padding:84px 48px 96px}
+h2{font:800 84px/.9 var(--d);letter-spacing:-.01em;max-width:640px;text-wrap:balance}
+.plan{margin-top:-118px;display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:10px;background:var(--yel);border:10px solid var(--yel);clip-path:polygon(0 160px,calc(50% - 5px) 160px,calc(50% - 5px) 0,100% 0,100% 100%,0 100%)}
+.plan a{position:relative;background:#c9cdd2;padding:20px 22px;overflow:hidden;transition:background .3s}.plan a:hover{background:#dfe2e6}
+.plan b{font:800 40px/.92 var(--d);display:block;position:relative;z-index:2}.plan span{display:block;font-size:16px;line-height:1.35;margin-top:6px;max-width:210px;position:relative;z-index:2;color:#2b323c}
+.plan img{position:absolute;right:20px;bottom:16px;transition:transform .5s cubic-bezier(.16,1,.3,1);filter:drop-shadow(13px 7px 8px rgba(15,22,34,.34))}.plan a:hover img{transform:translateY(-8px) scale(1.02)}
+.plan .m{mix-blend-mode:multiply;filter:none}
+.photo{background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:40px;padding:44px 48px}.photo p{font:800 64px/.92 var(--d)}.photo .wa{color:var(--ink);font-size:20px;padding:18px 28px;white-space:nowrap}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header class="hd"><img src="../../../docs/assets/primaxs-logo-header.png" alt="Primaxs Marketing"><nav><a href="#">Products</a><a href="#">Guides</a><a href="#">Industries</a><a href="#">Download</a><a href="#">About Us</a><a href="#">Contact Us</a></nav><a class="wa" href="#">WhatsApp us</a></header>
+<section class="room"><h1>The Tanko catalogue,<br>distributed in Malaysia since 2006.</h1><p class="in">Authorised dealer for Tanko Enterprise Co., Ltd. — the Taiwan industrial-storage manufacturer since 1975. Stocked in Selangor, quoted in Ringgit, warranty administered locally.</p><div id="stand"></div></section>
+<section class="floor"><h2>Eleven core Tanko ranges, from workbench to CNC storage.</h2><div class="plan" id="plan"></div></section>
+<section class="photo"><p>Have a photo of what you need? WhatsApp it to us.</p><a class="wa" href="#">WhatsApp us</a></section>
+<script>
+const A='../../../docs/assets/range/',PPM=1440/10.8,CZ=13.4,CY=1.9,Q=.86,B=.775*780;
+// name, file, png aspect, picture height in metres, x centre, front z
+const S=[['Racks','rack',1000/780,2.16*Q,-3.43,1.35],['CNC Tool Storage','cnc-tool',552/1000,1.9*Q,-1.54,1.25],['Workbenches','workbench',1000/813,1.56*Q,.04,1.9],['Tool Cabinets','tool-cabinet',844/1000,1.1*Q,1.56,1.45],['Lockers','locker',836/1000,1.18*Q,2.68,1.2],['Hanger Racks','hanger-rack',906/1000,1.68*Q,4.01,1.2]];
+const st=document.getElementById('stand');
+S.forEach(([n,f,ar,h,x,z])=>{const s=CZ/(CZ-z),k=PPM*s,ht=h*k,w=ht*ar,X=720+x*k,Y=B-(CY+(0-CY)*s)*PPM;const u=v=>`calc(${v.toFixed(1)}*var(--k))`;
+ const a=document.createElement('a');a.className='pr';a.href='#';a.setAttribute('aria-label',n);a.style.cssText=`left:${u(X-w/2)};top:${u(Y-ht)};height:${u(ht)};width:${u(w)};z-index:${Math.round(z*10)}`;a.innerHTML=`<img src="${A+f}.webp" alt=""><img class="rf" src="${A+f}.webp" alt="">`;
+ const l=document.createElement('a');l.className='lb';l.href='#';l.textContent=n;l.style.left=u(X);[a,l].forEach(e=>{e.onmouseenter=()=>l.classList.add('on');e.onmouseleave=()=>l.classList.remove('on')});st.append(a,l)});
+const R=[['Workbenches','Heavy-duty industrial workbenches, all sizes','workbench','7/13','1/4',330],['Modular Workstations','Configurable production & assembly workstations','workstation','1/7','2/5',310],['Tool Cabinets','Standard, heavy-duty, trolleys & tilt-out carts','tool-cabinet','7/10','4/6',188],['CNC Tool Storage','CNC tool cabinets & trolleys — BT, HSK, ISO','cnc-tool','10/13','4/7',330],['Racks','Mould racks & pull-out storage racks','rack','1/5','5/7',200],['Lockers','Personal & departmental steel storage lockers','locker','5/7','5/7',160],['Parts Cabinets','Parts cabinets, bins & team cases','parts-cabinet','7/10','6/8',200],['Hanger Racks','Mobile & fixed hanger racks and display stands','hanger-rack','10/13','7/10',300],['Documents Cabinets','A4 document cabinets & document trays','documents-cabinet','1/4','7/10',300,1],['Perforated Boards','Pegboards, hooks & hangers','perforated-board','4/7','7/10',250,1],['Household Items','Chest of drawers & home storage','household-items','7/10','8/10',190,1]];
+document.getElementById('plan').innerHTML=R.map(([n,d,f,c,r,h,m])=>`<a href="#" style="grid-column:${c};grid-row:${r}"><b>${n}</b><span>${d}</span><img class="${m?'m':''}" style="height:${h}px" src="${A+f}.webp" alt=""></a>`).join('');
+</script></body></html>
