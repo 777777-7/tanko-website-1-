@@ -935,4 +935,53 @@ main:has(.product, .variant) { background: linear-gradient(var(--bg), var(--bg))
 main > .container:has(> .range-head) + section:has(.tiles) { position: relative; z-index: 1; margin-top: -120px !important; padding-top: 0 !important; }
 .guide-card strong, .guide-card-h { font: 800 1.625rem/1 var(--d); letter-spacing: -.008em; }
 .variant-thumbs, .product-thumbs { padding: 0 18px 18px; } .product-thumbs button, .variant-thumbs a { border-radius: 3px; background: #fff; border-color: var(--line); }
+
+/* ---- section pages: guides, about, contact, industries, locations, download, enquiry ---- */
+main:not(:has(.sales-auth, .sales-toolbar)) > .container:has(> .page-head:not([style])) { max-width: none; padding: 0 max(var(--gutter), calc((100vw - var(--max)) / 2)) 150px; background: linear-gradient(to top, var(--bg), rgba(233, 235, 238, 0) 70px), var(--blue) url(/assets/theme/wall.webp) center bottom / cover no-repeat; }
+main:not(:has(.sales-auth, .sales-toolbar)) > .container:has(> .page-head:not([style])) :is(.crumbs, .crumbs a:hover, h1, .h-sub, .page-lede) { color: #fff; }
+main:not(:has(.sales-auth, .sales-toolbar)) .page-head:not([style]) { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 24px; padding: 26px 0 40px; }
+.page-head:not([style]) > * { grid-column: 6 / -1; margin: 0; }
+.page-head:not([style]) h1 { grid-column: 1 / -1; max-width: 20ch; font-size: clamp(3.25rem, 1rem + 6.6vw, 7.25rem); line-height: .86; letter-spacing: -.014em !important; text-wrap: balance; }
+.page-head:not([style]) h1 .h-sub { margin-top: 12px; font: 800 clamp(1.5rem, 1.1rem + 1.2vw, 2.25rem)/1 var(--d); }
+.page-head:not([style]) .page-lede { font-weight: 600; font-size: clamp(1.0625rem, 1rem + .3vw, 1.1875rem); }
+main:not(:has(.sales-auth, .sales-toolbar)) .page-head:not([style]) .page-lede { text-shadow: 0 0 14px rgba(6, 26, 84, .55); }
+main > .container:has(> .page-head:not([style])) + .section:has(> .container > :is(.guide-grid, .contact-grid, .dl-grid, .enq-wrap):first-child) { position: relative; z-index: 1; margin-top: -120px; padding-top: 0; }
+:is(.guide-grid, .contact-grid, .dl-grid) { display: flex; flex-wrap: wrap; align-items: stretch !important; align-content: stretch; gap: var(--tape); padding: 0 !important; background: var(--yel); border: var(--tape) solid var(--yel) !important; }
+:is(.guide-grid, .contact-grid) > * { flex: 1 1 calc(25% - 10px); height: auto; align-self: stretch; min-width: 240px; margin: 0; border-radius: 0; background: var(--floor); transition: background-color .3s; }
+.dl-grid > * { flex: 1 1 calc(50% - 10px); min-width: 280px; margin: 0; border-radius: 0; background: var(--floor); }
+.guide-grid > *:hover { background: var(--floor-2); }
+.guide-grid > li > .guide-card, .guide-grid > li.guide-card > a:only-child { background: none; }
+.contact-card .ck { font: 800 1.625rem/1 var(--d); color: var(--ink); } .dl-name { font: 800 2rem/1 var(--d); }
+.enq-wrap { padding: clamp(18px, 2.6vw, 40px); background: var(--panel); border: var(--tape) solid var(--yel); max-width: none; } .enq-h2 { font-size: 2.25rem; line-height: 1; }
+
+/* about: headings left, text right */
+@media (min-width: 1000px) {
+  .article[style*="780px"] { display: grid; grid-template-columns: 5fr 7fr; max-width: none !important; }
+  .article[style*="780px"] > * { grid-column: 2; max-width: 68ch; }
+  .article[style*="780px"] > h2 { grid-column: 1; max-width: none; margin: 34px 0 0; padding: 18px 40px 0 0; border-top: 4px solid var(--ink); font-size: clamp(2.25rem, 1.4rem + 1.9vw, 3.25rem); line-height: .94; }
+  .article[style*="780px"] > h2 + * { margin-top: 34px; padding-top: 22px; border-top: 4px solid var(--ink); max-width: none; }
+}
+
+/* articles: title, author and intro on the wall. The wall ends exactly where the intro ends (anchor positioning); older browsers keep the plain floor */
+.article h2 { font-size: clamp(2rem, 1.5rem + 1.3vw, 2.75rem); line-height: .98; } .article h3 { font-size: 1.75rem; line-height: 1; }
+@supports (anchor-name: --a) {
+  main:has(.article > h1):has(.article > .lead) { position: relative; isolation: isolate; }
+  .article:has(> h1) > .lead { anchor-name: --intro; }
+  main:has(.article > h1):has(.article > .lead)::before { content: ""; position: absolute; z-index: -1; left: 0; right: 0; top: 0; bottom: calc(anchor(--intro bottom) - 64px); background: linear-gradient(to top, #15171b 12px, transparent 12px), var(--blue) url(/assets/theme/wall-only.webp) center / cover no-repeat; }
+  main:has(.article > h1):has(.article > .lead) :is(.crumbs, .crumbs a:hover), .article:has(> h1):has(> .lead) > :is(.tag, h1, .article-meta, .lead), .article:has(> h1):has(> .lead) > .article-meta a { color: #fff !important; }
+  .article:has(> h1):has(> .lead) > .lead { margin-bottom: 112px; font-weight: 600; }
+  .article:has(> h1):has(> .lead) > .article-meta { font-weight: 500; }
+  .article > h1 { font-size: clamp(2.875rem, 1.2rem + 4.6vw, 5.5rem); line-height: .9; }
+  .article > .lead + .guide-figure { margin-top: -72px; position: relative; } .article > .lead + .guide-figure picture { background: #fff; border: var(--tape) solid var(--yel); border-radius: 0; } .article > .lead + .guide-figure > .guide-img { background: #fff !important; border: var(--tape) solid var(--yel) !important; mix-blend-mode: normal; }
+}
+@media (min-width: 1000px) { .article > h1 { width: max(100%, min(1060px, 50vw + 380px - var(--gutter))); } }
+
+/* privacy, terms, returns, editorial */
+.page-hero { max-width: none; padding: 48px 0 64px; margin: 0 0 24px; background: linear-gradient(to top, #15171b 12px, transparent 12px), var(--blue) url(/assets/theme/wall-only.webp) center / cover no-repeat; } .page-hero > .container { max-width: 760px; }
+.page-hero :is(h1, .page-lede, .page-meta, .eyebrow) { color: #fff !important; } .page-hero h1 { font-size: clamp(2.875rem, 1.2rem + 4.6vw, 5.5rem); line-height: .9; }
+@media (max-width: 899px) { .page-head:not([style]) > * { grid-column: 1 / -1; } }
+@media (max-width: 619px) { :is(.guide-grid, .contact-grid) > * { flex-basis: 100%; } main:not(:has(.sales-auth, .sales-toolbar)) .page-head:not([style]) { padding-top: 14px; gap: 18px; } }
+.enq-lbl em { color: var(--ink); }
+main .folds summary:hover { color: var(--blue); }
+main:has(.sales-auth, .sales-toolbar) { --accent: #10398c; --accent-hover: #0b2a6b; --accent-ink: #fff; }
 /* ===== Workshop look: end ===== */
