@@ -1091,3 +1091,4 @@ Mould racks for injection moulds and die sets: Tanko MB-2 (2-column) from RM9,47
 ## 22 Dec 2026 — approved; LinkedIn, emails and Publer done, 3 Facebook posts due 23, 26 and 28 Dec
 All texts, images and dates: marketing/drafts-2026-12-22.md (3 Facebook, 4 Publer, 3 LinkedIn replies, 3 invites, 3 reminder emails). Last posts before this: FB 8 Nov, Publer 12 Nov.
 - **23 Dec — DONE:** Facebook post 1 (English, Tanko FC shoe cabinet) live on the Page; cross-posts confirmed in /notifications for all 3 groups (Hardware Tools Global Sourcing and Supply, Malaysia Agriculture & Industry Machinery Traders, MALAYSIA CONSTRUCTION MACHINERY). The Page's existing "always share posts to Story" setting was on and left unchanged.
+- **26 Dec — DONE:** Facebook post 2 (中文, Tanko FE 手机柜) live on the Page with image; cross-posts confirmed in /notifications for all 3 groups (五金机械批发/零售, 五金交流区～品牌～发展～批发 Supplier Hardware, 马来西亚建筑五金门业广告群). No boost.
